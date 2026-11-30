@@ -42,7 +42,7 @@ These allowances and calculator rates match the 26 November figures already on t
 | Primary keyword | amplitude review |
 | US volume / difficulty | 10 / 0, supplied for this batch. "amplitude analytics review" was the other option. "Amplitude review" is the H1 because it reads like the Mixpanel review. |
 | SEO title | Amplitude Review: Free for 2 Million Events (43 characters, before the site suffix) |
-| Meta description | Amplitude review for product teams. Free for 2 million events, with no card and no time limit. See who should stay and when Plus is only a starting price of $0. (160 characters) |
+| Meta description | Amplitude review for product teams: free for 2 million events a month, no card and no time limit. See who it fits, what Plus adds, and when a lighter tool fits. (160 characters) |
 | H1 | Amplitude review |
 | Density | 0.62% (5 uses in 802 words) |
 

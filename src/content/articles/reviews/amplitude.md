@@ -1,7 +1,7 @@
 ---
 title: "Amplitude review"
 seoTitle: "Amplitude Review: Free for 2 Million Events"
-description: "Amplitude review for product teams. Free for 2 million events, with no card and no time limit. See who should stay and when Plus is only a starting price of $0."
+description: "Amplitude review for product teams: free for 2 million events a month, no card and no time limit. See who it fits, what Plus adds, and when a lighter tool fits."
 kicker: Review
 lede: "An Amplitude review starts with the free plan. Amplitude suits a product team inside 2 million events a month, or one that will add a card for Plus. It does not suit a marketing site that only needs referrers. The free plan is $0, with no card and no time limit."
 accent: "Amplitude"
