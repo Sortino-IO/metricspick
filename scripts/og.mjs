@@ -2,6 +2,10 @@ import { readFile, writeFile } from "node:fs/promises";
 import satori from "satori";
 import { Resvg } from "@resvg/resvg-js";
 
+const markSvg = await readFile("public/mark.svg");
+const markPng = new Resvg(markSvg, { fitTo: { mode: "width", value: 176 } }).render().asPng();
+const markSrc = `data:image/png;base64,${Buffer.from(markPng).toString("base64")}`;
+
 const display = await readFile(
   "node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff",
 );
@@ -59,31 +63,11 @@ const svg = await satori(
             style: { display: "flex", alignItems: "center", gap: "22px" },
             children: [
               {
-                type: "div",
+                type: "img",
                 props: {
-                  style: {
-                    width: "88px",
-                    height: "88px",
-                    borderRadius: "28px",
-                    backgroundColor: "#FF6A3D",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    border: "4px solid #1E2A4A",
-                  },
-                  children: {
-                    type: "div",
-                    props: {
-                      style: {
-                        width: "36px",
-                        height: "20px",
-                        borderLeft: "6px solid white",
-                        borderBottom: "6px solid white",
-                        transform: "rotate(-45deg)",
-                        marginTop: "-6px",
-                      },
-                    },
-                  },
+                  src: markSrc,
+                  width: 88,
+                  height: 88,
                 },
               },
               {
@@ -99,11 +83,11 @@ const svg = await satori(
                   children: [
                     {
                       type: "span",
-                      props: { style: { color: "#1E2A4A" }, children: "metrics" },
+                      props: { style: { color: "#1B1630" }, children: "Metrics" },
                     },
                     {
                       type: "span",
-                      props: { style: { color: "#E24C20" }, children: "pick" },
+                      props: { style: { color: "#E24C20" }, children: "Pick" },
                     },
                   ],
                 },
