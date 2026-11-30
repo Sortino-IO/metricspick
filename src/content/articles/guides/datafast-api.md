@@ -15,6 +15,7 @@ tldr:
   - "Custom goals use POST /api/v1/goals. Custom payments use POST /api/v1/payments."
   - "API, CLI, and MCP are on both the $9 Starter card and the $19 Growth card at 10,000 events."
 tldrNote: "Checked against the DataFast docs on 26 November 2026. Links to DataFast are affiliate links. Do not paste a real token into a page or a chat."
+barMetric: datafast-sites
 jobs:
   - title: Send a goal or a payment from your server
     body: Your backend confirms the action, then DataFast should record it.

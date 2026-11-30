@@ -1,6 +1,8 @@
 ---
 import VisitTool from "./VisitTool.astro";
+import PlanBars from "./PlanBars.astro";
 import { toolsNamedIn, type ToolId } from "../data/catalog";
+import type { PlanBarBox } from "../lib/planBars";
 
 interface Job {
   title: string;
@@ -9,8 +11,9 @@ interface Job {
 }
 interface Props {
   jobs: Job[];
+  bars: PlanBarBox;
 }
-const { jobs } = Astro.props;
+const { jobs, bars } = Astro.props;
 const seen = new Set<ToolId>();
 const cards = jobs.map((job) => {
   const visits = toolsNamedIn(job.who).filter((id) => {
@@ -24,7 +27,7 @@ const cards = jobs.map((job) => {
 <section class="band band-blue" aria-labelledby="which-tool-fits">
   <div class="article-wide">
     <h2 id="which-tool-fits">Which tool fits</h2>
-    <p class="band-lede">A short way to shortlist. The bars under the cards show where the choice usually gets stuck. They are an illustration, not a survey.</p>
+    <p class="band-lede">A short way to shortlist. The bars under the cards show one published plan figure, named on the chart.</p>
     <div class="jobs">
       {cards.map((job) => (
         <article class="job">
@@ -39,15 +42,6 @@ const cards = jobs.map((job) => {
         </article>
       ))}
     </div>
-    <div class="mini-bars">
-      <h3>Where the choice usually gets stuck</h3>
-      <div class="bars" aria-hidden="true">
-        <div class="bar-row"><span class="name">Attribution</span><div class="track"><div class="fill w78"></div></div><span class="amt">Often</span></div>
-        <div class="bar-row"><span class="name">Complexity</span><div class="track"><div class="fill w62"></div></div><span class="amt">GA4</span></div>
-        <div class="bar-row"><span class="name">Privacy setup</span><div class="track"><div class="fill w44"></div></div><span class="amt">Mid</span></div>
-        <div class="bar-row"><span class="name">Product depth</span><div class="track"><div class="fill w28"></div></div><span class="amt">Rare</span></div>
-      </div>
-      <p class="mini-note">Layout illustration only. Not survey data, a score, or a measured result.</p>
-    </div>
+    <PlanBars box={bars} />
   </div>
 </section>

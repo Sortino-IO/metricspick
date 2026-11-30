@@ -15,6 +15,7 @@ tldr:
   - "Connect with OAuth, or with an account token that starts with dft_. Keep that token out of source control."
   - "MCP cannot delete websites, and it cannot connect or disconnect payment providers."
 tldrNote: "Checked against DataFast's MCP docs on 26 November 2026. Links to DataFast are affiliate links. This guide does not include a live token."
+barMetric: datafast-sites
 jobs:
   - title: Ask an assistant about your sites
     body: You already have a DataFast account and you want answers in Cursor, Claude Code, Codex, or another MCP client.

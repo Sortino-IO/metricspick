@@ -2,8 +2,12 @@
 import Base from "../layouts/Base.astro";
 import Button from "../components/Button.astro";
 import GuideList from "../components/GuideList.astro";
+import PlanBars from "../components/PlanBars.astro";
 import VisitTool from "../components/VisitTool.astro";
 import { tools, rows, comparisons, visitIdsForArticle } from "../data/catalog";
+import { homeEntryPriceBars } from "../lib/planBars";
+
+const entryPrices = homeEntryPriceBars();
 
 const home = comparisons["ga-alternatives"];
 const table = rows(home.ids, home.highlight);
@@ -25,20 +29,14 @@ const description =
           </div>
           <p class="compared">Compared in this guide: <strong>DataFast, Plausible, Fathom, PostHog, GA4, Mixpanel</strong></p>
         </div>
-        <aside class="hero-card" aria-label="Illustrative revenue breakdown">
+        <aside class="hero-card" aria-label="Entry monthly prices for GA4, DataFast, Plausible, and Fathom">
           <div class="hero-card-head">
             <h2>Our pick for revenue</h2>
-            <span class="sticker">Example</span>
+            <span class="sticker">List prices</span>
           </div>
           <p class="pick-label">DataFast</p>
           <p class="pick-role">Our choice for seeing which marketing channels bring in paying customers.</p>
-          <div class="bars">
-            <div class="bar-row"><span class="name">Organic</span><div class="track"><div class="fill w48"></div></div><span class="amt">48%</span></div>
-            <div class="bar-row"><span class="name">X / social</span><div class="track"><div class="fill w24"></div></div><span class="amt">24%</span></div>
-            <div class="bar-row"><span class="name">Direct</span><div class="track"><div class="fill w18"></div></div><span class="amt">18%</span></div>
-            <div class="bar-row"><span class="name">Referral</span><div class="track"><div class="fill w10"></div></div><span class="amt">10%</span></div>
-          </div>
-          <p class="hero-card-foot">Starter from $9/mo · Illustrative channel mix, not a MetricsPick measurement.</p>
+          <PlanBars box={entryPrices} chrome={false} heading="" noteClass="hero-card-foot" />
         </aside>
       </div>
     </section>

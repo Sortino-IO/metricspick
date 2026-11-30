@@ -1,0 +1,37 @@
+---
+import type { PlanBarBox } from "../lib/planBars";
+
+interface Props {
+  box: PlanBarBox;
+  /** Card heading. Pass an empty string on the homepage, which already has its own title. */
+  heading?: string;
+  headingLevel?: "h2" | "h3";
+  /** The article card uses the shared chrome. The homepage chart sits inside the hero card. */
+  chrome?: boolean;
+  noteClass?: string;
+}
+const {
+  box,
+  heading = "Where the choice usually gets stuck",
+  headingLevel = "h3",
+  chrome = true,
+  noteClass = "mini-note",
+} = Astro.props;
+const Heading = headingLevel;
+---
+<div class={chrome ? "mini-bars" : undefined}>
+  {heading ? (
+    <Heading id={headingLevel === "h2" ? "plan-bars-heading" : undefined}>{heading}</Heading>
+  ) : null}
+  <p class="bar-metric">{box.metricTitle}</p>
+  <div class="bars">
+    {box.bars.map((bar) => (
+      <div class="bar-row">
+        <span class="name">{bar.name}</span>
+        <div class="track" aria-hidden="true"><div class="fill" style={{ "--w": `${bar.width}%` }}></div></div>
+        <span class="amt">{bar.label}</span>
+      </div>
+    ))}
+  </div>
+  <p class={noteClass}>{box.note}</p>
+</div>

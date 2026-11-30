@@ -32,6 +32,10 @@ const articles = defineCollection({
       .array(z.object({ title: z.string(), body: z.string(), who: z.string() }))
       .optional(),
     comparison: z.string().optional(),
+    /** Which published figure the bar box charts. Omitted pages follow the comparison ids. */
+    barMetric: z.enum(["entry-units", "free-events", "starting-price", "datafast-sites"]).optional(),
+    /** Comparison key for the bar box when the page should not also render the full compare table. */
+    barComparison: z.string().optional(),
     ladders: z.array(z.string()).optional(),
     tools: z
       .array(

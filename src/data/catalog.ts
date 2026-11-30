@@ -103,6 +103,110 @@ export const tools: Record<ToolId, ToolFact> = {
   },
 };
 
+export type PlanUnit = "events" | "pageviews";
+
+/** Figures the plan bars are allowed to chart. Copied from the ladders and price labels in this file. */
+export interface PlanMetrics {
+  /** Published starting monthly price in USD. 0 when the entry plan is free. */
+  startingMonthlyUsd: number;
+  /**
+   * Events included on a free plan. Null when there is no free plan.
+   * Also null when `freeEventsPublished` is false, which means no comparable figure exists.
+   */
+  freeMonthlyEvents: number | null;
+  /**
+   * False when the vendor has not published a free-event allowance or a "no free plan".
+   * GA4 is false: this file does not store an event cap, so free-event charts leave it out.
+   */
+  freeEventsPublished: boolean;
+  /** Units on the entry plan. Null when this file does not publish a unit cap we chart. */
+  entryPlanUnits: number | null;
+  entryPlanUnit: PlanUnit | null;
+  /**
+   * Websites on the entry plan. Null for PostHog (the free plan is 1 project, not a site cap)
+   * and for Mixpanel, Amplitude, and GA4, whose site caps are not charted.
+   */
+  entryPlanSites: number | null;
+  /** Latest check recorded in this file, written the same way as the catalog notes. */
+  checkedDate: string;
+}
+
+export const planMetrics: Record<ToolId, PlanMetrics> = {
+  datafast: {
+    startingMonthlyUsd: 9,
+    freeMonthlyEvents: null,
+    freeEventsPublished: true,
+    entryPlanUnits: 10_000,
+    entryPlanUnit: "events",
+    entryPlanSites: 1,
+    checkedDate: "26 November 2026",
+  },
+  plausible: {
+    startingMonthlyUsd: 9,
+    freeMonthlyEvents: null,
+    freeEventsPublished: true,
+    entryPlanUnits: 10_000,
+    entryPlanUnit: "pageviews",
+    entryPlanSites: 1,
+    checkedDate: "30 November 2026",
+  },
+  fathom: {
+    startingMonthlyUsd: 15,
+    freeMonthlyEvents: null,
+    freeEventsPublished: true,
+    entryPlanUnits: 100_000,
+    entryPlanUnit: "pageviews",
+    entryPlanSites: 50,
+    checkedDate: "30 November 2026",
+  },
+  posthog: {
+    startingMonthlyUsd: 0,
+    freeMonthlyEvents: 1_000_000,
+    freeEventsPublished: true,
+    entryPlanUnits: 1_000_000,
+    entryPlanUnit: "events",
+    entryPlanSites: null,
+    checkedDate: "30 November 2026",
+  },
+  ga4: {
+    startingMonthlyUsd: 0,
+    freeMonthlyEvents: null,
+    freeEventsPublished: false,
+    entryPlanUnits: null,
+    entryPlanUnit: null,
+    entryPlanSites: null,
+    checkedDate: "30 November 2026",
+  },
+  mixpanel: {
+    startingMonthlyUsd: 0,
+    freeMonthlyEvents: 1_000_000,
+    freeEventsPublished: true,
+    entryPlanUnits: 1_000_000,
+    entryPlanUnit: "events",
+    entryPlanSites: null,
+    checkedDate: "30 November 2026",
+  },
+  amplitude: {
+    startingMonthlyUsd: 0,
+    freeMonthlyEvents: 2_000_000,
+    freeEventsPublished: true,
+    entryPlanUnits: 2_000_000,
+    entryPlanUnit: "events",
+    entryPlanSites: null,
+    checkedDate: "30 November 2026",
+  },
+};
+
+/**
+ * DataFast's two homepage cards at 10,000 events.
+ * Starter matches planMetrics.datafast. Growth is the second card on that row.
+ */
+export const datafastEntryCards = {
+  events: 10_000,
+  starter: { monthlyUsd: 9, sites: 1 },
+  growth: { monthlyUsd: 19, sites: 30 },
+} as const;
+
 const mentionedTools: { id: ToolId; pattern: RegExp }[] = [
   { id: "datafast", pattern: /\bDataFast\b/ },
   { id: "plausible", pattern: /\bPlausible\b/ },
@@ -434,6 +538,70 @@ export interface SourceLink {
   label: string;
   href: string;
 }
+
+function requireText(text: string, snippet: string, label: string) {
+  if (!text.includes(snippet)) {
+    throw new Error(`${label} is missing ${JSON.stringify(snippet)}`);
+  }
+}
+
+/** Keeps planMetrics locked to the ladder strings. Importing this module fails the build if a figure drifts. */
+function assertPlanMetrics() {
+  const datafast = ladders.datafast;
+  if (datafast.rows[0].join("|") !== "10k|$9|$19") {
+    throw new Error(`DataFast entry row changed: ${datafast.rows[0].join("|")}`);
+  }
+  requireText(datafast.note, "Starter is 1 website", "DataFast ladder");
+  requireText(datafast.note, "Growth is 30 websites", "DataFast ladder");
+  if (
+    planMetrics.datafast.startingMonthlyUsd !== datafastEntryCards.starter.monthlyUsd ||
+    planMetrics.datafast.entryPlanSites !== datafastEntryCards.starter.sites ||
+    planMetrics.datafast.entryPlanUnits !== datafastEntryCards.events
+  ) {
+    throw new Error("DataFast planMetrics no longer match the Starter card");
+  }
+
+  const plausible = ladders.plausible;
+  if (plausible.rows[0][0] !== "10k" || plausible.rows[0][1] !== "$9") {
+    throw new Error(`Plausible entry row changed: ${plausible.rows[0].join("|")}`);
+  }
+  requireText(plausible.note, "Starter as one site", "Plausible ladder");
+
+  const fathom = ladders.fathom;
+  if (fathom.rows[0].join("|") !== "Up to 100k|50|$15") {
+    throw new Error(`Fathom entry row changed: ${fathom.rows[0].join("|")}`);
+  }
+  requireText(fathom.note, "There is no free plan.", "Fathom ladder");
+  requireText(fathom.intro, "30 November 2026", "Fathom ladder date");
+
+  if (ladders.posthog.rows[0].join("|") !== "First 1 million|$0") {
+    throw new Error(`PostHog entry row changed: ${ladders.posthog.rows[0].join("|")}`);
+  }
+  if (ladders.mixpanel.rows[0][0] !== "1M" || ladders.mixpanel.rows[0][1] !== "$0") {
+    throw new Error(`Mixpanel entry row changed: ${ladders.mixpanel.rows[0].join("|")}`);
+  }
+  const amplitude = ladders.amplitude.rows[0];
+  if (amplitude[0] !== "Free" || amplitude[1] !== "$0, no card" || amplitude[2] !== "2 million / month") {
+    throw new Error(`Amplitude entry row changed: ${amplitude.join("|")}`);
+  }
+  if (tools.ga4.priceLabel !== "Free") throw new Error("GA4 price label changed");
+  if (planMetrics.ga4.freeMonthlyEvents !== null || planMetrics.ga4.entryPlanUnits !== null || planMetrics.ga4.freeEventsPublished) {
+    throw new Error("GA4 must not store an event cap");
+  }
+  const unpublished = (Object.keys(planMetrics) as ToolId[]).filter((id) => !planMetrics[id].freeEventsPublished);
+  if (unpublished.join(",") !== "ga4") {
+    throw new Error(`Only GA4 should omit a free-event figure, got ${unpublished.join(",")}`);
+  }
+  if (
+    planMetrics.mixpanel.entryPlanSites !== null ||
+    planMetrics.amplitude.entryPlanSites !== null ||
+    planMetrics.ga4.entryPlanSites !== null
+  ) {
+    throw new Error("Do not store site caps for Mixpanel, Amplitude, or GA4");
+  }
+}
+
+assertPlanMetrics();
 
 export const priceSources: SourceLink[] = [
   { label: "DataFast homepage (plan prices and limits)", href: "https://datafa.st/" },
