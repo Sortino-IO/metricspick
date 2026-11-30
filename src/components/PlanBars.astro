@@ -28,7 +28,7 @@ const Heading = headingLevel;
     {box.bars.map((bar) => (
       <div class="bar-row">
         <span class="name">{bar.name}</span>
-        <div class="track" aria-hidden="true"><div class="fill" style={{ "--w": `${bar.width}%` }}></div></div>
+        <div class="track" aria-hidden="true"><div class={`fill w-${bar.width}`}></div></div>
         <span class="amt">{bar.label}</span>
       </div>
     ))}

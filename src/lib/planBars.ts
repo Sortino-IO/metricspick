@@ -12,7 +12,7 @@ export type BarMetric = (typeof barMetrics)[number];
 export interface PlanBar {
   name: string;
   label: string;
-  /** 0 for a free price or a tool with no free plan. Otherwise at least 8, up to 100. */
+  /** 0 for a free price or no free plan. Otherwise 10 to 100, in steps of 5. */
   width: number;
 }
 
@@ -103,12 +103,17 @@ export function sourceNote(items: { name: string; checkedDate: string }[]): stri
   return `Published plan limits. ${sentences.join(" ")}`;
 }
 
+/**
+ * Scale to the largest value, then snap to a stylesheet step.
+ * Non-zero bars keep an 8% floor, and 8 rounds to the 10% class.
+ * Inline widths are not used: style-src is 'self' only.
+ */
 function widths(values: number[]): number[] {
   const max = Math.max(0, ...values);
   return values.map((value) => {
     if (value <= 0 || max <= 0) return 0;
-    const scaled = (value / max) * 100;
-    return Math.round(Math.max(8, scaled) * 10) / 10;
+    const scaled = Math.max(8, (value / max) * 100);
+    return Math.min(100, Math.round(scaled / 5) * 5);
   });
 }
 
@@ -300,8 +305,16 @@ function verifyPlanBars() {
   if (sites.note !== "Published plan limits. DataFast checked 26 November 2026.") {
     throw new Error(`DataFast site note drifted: ${sites.note}`);
   }
-  if (sites.bars[0]?.width !== 8 || sites.bars[1]?.width !== 100) {
+  if (sites.bars[0]?.width !== 10 || sites.bars[1]?.width !== 100) {
     throw new Error(`DataFast site widths drifted: ${sites.bars.map((bar) => bar.width).join(",")}`);
+  }
+  const boxes = [home, sites, ...Object.keys(comparisons).map((key) => buildArticleBars({ comparison: key }))];
+  for (const box of boxes) {
+    for (const bar of box?.bars ?? []) {
+      if (bar.width % 5 !== 0 || bar.width < 0 || bar.width > 100 || (bar.width > 0 && bar.width < 10)) {
+        throw new Error(`Bar width ${bar.width} is not a 5% step from 0 or 10 to 100`);
+      }
+    }
   }
 }
 
