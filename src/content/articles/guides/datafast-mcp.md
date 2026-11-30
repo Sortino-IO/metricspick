@@ -14,7 +14,7 @@ tldr:
   - "The 10,000-event Starter and Growth cards both include API, CLI, and MCP."
   - "Connect with OAuth, or with an account token that starts with dft_. Keep that token out of source control."
   - "MCP cannot delete websites, and it cannot connect or disconnect payment providers."
-tldrNote: "Checked against DataFast's MCP docs on 26 November 2026. Links to datafa.st are affiliate links. This guide does not include a live token."
+tldrNote: "Checked against DataFast's MCP docs on 26 November 2026. Links to DataFast are affiliate links. This guide does not include a live token."
 jobs:
   - title: Ask an assistant about your sites
     body: You already have a DataFast account and you want answers in Cursor, Claude Code, Codex, or another MCP client.
@@ -31,7 +31,7 @@ jobs:
 tools:
   - id: datafast
     title: "DataFast, open API and MCP settings"
-    blurb: "The token is created in the account, not on this page. The button is an affiliate link."
+    blurb: "The token is created in the account, not on this page."
     cta: "Visit DataFast"
     placement: datafast-mcp-card
     featured: true

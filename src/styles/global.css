@@ -141,10 +141,6 @@ a.btn-secondary:focus-visible,
 .btn-secondary:hover { color: var(--navy); }
 .btn-sm { padding: 0.55rem 1rem; font-size: 0.92rem; border-width: 2px; box-shadow: 3px 3px 0 0 var(--navy); }
 
-.disclosure-bar { background: var(--yellow); border-bottom: 3px solid var(--navy); font-size: 0.82rem; color: var(--navy); padding: 0.7rem 0; font-weight: 600; }
-.disclosure-bar p { margin: 0; }
-.disclosure-bar strong { font-weight: 800; }
-
 .hero {
   position: relative;
   padding: 5.25rem 0 5rem;
@@ -309,7 +305,7 @@ table.compare { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-w
   .guide:hover, .guide:focus-visible { transform: none; }
 }
 
-.trust { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.trust { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .trust-card { background: #fff; border: 3px solid var(--navy); border-radius: 20px; padding: 1.25rem 1.2rem; box-shadow: 4px 4px 0 0 var(--navy); }
 .trust-card h3 { margin: 0 0 0.4rem; font-family: var(--font-d); font-size: 1.05rem; font-weight: 800; }
 .trust-card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
@@ -496,6 +492,8 @@ table.compare { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-w
 .tool-card p { margin: 0; color: var(--muted); font-size: 0.925rem; }
 .tool-card .price { margin-top: 0.45rem; font-family: var(--font-d); font-weight: 800; font-variant-numeric: tabular-nums; }
 .visit-row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.visit-affiliate { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 0.3rem; vertical-align: top; }
+.affiliate-note { margin: 0; max-width: 14rem; color: var(--muted); font-size: 0.75rem; font-weight: 600; line-height: 1.35; }
 .job .visit-row { margin-top: 0.75rem; }
 .compare .visit-row { margin-top: 0.45rem; }
 .tool-card .visit-row,
@@ -756,6 +754,8 @@ table.compare { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-w
     align-items: stretch;
     justify-content: flex-start;
   }
+  .hero-actions .visit-affiliate,
+  .guide .visit-row .visit-affiliate { width: 100%; }
   .hero-actions .btn,
   .tool-card .card-actions .btn,
   .pick-card .card-links .btn,

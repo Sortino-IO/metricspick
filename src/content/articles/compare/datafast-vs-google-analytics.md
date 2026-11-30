@@ -14,7 +14,7 @@ tldr:
   - "DataFast fits beside GA4 when the missing report is revenue by channel."
   - "DataFast is not a free GA4 replacement and not a product suite."
   - "Standard GA4 is free. DataFast Starter is $9 a month at 10,000 events."
-tldrNote: "Prices as of 26 November 2026. DataFast links are affiliate links."
+tldrNote: "Prices as of 26 November 2026. Links to DataFast are affiliate links."
 jobs:
   - title: Which channel paid
     body: You will connect a payment provider and read revenue by source.
@@ -32,7 +32,7 @@ comparison: datafast-vs-ga
 tools:
   - id: datafast
     title: "DataFast, beside GA4 for revenue"
-    blurb: "Starter from $9 a month. The button is an affiliate link."
+    blurb: "Starter from $9 a month."
     cta: "Visit DataFast"
     placement: datafast-vs-ga-card
     featured: true
@@ -63,8 +63,6 @@ faqs:
     a: "Standard GA4 is free. Google Analytics 360 is quote-only. DataFast Starter is $9 a month and Growth is $19 a month. Both figures are published starting prices for 10,000 monthly events. The [pricing page](/pricing/datafast/) lists the higher steps. Figures are as of 26 November 2026."
   - q: Do I need cookies?
     a: "GA4's standard web tag stores a client ID in a first-party cookie named _ga. DataFast's default script also uses cookies. Its cookieless mode is weaker for sales that take weeks. Plausible and Fathom are the cookieless traffic options: [DataFast vs Plausible](/compare/datafast-vs-plausible/) and [DataFast vs Fathom](/compare/datafast-vs-fathom/)."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino. Google links on this site do not."
 related:
   - href: /alternatives/google-analytics/
     type: Alternatives

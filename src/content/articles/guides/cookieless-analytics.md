@@ -14,7 +14,7 @@ tldr:
   - "You lose a stable browser identity across long gaps, which delayed revenue credit wants."
   - "Plausible and Fathom lead with cookieless designs. DataFast documents a cookieless mode and its limit."
   - "GA4's standard tag uses cookies. Moving to it is not a cookieless move."
-tldrNote: "Product behavior as of 26 November 2026, including DataFast's cookieless documentation."
+tldrNote: "Product behavior as of 26 November 2026, including DataFast's cookieless documentation. Links to DataFast are affiliate links."
 jobs:
   - title: Avoid a banner for this script
     body: The priority is an analytics script you can explain without a consent dialog for that tool.
@@ -42,7 +42,7 @@ tools:
     href: /alternatives/fathom-analytics/
   - id: datafast
     title: DataFast
-    blurb: "Cookie by default. Cookieless is a mode with a shorter memory. The button is an affiliate link."
+    blurb: "Cookie by default. Cookieless is a mode with a shorter memory."
     cta: "Visit DataFast"
     placement: cookieless-card
     featured: true
@@ -103,7 +103,7 @@ Consent rules still depend on your site, your region, and the other scripts you 
 
 DataFast's default script uses cookies. The cookieless script does not use a cookie for the visitor id. The server builds an id from the IP address, user agent, the site domain, and a salt that rotates about every 24 hours (UTC). DataFast's own note says the same person on different days is not linked as one long-lived profile.
 
-Use the default script when the payment can happen days later and your consent setup allows the cookie. Use the cookieless script when avoiding that cookie is the constraint, and accept the shorter memory. Prices do not change with the script. Starter is still from $9 a month for 10,000 events. The [pricing page](/pricing/datafast/) is the ladder. The [review](/reviews/datafast/) is the product. The link is an affiliate link. The [alternatives](/alternatives/datafast/) page is the exit if the limit is unacceptable.
+Use the default script when the payment can happen days later and your consent setup allows the cookie. Use the cookieless script when avoiding that cookie is the constraint, and accept the shorter memory. Prices do not change with the script. Starter is still from $9 a month for 10,000 events. The [pricing page](/pricing/datafast/) is the ladder. The [review](/reviews/datafast/) is the product. The [alternatives](/alternatives/datafast/) page is the exit if the limit is unacceptable.
 
 ## Plausible and Fathom
 

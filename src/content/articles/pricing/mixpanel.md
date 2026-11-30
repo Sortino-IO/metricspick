@@ -14,7 +14,7 @@ tldr:
   - "At 1.5 million events, yearly billing is $100 a month and monthly billing is $140."
   - "Multi-touch attribution is on Growth and Enterprise, not on Free."
   - "Group Analytics and Data Pipelines are paid add-ons. Their prices are not publicly listed."
-tldrNote: "Packs re-read on 30 November 2026, from mixpanel.com/pricing. The published steps below are unchanged."
+tldrNote: "Packs re-read on 30 November 2026, from mixpanel.com/pricing. The published steps below are unchanged. Links to DataFast are affiliate links."
 comparison: mixpanel-pricing
 ladders:
   - mixpanel
@@ -108,6 +108,6 @@ At 1 million events, Mixpanel, PostHog, and Amplitude can all be $0, and Amplitu
 
 ## If the price you want is a marketing price
 
-Mixpanel's packs are product-analytics prices. A content site that only needs referrers should not buy 1.5 million product events to see them. Plausible and Fathom publish pageview prices. GA4 is free. DataFast publishes Starter at $9 a month for 10,000 events when the report is revenue by channel. The [pricing page](/pricing/datafast/) is that ladder. [DataFast vs Mixpanel](/compare/datafast-vs-mixpanel/) is the split. The [review](/reviews/datafast/) explains the cap. The DataFast link is an affiliate link.
+Mixpanel's packs are product-analytics prices. A content site that only needs referrers should not buy 1.5 million product events to see them. Plausible and Fathom publish pageview prices. GA4 is free. DataFast publishes Starter at $9 a month for 10,000 events when the report is revenue by channel. The [pricing page](/pricing/datafast/) is that ladder. [DataFast vs Mixpanel](/compare/datafast-vs-mixpanel/) is the split. The [review](/reviews/datafast/) explains the cap.
 
 If you are under 1 million events and the free reports cover what you open, the correct Mixpanel price is $0. Pay when you are close to the cap or when a Growth-only line, such as multi-touch attribution, is the reason the team is blocked.

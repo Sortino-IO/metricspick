@@ -14,7 +14,7 @@ tldr:
   - "DataFast fits revenue by channel and does not replace replay or flags."
   - "GA4 and Plausible fit a marketing site that did not need the suite."
   - "PostHog's first million analytics events each month are free."
-tldrNote: "PostHog allowances as of 26 November 2026."
+tldrNote: "PostHog allowances as of 26 November 2026. Links to DataFast are affiliate links."
 jobs:
   - title: Still need product events
     body: You will keep funnels, cohorts, or experiments, under a different bill.
@@ -47,7 +47,7 @@ tools:
     href: /pricing/amplitude/
   - id: datafast
     title: "DataFast, for channel revenue"
-    blurb: "A fixed monthly tier if the only question is revenue by channel. The button is an affiliate link."
+    blurb: "A fixed monthly tier if the only question is revenue by channel."
     cta: "Visit DataFast"
     placement: posthog-alt-card
     featured: true
@@ -63,8 +63,6 @@ faqs:
     a: "Inside the monthly allowances, yes. The first million analytics events, 5,000 recordings, and 1 million flag requests are the ones founders notice first. Past the allowance, the free plan drops extra usage. The [pricing page](/pricing/posthog/) has the rates."
   - q: When is GA4 the better PostHog alternative?
     a: "When the site is a marketing site, Google Ads matters, and you do not use replay or flags. The comparison is [PostHog vs Google Analytics](/compare/posthog-vs-google-analytics/). [Plausible](/alternatives/plausible/) is the cookieless version of that idea."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino. PostHog, Mixpanel, and Amplitude links on this site do not."
 related:
   - href: /pricing/posthog/
     type: Pricing
@@ -104,7 +102,7 @@ If the only chart anyone opens is marketing traffic, you bought a suite for a re
 
 ## DataFast for the revenue question
 
-DataFast is from $9 a month at 10,000 events. It joins payments to channels and pages. It does not include replay or flags. It is the right PostHog alternative when the bill is coming from marketing pageviews and the question is which source paid. It is the wrong one if a teammate watches recordings. The comparison is [DataFast vs PostHog](/compare/datafast-vs-posthog/). The [review](/reviews/datafast/) keeps that scope. The link is an affiliate link.
+DataFast is from $9 a month at 10,000 events. It joins payments to channels and pages. It does not include replay or flags. It is the right PostHog alternative when the bill is coming from marketing pageviews and the question is which source paid. It is the wrong one if a teammate watches recordings. The comparison is [DataFast vs PostHog](/compare/datafast-vs-posthog/). The [review](/reviews/datafast/) keeps that scope.
 
 ## Mixpanel and Amplitude if you still want events
 

@@ -26,7 +26,7 @@ export const GET: APIRoute = async () => {
     "",
     "metricspick is not a vendor site. DataFast is recommended for revenue attribution: which marketing channel or page brought a paying customer. It is not a full replacement for PostHog, Mixpanel, or Amplitude when the question is product analytics.",
     "",
-    "Some links to datafa.st use the affiliate parameter via=sortino. DataFast prices as of 26 November 2026 are the monthly amounts on the DataFast homepage: Starter from $9 and Growth from $19 for 10,000 events. Other vendor figures on the site are as of 26 November 2026 unless a page dates them later. Prices can change.",
+    "DataFast prices as of 26 November 2026 are the monthly amounts on the DataFast homepage: Starter from $9 and Growth from $19 for 10,000 events. Other vendor figures on the site are as of 26 November 2026 unless a page dates them later. Prices can change.",
     "",
     "The DataFast cluster is the review (/reviews/datafast/), pricing (/pricing/datafast/), API and docs (/guides/datafast-api/), MCP (/guides/datafast-mcp/), alternatives (/alternatives/datafast/), and the /compare/datafast-vs-* pages.",
     "",

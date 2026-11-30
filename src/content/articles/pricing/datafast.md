@@ -21,7 +21,7 @@ ladders:
 tools:
   - id: datafast
     title: "DataFast, see the live cards"
-    blurb: "The homepage is where the plan cards are. The button is an affiliate link."
+    blurb: "The homepage is where the plan cards are."
     cta: "Visit DataFast"
     placement: datafast-pricing-card
     featured: true
@@ -88,7 +88,7 @@ sources:
 
 DataFast pricing is a volume ladder, not a seat fee. As of 26 November 2026, the homepage lists monthly USD prices for Starter and Growth at nine event steps. The numbers in the table above are those prices.
 
-This page is the analytics plans for the product at datafa.st, Marc Lou's web analytics tool. It is not a price list for DataFast Networks in Arizona or for Datafast S.A. in Ecuador. The [review](/reviews/datafast/) separates those names. If the price is right and the product is not, the [alternatives](/alternatives/datafast/) page is the shortlist. The [Plausible](/compare/datafast-vs-plausible/) and [GA4](/compare/datafast-vs-google-analytics/) comparisons are the two closest forks. Links to datafa.st on this page are affiliate links.
+This page is the analytics plans for the product at datafa.st, Marc Lou's web analytics tool. It is not a price list for DataFast Networks in Arizona or for Datafast S.A. in Ecuador. The [review](/reviews/datafast/) separates those names. If the price is right and the product is not, the [alternatives](/alternatives/datafast/) page is the shortlist. The [Plausible](/compare/datafast-vs-plausible/) and [GA4](/compare/datafast-vs-google-analytics/) comparisons are the two closest forks.
 
 ## The monthly ladder
 

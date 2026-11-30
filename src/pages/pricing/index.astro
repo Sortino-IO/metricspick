@@ -28,6 +28,7 @@ const articles = (await getCollection("articles", ({ data }) => data.section ===
           description: article.data.description,
           visits: visitIdsForArticle(article.id),
         }))}
+        affiliateNote
       />
     </div>
   </section>

@@ -33,7 +33,7 @@ comparison: datafast-review
 tools:
   - id: datafast
     title: "DataFast, for revenue attribution"
-    blurb: "The pick on this site for which marketing sources lead to paid sales. The button is an affiliate link."
+    blurb: "The pick on this site for which marketing sources lead to paid sales."
     cta: "Visit DataFast"
     placement: review-card
     featured: true
@@ -64,8 +64,6 @@ faqs:
     a: "On this site, DataFast means the web analytics product at datafa.st. It joins traffic to payments. It is not DataFast Networks, the Arizona IT company at datafast.net, and it is not Datafast S.A., the payments company at datafast.com.ec."
   - q: Who makes DataFast?
     a: "The homepage calls Marc Lou the creator. The data processing agreement, last updated 9 August 2025, names JustShipIt Pte. Ltd. as the company trading as DataFast."
-  - q: Is this an affiliate review?
-    a: "Yes. Links to datafa.st use via=sortino. MetricsPick may earn a commission if you subscribe, at no extra cost. The [disclosure](/affiliate-disclosure/) explains that. The recommendation is limited to revenue attribution."
   - q: Is there a free plan?
     a: "The terms describe a 14-day trial, not an ongoing free tier. No card is required to start. If you do not subscribe, the dashboard locks, tracking stops, and data is deleted 7 days after the trial ends."
   - q: What happens if I pass my event limit?
@@ -110,7 +108,7 @@ sources:
 
 DataFast is a web analytics tool for seeing which marketing channels bring in paying customers. This review covers the product at [datafa.st](https://datafa.st/). It is a fit when you will connect payments. It is a poor fit when you need a product suite or a Google Ads report. The plan ladder is on the [DataFast pricing](/pricing/datafast/) page.
 
-Some links in this review are affiliate links. If you subscribe through one of them, MetricsPick may earn a commission at no extra cost to you. Details are from public product information as of 26 November 2026. There is no star rating.
+Details are from public product information as of 26 November 2026. There is no star rating.
 
 ## What is DataFast?
 
