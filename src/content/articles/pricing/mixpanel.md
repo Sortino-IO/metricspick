@@ -5,7 +5,7 @@ description: "Mixpanel pricing for founders: a free million events, then Growth 
 kicker: Pricing
 lede: "Mixpanel pricing is an event pack, not a seat fee. The free plan covers a million events a month. Growth's published starting price is $0, with that million included, then a visible jump at 1.5 million events. Read the pack you would actually buy. If you are under the free cap and the free reports are enough, the price is $0."
 accent: "Mixpanel pricing"
-updated: 2026-11-26
+updated: 2026-11-30
 section: pricing
 breadcrumb: Mixpanel
 order: 30
@@ -14,7 +14,7 @@ tldr:
   - "At 1.5 million events, yearly billing is $100 a month and monthly billing is $140."
   - "Multi-touch attribution is on Growth and Enterprise, not on Free."
   - "Group Analytics and Data Pipelines are paid add-ons. Their prices are not publicly listed."
-tldrNote: "Packs as of 26 November 2026, from mixpanel.com/pricing."
+tldrNote: "Packs re-read on 30 November 2026, from mixpanel.com/pricing. The published steps below are unchanged."
 comparison: mixpanel-pricing
 ladders:
   - mixpanel
@@ -55,6 +55,10 @@ faqs:
   - q: How does DataFast's price compare?
     a: "DataFast Starter is $9 a month at 10,000 events for a different report. It does not include Mixpanel's cohort product. See the [pricing ladder](/pricing/datafast/), [DataFast vs Mixpanel](/compare/datafast-vs-mixpanel/), and the [review](/reviews/datafast/)."
 related:
+  - href: /reviews/mixpanel/
+    type: Reviews
+    title: Mixpanel review
+    description: Who the free plan fits, and when a marketing site should look elsewhere.
   - href: /alternatives/mixpanel/
     type: Alternatives
     title: Mixpanel alternatives
@@ -76,7 +80,7 @@ sources:
     href: https://mixpanel.com/pricing/
 ---
 
-Mixpanel prices events, not seats. As of 26 November 2026, Free, Growth, and Enterprise include unlimited seats. The number that moves the invoice is how many events the organization ingests. Pageviews and product actions you choose to send count. If you estimate from a GA4 session number, you are estimating the wrong unit until you decide which actions become events.
+Mixpanel prices events, not seats. The pack prices below were re-read on 30 November 2026 and the published steps are unchanged. The [Mixpanel review](/reviews/mixpanel/) is the product note. This page is the pack table. Free, Growth, and Enterprise include unlimited seats. The number that moves the invoice is how many events the organization ingests. Pageviews and product actions you choose to send count. If you estimate from a GA4 session number, you are estimating the wrong unit until you decide which actions become events.
 
 ## Free, and the line after it
 

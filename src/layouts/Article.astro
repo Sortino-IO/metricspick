@@ -66,19 +66,25 @@ const creativeWork: Record<string, unknown> = {
   image: `${SITE_URL}/apple-touch-icon.png`,
 };
 if (data.schemaType === "Review") {
+  const reviewed = data.reviewed ?? {
+    name: "DataFast",
+    price: "9",
+    priceDescription:
+      "Starter plan for 10,000 events per month, billed monthly, as published on the DataFast homepage on 26 November 2026.",
+    url: "https://datafa.st/?via=sortino",
+  };
   creativeWork.reviewBody = data.description;
   creativeWork.itemReviewed = {
     "@type": "SoftwareApplication",
-    name: "DataFast",
+    name: reviewed.name,
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web",
     offers: {
       "@type": "Offer",
-      price: "9",
+      price: reviewed.price,
       priceCurrency: "USD",
-      description:
-        "Starter plan for 10,000 events per month, billed monthly, as published on the DataFast homepage on 26 November 2026.",
-      url: "https://datafa.st/?via=sortino",
+      description: reviewed.priceDescription,
+      url: reviewed.url,
     },
   };
 }

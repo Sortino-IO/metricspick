@@ -10,13 +10,13 @@ const articles = (await getCollection("articles", ({ data }) => data.section ===
 ---
 <Simple
   title="Analytics Reviews"
-  description="Analytics reviews for founders, starting with DataFast. See what the product does, what it costs, and when Plausible, Fathom, GA4, or PostHog is the better fit."
+  description="Analytics reviews of DataFast, Fathom, Plausible, and Mixpanel. See who each tool fits, the starting price, and when a different product is the better choice."
   kicker="Reviews"
-  lede="A review here covers the public product: price, docs, and who it is for. DataFast fits revenue by channel. It is a poor fit for session replay, feature flags, or Google Ads."
+  lede="A review here covers the public product: price, docs, and who it fits. DataFast fits revenue by channel. Fathom and Plausible fit cookieless site traffic. Mixpanel fits product events, and it is a poor fit for a blog that only needs referrers."
   crumbs={[{ href: "/", label: "Home" }, { label: "Reviews" }]}
 >
-  <p>DataFast is the first review because it is the revenue tool this site recommends, and because some links to it earn a commission. The review is about datafa.st, Marc Lou's analytics product. It is not the Arizona IT company and it is not the Ecuador payments company that share the name. The price ladder lives on the <a href="/pricing/datafast/">DataFast pricing</a> page.</p>
-  <p>Other products are covered in the <a href="/alternatives/">alternatives</a>, <a href="/compare/">compare</a>, and <a href="/pricing/">pricing</a> sections.</p>
+  <p>DataFast is listed first because it is the revenue tool this site recommends, and because some links to it earn a commission. The <a href="/reviews/datafast/">DataFast review</a> is about datafa.st, Marc Lou's analytics product. It is not the Arizona IT company and it is not the Ecuador payments company that share the name. The price ladder lives on the <a href="/pricing/datafast/">DataFast pricing</a> page.</p>
+  <p>The other reviews are product pages, not switching guides. The <a href="/reviews/fathom-analytics/">Fathom Analytics review</a> and the <a href="/reviews/plausible/">Plausible analytics review</a> cover cookieless site analytics. The <a href="/reviews/mixpanel/">Mixpanel review</a> covers product events. If you already want to leave a tool, start with <a href="/alternatives/">alternatives</a>. Side-by-side choices are in <a href="/compare/">compare</a>.</p>
   <section slot="wide" class="band band-yellow">
     <div class="article-wide">
       <h2>Analytics reviews</h2>

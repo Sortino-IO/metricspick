@@ -5,7 +5,7 @@ description: "Plausible alternatives for cookieless analytics, more sites, or re
 kicker: Alternatives
 lede: "Leave Plausible if you need revenue on a cheaper plan, more than a few sites, or a free product. Stay if the cookieless traffic dashboard is the report you open and Business is an acceptable price for funnels and revenue. Fathom is the nearest neighbor. DataFast fits when the payment join is the whole point."
 accent: "Plausible alternatives"
-updated: 2026-11-26
+updated: 2026-11-30
 section: alternatives
 breadcrumb: Plausible
 order: 40
@@ -60,7 +60,7 @@ honesty: |
   Stay if EU hosting, the open-source story, or the one-page dashboard is why you bought Plausible, and the plan you need is one you will pay. Switching to save the difference between $9 and $15 is rarely worth a migration. Switch when revenue is stuck on Business and you will not pay it, or when site count is the bill.
 faqs:
   - q: What does Plausible cost?
-    a: "As of 26 November 2026, at 10,000 pageviews: Starter $9, Growth $14, Business $19. At 100,000: $19, $29, and $39. Yearly billing is ten times the monthly price. The trial is 30 days and does not require a card. The table on this page matches those steps through 10 million pageviews."
+    a: "As of 30 November 2026, at 10,000 pageviews: Starter $9, Growth $14, Business $19. At 100,000: $19, $29, and $39. Yearly billing is ten times the monthly price. The trial is 30 days and does not require a card. The table on this page matches those steps through 10 million pageviews."
   - q: Which Plausible alternative tracks revenue on the entry plan?
     a: "Fathom lists event and revenue tracking on every plan, from $15 a month for up to 100,000 pageviews and 50 sites. DataFast is built around the payment join, from $9 a month for 10,000 events. Plausible keeps revenue tracking on Business. See [DataFast vs Plausible](/compare/datafast-vs-plausible/)."
   - q: Is there a free Plausible alternative?
@@ -80,15 +80,19 @@ related:
     type: Guides
     title: Cookieless analytics
     description: What you give up when the visitor id rotates.
+  - href: /reviews/plausible/
+    type: Reviews
+    title: Plausible analytics review
+    description: Who the cookieless dashboard fits, and which plan holds revenue.
   - href: /reviews/datafast/
     type: Reviews
     title: DataFast review
     description: When revenue attribution is the reason to switch.
 ---
 
-Plausible alternatives make sense when the cookieless dashboard is right and one limit is wrong: revenue locked to Business, a small site count, or a bill you will not pay. If none of those is true, staying is the reasonable move.
+Plausible alternatives make sense when the cookieless dashboard is right and one limit is wrong: revenue locked to Business, a small site count, or a bill you will not pay. If none of those is true, staying is the reasonable move. The [Plausible analytics review](/reviews/plausible/) is the product page. This page is the shortlist if you may leave.
 
-Prices below are as of 26 November 2026.
+Plausible prices below are as of 30 November 2026. The Fathom entry price in the neighbor section is from the same day. DataFast figures are as of 26 November 2026.
 
 ## Plausible alternatives, by the limit you hit
 
@@ -98,7 +102,7 @@ At 10,000 pageviews the monthly prices are $9, $14, and $19. At 100,000 they are
 
 ## Fathom, the nearest neighbor
 
-Fathom is from $15 a month for up to 100,000 pageviews and 50 sites. Business at that step is $39 and adds seats and API room, not revenue. Event and revenue tracking are listed on every plan. The trial is 7 days and requires a card. There is no free plan. If 50 sites on the entry invoice is the reason you are shopping, Fathom is the first [alternative](/alternatives/fathom-analytics/) to price. The [cookieless guide](/guides/cookieless-analytics/) covers what both scripts remember across days.
+Fathom is from $15 a month for up to 100,000 pageviews and 50 sites, with unlimited team members. Event and revenue tracking are listed on every plan. The trial is 7 days and requires a card. There is no free plan. If 50 sites on the entry invoice is the reason you are shopping, Fathom is the first [alternative](/alternatives/fathom-analytics/) to price. The [Fathom Analytics review](/reviews/fathom-analytics/) is the product page. The [cookieless guide](/guides/cookieless-analytics/) covers what both scripts remember across days.
 
 ## DataFast when revenue is why you would buy Business
 

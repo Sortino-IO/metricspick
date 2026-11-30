@@ -30,6 +30,8 @@ export const GET: APIRoute = async () => {
     "",
     "The DataFast cluster is the review (/reviews/datafast/), pricing (/pricing/datafast/), API and docs (/guides/datafast-api/), MCP (/guides/datafast-mcp/), alternatives (/alternatives/datafast/), and the /compare/datafast-vs-* pages.",
     "",
+    "Product reviews also cover Fathom (/reviews/fathom-analytics/), Plausible (/reviews/plausible/), and Mixpanel (/reviews/mixpanel/). Those pages are product checks. The alternatives pages remain the switching guides.",
+    "",
     "## Pages",
     ...staticPages.map(([href, text]) => `- [${href}](https://metricspick.com${href === "/" ? "/" : href}): ${text}`),
     ...articles.map((article) => {

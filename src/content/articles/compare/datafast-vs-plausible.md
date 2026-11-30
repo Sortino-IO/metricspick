@@ -5,7 +5,7 @@ description: "DataFast vs Plausible, both from $9 a month. One joins payments to
 kicker: Compare
 lede: "Choose DataFast if you will connect a payment provider and open revenue by channel every week. Choose Plausible if you want cookieless traffic and can put revenue on the Business plan. Both have a published starting price of $9 a month, and they do not bill the same unit."
 accent: "DataFast vs Plausible"
-updated: 2026-11-26
+updated: 2026-11-30
 section: compare
 breadcrumb: DataFast vs Plausible
 order: 20
@@ -69,6 +69,10 @@ related:
     type: Alternatives
     title: Plausible alternatives
     description: Fathom, GA4, and PostHog from Plausible's side.
+  - href: /reviews/plausible/
+    type: Reviews
+    title: Plausible analytics review
+    description: Who the cookieless dashboard fits, and which plan holds revenue.
   - href: /reviews/datafast/
     type: Reviews
     title: DataFast review
@@ -108,6 +112,6 @@ On DataFast, connecting a documented provider is how you get the report the prod
 
 ## When to keep Plausible
 
-Keep Plausible if the one-page traffic dashboard is what you wanted, if EU hosting matters to you, or if Business is acceptable and you do not want a second script. Fathom is the closer cookieless neighbor if you want revenue tracking on the entry plan and more sites in the base price. That matchup is [DataFast vs Fathom](/compare/datafast-vs-fathom/).
+Keep Plausible if the one-page traffic dashboard is what you wanted, if EU hosting matters to you, or if Business is acceptable and you do not want a second script. The [Plausible analytics review](/reviews/plausible/) is the product page. Fathom is the closer cookieless neighbor if you want revenue tracking on the entry plan and more sites in the base price. That matchup is [DataFast vs Fathom](/compare/datafast-vs-fathom/).
 
 Keep DataFast if you will connect payments and you want that join on the entry analytics plan. Do not buy either one as a product analytics suite.

@@ -15,6 +15,15 @@ const articles = defineCollection({
     section: z.enum(["alternatives", "pricing", "compare", "guides", "reviews"]),
     breadcrumb: z.string(),
     schemaType: z.enum(["Article", "Review"]).default("Article"),
+    /** Review schema subject. Omitted reviews stay on the DataFast offer. No rating fields. */
+    reviewed: z
+      .object({
+        name: z.string(),
+        price: z.string(),
+        priceDescription: z.string(),
+        url: z.string(),
+      })
+      .optional(),
     order: z.number().default(50),
     tldr: z.array(z.string()),
     tldrTitle: z.string().optional(),

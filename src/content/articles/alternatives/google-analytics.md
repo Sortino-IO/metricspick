@@ -5,7 +5,7 @@ description: "Google Analytics alternatives for founders who want a clearer reve
 kicker: Alternatives
 lede: "Leave GA4 if the dashboard is not telling you which channel brings paying customers, and nobody on the team has finished the setup. Stay if Google Ads or a warehouse export is a report you use. Plausible and Fathom fit a lighter traffic view. DataFast fits revenue by channel. PostHog, Mixpanel, and Amplitude fit product behavior."
 accent: "Google Analytics alternatives"
-updated: 2026-11-26
+updated: 2026-11-30
 section: alternatives
 breadcrumb: Google Analytics
 order: 10
@@ -124,9 +124,9 @@ The terms say the dashboard locks once you pass the plan's event limit, while tr
 
 Plausible prices Starter, Growth, and Business by monthly pageviews. At 10,000 pageviews the monthly prices are $9, $14, and $19. At 100,000 they are $19, $29, and $39. Yearly billing is ten times the monthly price. A 30-day trial does not require a card. Choose Business if you need funnels, journeys, revenue tracking, custom properties, the Stats API, or Data Studio.
 
-Fathom is from $15 a month, for up to 100,000 monthly pageviews and 50 sites. At that step, Business is $39. Both figures are published prices for that step. Every plan includes event and revenue tracking. The trial is 7 days and requires a card. There is no free plan. Higher steps are on the [Fathom alternatives](/alternatives/fathom-analytics/) page.
+Fathom is from $15 a month, for up to 100,000 monthly pageviews and 50 sites, as of 30 November 2026. Team members are unlimited. Every plan includes event and revenue tracking. The trial is 7 days and requires a card. There is no free plan. The [Fathom Analytics review](/reviews/fathom-analytics/) covers the product. Higher steps are on the [Fathom alternatives](/alternatives/fathom-analytics/) page.
 
-Choose between them on sites, seats, and whether revenue has to be on the cheapest plan. Choose DataFast when the point of the install is the payment join.
+Choose between them on site count, and on whether revenue is included on the plan you will actually buy. Choose DataFast when the point of the install is the payment join.
 
 ## PostHog, Mixpanel, and Amplitude
 
