@@ -82,6 +82,7 @@ if (data.schemaType === "Review") {
     },
   };
 }
+const ledeHtml = /[*_\n]|<[a-z]/i.test(data.lede) ? renderMarkdown(data.lede) : "";
 const jsonLd = [
   {
     "@type": "BreadcrumbList",
@@ -101,6 +102,7 @@ const jsonLd = [
   description={data.description}
   ogType="article"
   jsonLd={jsonLd}
+  exactTitle={data.exactTitle === true}
 >
   <main id="main">
     <header class="article-hero">
@@ -116,7 +118,7 @@ const jsonLd = [
             title
           )}
         </h1>
-        <p class="lede">{data.lede}</p>
+        {ledeHtml ? <div class="lede" set:html={ledeHtml} /> : <p class="lede">{data.lede}</p>}
         <p class="byline">
           <span>By <strong>{data.author}</strong></span>
           <span>Updated {updated}</span>
@@ -124,7 +126,7 @@ const jsonLd = [
         </p>
       </div>
     </header>
-    <Tldr items={data.tldr} note={data.tldrNote} />
+    <Tldr items={data.tldr} note={data.tldrNote} title={data.tldrTitle} />
     {data.jobs && data.jobs.length > 0 && <Jobs jobs={data.jobs} />}
     {set && <CompareTable rows={rows(set.ids, set.highlight)} note={set.note} />}
     {data.tools && data.tools.length > 0 && <ToolCards cards={data.tools} />}
@@ -146,7 +148,7 @@ const jsonLd = [
     )}
     <Faq items={data.faqs} />
     <Related items={data.related} />
-    <SourceList extra={data.sources} />
+    <SourceList extra={data.sources} exclusive={data.sourcesExclusive} />
     <section class="band band-cream">
       <div class="article-body">
         <p class="byline">
