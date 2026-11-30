@@ -5,7 +5,7 @@ description: "DataFast vs Amplitude: a $9 revenue plan against 2 million free ev
 kicker: Compare
 lede: "Stay on Amplitude if you use product analytics and you are inside the free 2 million events, or you qualify for the startup year. Choose DataFast if the report you need is which marketing source brought a payment. Amplitude's free plan is not a trial. DataFast's published starting price is $9 a month."
 accent: "DataFast vs Amplitude"
-updated: 2026-11-26
+updated: 2026-11-30
 section: compare
 breadcrumb: DataFast vs Amplitude
 order: 70
@@ -70,6 +70,10 @@ related:
     type: Pricing
     title: Amplitude pricing
     description: Free, Plus, Growth, and the startup year.
+  - href: /reviews/amplitude/
+    type: Reviews
+    title: Amplitude review
+    description: Who the free 2 million events fit, and what Plus adds.
   - href: /alternatives/amplitude/
     type: Alternatives
     title: Amplitude alternatives
@@ -109,4 +113,4 @@ DataFast's published starting price is $9 a month, for 10,000 events. Growth at 
 
 If a person on the team will use product analytics and you are under 2 million events, start on Amplitude Free. Add a card only when a Plus feature or the volume forces it. If the events you would send are marketing pageviews, a site-analytics price is the closer comparison: GA4 is free, and Plausible and Fathom publish pageview prices.
 
-Choose DataFast when you will connect a payment provider and the weekly question is which channel brought customers who paid. The [Amplitude alternatives](/alternatives/amplitude/) page is the wider shortlist. [Mixpanel](/compare/datafast-vs-mixpanel/) is the comparison if you want printed event packs instead of an estimator.
+Choose DataFast when you will connect a payment provider and the weekly question is which channel brought customers who paid. The [Amplitude review](/reviews/amplitude/) is the product page. The [Amplitude alternatives](/alternatives/amplitude/) page is the wider shortlist. [Mixpanel](/compare/datafast-vs-mixpanel/) is the comparison if you want printed event packs instead of an estimator.

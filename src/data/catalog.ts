@@ -134,6 +134,9 @@ const articleVisits: Record<string, ToolId[]> = {
   "reviews/fathom-analytics": ["fathom"],
   "reviews/plausible": ["plausible"],
   "reviews/mixpanel": ["mixpanel"],
+  "reviews/posthog": ["posthog"],
+  "reviews/amplitude": ["amplitude"],
+  "reviews/google-analytics": ["ga4"],
   "compare/datafast-vs-amplitude": ["datafast", "amplitude"],
   "compare/datafast-vs-fathom": ["datafast", "fathom"],
   "compare/datafast-vs-google-analytics": ["datafast", "ga4"],
@@ -244,6 +247,21 @@ export const comparisons: Record<string, { highlight: ToolId; ids: ToolId[]; not
     highlight: "mixpanel",
     ids: ["mixpanel", "posthog", "amplitude", "datafast"],
     note: "Mixpanel’s free cap and the 1.5 million event pack were re-read on mixpanel.com/pricing on 30 November 2026. PostHog and Amplitude headline figures are as of 26 November 2026. DataFast’s headline figure is from the same earlier check.",
+  },
+  "posthog-review": {
+    highlight: "posthog",
+    ids: ["posthog", "mixpanel", "amplitude", "ga4", "datafast"],
+    note: "PostHog’s free allowances and the product analytics calculator were re-read on 30 November 2026. Mixpanel and Amplitude headline figures are from the same day. Standard GA4 is free. DataFast’s headline figure is as of 26 November 2026.",
+  },
+  "amplitude-review": {
+    highlight: "amplitude",
+    ids: ["amplitude", "posthog", "mixpanel", "datafast"],
+    note: "Amplitude’s free plan and Plus starting price were re-read on amplitude.com/pricing on 30 November 2026. PostHog and Mixpanel headline figures are from the same day. DataFast’s headline figure is as of 26 November 2026.",
+  },
+  "ga4-review": {
+    highlight: "ga4",
+    ids: ["ga4", "plausible", "fathom", "posthog", "datafast"],
+    note: "Standard GA4 is free, re-read on Google’s Analytics page on 30 November 2026. Plausible, Fathom, and PostHog headline figures are from the same day. DataFast’s headline figure is as of 26 November 2026.",
   },
   "posthog-pricing": {
     highlight: "posthog",

@@ -5,7 +5,7 @@ description: "Amplitude pricing for founders: 2 million free events, Plus from $
 kicker: Pricing
 lede: "Amplitude's published prices begin at $0. The free plan includes 2 million events a month and is not a trial. Plus has a published starting price of $0 and requires a card. Growth and Enterprise are quotes. If you only need marketing revenue, a product-analytics meter is the wrong price to pay."
 accent: "Amplitude pricing"
-updated: 2026-11-26
+updated: 2026-11-30
 section: pricing
 breadcrumb: Amplitude
 order: 20
@@ -67,6 +67,10 @@ related:
     type: Pricing
     title: Mixpanel pricing
     description: Dollar packs after 1 million events.
+  - href: /reviews/amplitude/
+    type: Reviews
+    title: Amplitude review
+    description: Who the free plan fits, and when Plus is the next step.
   - href: /reviews/datafast/
     type: Reviews
     title: DataFast review
@@ -78,7 +82,7 @@ sources:
     href: https://amplitude.com/startups
 ---
 
-As of 26 November 2026, Amplitude's plans are Free, Plus, Growth, and Enterprise. Every plan includes unlimited seats. The meter that matters is events.
+As of 30 November 2026, Amplitude's plans are Free, Plus, Growth, and Enterprise. The free 2 million events and the Plus starting price of $0 are unchanged from the earlier check. The [Amplitude review](/reviews/amplitude/) is the product check. This page is the plan list. Every plan includes unlimited seats. The meter that matters is events.
 
 ## The free plan
 

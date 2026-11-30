@@ -5,7 +5,7 @@ description: "DataFast vs Google Analytics for founders deciding whether to add 
 kicker: Compare
 lede: "Keep Google Analytics 4 if Google Ads, a warehouse export, or a finished reporting habit is why the tag is there. Add DataFast beside it when you still cannot see which channel brought a paying customer. Replacing GA4 with DataFast deletes the ads report. DataFast is from $9 a month. Standard GA4 is free."
 accent: "DataFast vs Google Analytics"
-updated: 2026-11-26
+updated: 2026-11-30
 section: compare
 breadcrumb: DataFast vs Google Analytics
 order: 40
@@ -78,6 +78,10 @@ related:
     type: Pricing
     title: DataFast pricing
     description: The monthly event ladder.
+  - href: /reviews/google-analytics/
+    type: Reviews
+    title: Google Analytics 4 review
+    description: Whether the free product fits, and what the cookie costs you.
   - href: /reviews/datafast/
     type: Reviews
     title: DataFast review
@@ -109,4 +113,4 @@ DataFast does not replace a product suite. If the gap is behavior inside a logge
 
 ## When the pair is wrong
 
-Skip DataFast if you will not connect payments. A pageview tool will not answer a revenue question, and a revenue tool you never connect will not either. [Plausible](/compare/datafast-vs-plausible/) and [Fathom](/compare/datafast-vs-fathom/) are the lighter traffic comparisons. The [GA4 alternatives](/alternatives/google-analytics/) guide groups the same tools by the report you are missing.
+Skip DataFast if you will not connect payments. A pageview tool will not answer a revenue question, and a revenue tool you never connect will not either. [Plausible](/compare/datafast-vs-plausible/) and [Fathom](/compare/datafast-vs-fathom/) are the lighter traffic comparisons. The [Google Analytics 4 review](/reviews/google-analytics/) is the product check for the free tag. The [GA4 alternatives](/alternatives/google-analytics/) guide groups the same tools by the report you are missing.

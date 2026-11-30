@@ -82,13 +82,17 @@ related:
     type: Pricing
     title: PostHog pricing
     description: The free event allowance and anonymous-event rates.
+  - href: /reviews/google-analytics/
+    type: Reviews
+    title: Google Analytics 4 review
+    description: Whether the free product fits, what it costs, and what you give up.
   - href: /reviews/datafast/
     type: Reviews
     title: DataFast review
     description: Revenue attribution, the price ladder, and the limits.
 ---
 
-Most founders who look for Google Analytics alternatives do not have a traffic problem. They have an attribution problem. Sessions go up, and the payments do not line up with a channel they can name. The tools below are grouped by the report they answer.
+Most founders who look for Google Analytics alternatives do not have a traffic problem. They have an attribution problem. Sessions go up, and the payments do not line up with a channel they can name. The tools below are grouped by the report they answer. If you are still deciding whether the free product fits, the [Google Analytics 4 review](/reviews/google-analytics/) covers the price and what you give up. This page is the shortlist if you may leave.
 
 [GA4](https://marketingplatform.google.com/about/analytics/) is free for smaller teams, with connections into Google's advertising products. Standard GA4 has no monthly list price. Google Analytics 360 is quote-only.
 

@@ -46,6 +46,14 @@ related:
     type: Guides
     title: Marketing attribution tools
     description: how each tool credits a sale
+  - href: /reviews/posthog/
+    type: Reviews
+    title: PostHog review
+    description: The suite, the free allowances, and the first paid events.
+  - href: /reviews/google-analytics/
+    type: Reviews
+    title: Google Analytics 4 review
+    description: The free product, the cookies, and what you give up.
   - href: /reviews/datafast/
     type: Reviews
     title: DataFast review
@@ -255,4 +263,4 @@ List the five questions you asked your analytics tool last month, then sort them
 - **Mostly "which channel made us money":** read our [marketing attribution guide](/guides/marketing-attribution-tools/) and trial a revenue tool like DataFast.
 - **A mix:** split the tools by site and app.
 
-Comparing PostHog with other product analytics tools instead? See our [Mixpanel pricing](/pricing/mixpanel/) and [Amplitude pricing](/pricing/amplitude/) guides.
+Comparing PostHog with other product analytics tools instead? See our [Mixpanel pricing](/pricing/mixpanel/) and [Amplitude pricing](/pricing/amplitude/) guides. The [PostHog review](/reviews/posthog/) is the product check for the suite. The [Google Analytics 4 review](/reviews/google-analytics/) is the product check for the free Google tag. This page is the choice between them.

@@ -5,7 +5,7 @@ description: "PostHog alternatives for founders using one part of the suite. Mix
 kicker: Alternatives
 lede: "Leave PostHog if you installed a suite and only open a traffic chart, or if the usage bill is marketing pageviews you never needed as product events. Stay if replay, flags, or product funnels are in weekly use and the free allowance, or a billing limit, covers you. Mixpanel and Amplitude are the suite-shaped alternatives. DataFast is the revenue alternative."
 accent: "PostHog alternatives"
-updated: 2026-11-26
+updated: 2026-11-30
 section: alternatives
 breadcrumb: PostHog
 order: 20
@@ -82,15 +82,19 @@ related:
     type: Alternatives
     title: Mixpanel alternatives
     description: The other event-analytics shortlist.
+  - href: /reviews/posthog/
+    type: Reviews
+    title: PostHog review
+    description: Who the suite fits, the free allowances, and the first paid events.
   - href: /reviews/datafast/
     type: Reviews
     title: DataFast review
     description: What the revenue tool will not replace.
 ---
 
-PostHog alternatives help only if you know which part of the suite you use. PostHog is product analytics, session replay, feature flags, experiments, and more, with a wide free tier. An alternative that drops the part you open every week is not a savings.
+PostHog alternatives help only if you know which part of the suite you use. PostHog is product analytics, session replay, feature flags, experiments, and more, with a wide free tier. An alternative that drops the part you open every week is not a savings. The [PostHog review](/reviews/posthog/) is the product page. This page is the shortlist if you may leave.
 
-Details below are as of 26 November 2026.
+PostHog figures below are as of 30 November 2026. Neighbor prices are dated on the linked pages.
 
 ## Name the part you actually use
 

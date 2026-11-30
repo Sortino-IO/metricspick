@@ -5,7 +5,7 @@ description: "DataFast vs PostHog: fixed monthly revenue pricing against a free 
 kicker: Compare
 lede: "Choose PostHog if you need product analytics, session replay, or feature flags, and the free allowances cover the month you actually have. Choose DataFast if the only missing report is which marketing source brought a payment. They overlap on the word analytics and diverge on the bill."
 accent: "DataFast vs PostHog"
-updated: 2026-11-26
+updated: 2026-11-30
 section: compare
 breadcrumb: DataFast vs PostHog
 order: 50
@@ -78,6 +78,10 @@ related:
     type: Pricing
     title: DataFast pricing
     description: The fixed monthly ladder.
+  - href: /reviews/posthog/
+    type: Reviews
+    title: PostHog review
+    description: Who the suite fits, and what the free allowances cover.
   - href: /reviews/datafast/
     type: Reviews
     title: DataFast review
@@ -107,4 +111,4 @@ If the PostHog bill is marketing pageviews, a fixed tier for channel revenue can
 
 ## Which bill to accept
 
-Accept PostHog's usage bill when a person on the team will use the suite and you have set a billing limit. Accept DataFast's monthly tier when you will connect a payment provider and you do not want the suite. Keep [GA4](/compare/datafast-vs-google-analytics/) if ads reporting is the other requirement. The [PostHog alternatives](/alternatives/posthog/) page is the leaving checklist.
+Accept PostHog's usage bill when a person on the team will use the suite and you have set a billing limit. Accept DataFast's monthly tier when you will connect a payment provider and you do not want the suite. Keep [GA4](/compare/datafast-vs-google-analytics/) if ads reporting is the other requirement. The [PostHog review](/reviews/posthog/) is the product page. The [PostHog alternatives](/alternatives/posthog/) page is the leaving checklist.

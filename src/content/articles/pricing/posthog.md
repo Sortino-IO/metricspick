@@ -5,7 +5,7 @@ description: "PostHog pricing for founders: 1 million free events, then anonymou
 kicker: Pricing
 lede: "PostHog pricing is a free monthly allowance, then usage. The first million analytics events are free. The next anonymous events are where a small bill can start. Stay on the free plan if those limits cover you. Add a card only when you need the overage, more projects, or a feature that requires it."
 accent: "PostHog pricing"
-updated: 2026-11-26
+updated: 2026-11-30
 section: pricing
 breadcrumb: PostHog
 order: 10
@@ -67,6 +67,10 @@ related:
     type: Pricing
     title: Mixpanel pricing
     description: The other event pack table.
+  - href: /reviews/posthog/
+    type: Reviews
+    title: PostHog review
+    description: Who the suite fits, before you read the rate card.
   - href: /reviews/datafast/
     type: Reviews
     title: DataFast review
@@ -80,7 +84,7 @@ sources:
     href: https://posthog.com/docs/data/anonymous-vs-identified-events
 ---
 
-PostHog pricing is usage, not a seat fee. As of 26 November 2026, the free allowance renews every month whether or not a card is on file. PostHog says the large majority of companies use the product without paying. That is their figure.
+PostHog pricing is usage, not a seat fee. As of 30 November 2026, the free allowance renews every month whether or not a card is on file. The [PostHog review](/reviews/posthog/) is the product check. This page is the rate card. PostHog says the large majority of companies use the product without paying. That is their figure.
 
 ## The free allowances
 
