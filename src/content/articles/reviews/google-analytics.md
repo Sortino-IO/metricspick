@@ -1,6 +1,6 @@
 ---
 title: "Google Analytics 4 review"
-seoTitle: "Google Analytics 4 Review: Free, With Tradeoffs"
+seoTitle: "Google Analytics 4 Review: Should You Keep It or Move On?"
 description: "Google Analytics 4 review of the free product. It suits Google Ads teams, and it uses cookies. See what you give up, and when a lighter tool fits better."
 kicker: Review
 lede: "Standard Google Analytics 4 is free. It suits a team that runs Google Ads or already works in Google's reports. It does not suit a cookieless one-page dashboard, or a product suite with replay and flags. Analytics 360 is a separate, paid enterprise product."

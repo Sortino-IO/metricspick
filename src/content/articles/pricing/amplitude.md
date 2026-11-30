@@ -1,6 +1,7 @@
 ---
 title: "Amplitude pricing"
-seoTitle: "Amplitude Pricing Explained"
+seoTitle: "Amplitude Pricing: What You'll Pay as Your Usage Grows"
+seoDescription: "Amplitude pricing for founders: 2 million free events, Plus from $0, and quoted Growth. See the startup year, and when a marketing analytics bill is enough."
 description: "Amplitude pricing for founders: 2 million free events, Plus from $0, and quoted Growth. See the startup year and when a marketing analytics bill is enough."
 kicker: Pricing
 lede: "Amplitude's published prices begin at $0. The free plan includes 2 million events a month and is not a trial. Plus has a published starting price of $0 and requires a card. Growth and Enterprise are quotes. If you only need marketing revenue, a product-analytics meter is the wrong price to pay."

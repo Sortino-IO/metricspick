@@ -1,6 +1,7 @@
 ---
 title: "PostHog review"
-seoTitle: "PostHog Review: Free for 1 Million Events"
+seoTitle: "PostHog Review: When the Suite Fits, and When It Doesn't"
+seoDescription: "PostHog review: free for 1 million events, with replay and flags in the same suite. See who it fits, what usage costs, and when a simpler bill is enough."
 description: "PostHog review: free for 1 million events, with replay and flags in the same suite. See who it fits, and when a simpler analytics bill is enough."
 kicker: Review
 lede: "PostHog gives you the first million analytics events each month free, plus replay and feature flags. It suits a team that will use events, replay, or feature flags, and can stay inside the free allowances or pay for usage. It does not suit a marketing site that only needs referrers."

@@ -1,6 +1,7 @@
 ---
 title: "DataFast vs Plausible"
-seoTitle: "DataFast vs Plausible"
+seoTitle: "DataFast vs Plausible: Which One Fits Your Site Better?"
+seoDescription: "DataFast vs Plausible, both from $9 a month. One joins payments to a channel. The other is cookieless traffic, with revenue on Business. See which $9 plan fits."
 description: "DataFast vs Plausible, both from $9 a month. One joins payments to a channel. The other is cookieless traffic, with revenue tracking on the Business plan."
 kicker: Compare
 lede: "Choose DataFast if you will connect a payment provider and open revenue by channel every week. Choose Plausible if you want cookieless traffic and can put revenue on the Business plan. Both have a published starting price of $9 a month, and they do not bill the same unit."

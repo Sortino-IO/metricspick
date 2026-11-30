@@ -1,6 +1,7 @@
 ---
 title: "DataFast pricing"
-seoTitle: "DataFast Pricing"
+seoTitle: "DataFast Pricing: What Each Plan Costs, Month by Month"
+seoDescription: "DataFast pricing from the official site: Starter from $9 a month and Growth from $19 for 10,000 events. See every tier, yearly billing, limits, and the trial."
 description: "DataFast pricing from the homepage: Starter from $9 a month and Growth from $19 for 10,000 events. See every tier, yearly billing, plan limits, and the trial."
 kicker: Pricing
 lede: "DataFast pricing is a volume ladder on the homepage: Starter from $9 a month and Growth from $19 a month, for 10,000 events, then higher steps as monthly events grow. Use this page to pick a tier. Use the review if you are still deciding whether the product fits."

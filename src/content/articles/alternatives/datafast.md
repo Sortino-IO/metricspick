@@ -1,6 +1,7 @@
 ---
 title: "DataFast alternatives"
-seoTitle: "DataFast Alternatives"
+seoTitle: "DataFast Alternatives: When to Stay and When to Switch"
+seoDescription: "DataFast alternatives if you want a free ads report, cookieless traffic, or a product suite. See when to stay on Starter from $9 a month, and the tradeoffs."
 description: "DataFast alternatives for cookieless traffic, free ads reports, or a product suite. See when to stay, and how Plausible, Fathom, GA4, and PostHog differ."
 kicker: Alternatives
 lede: "Stay with DataFast if you connect a payment provider and the weekly report is which channel brought a paying customer. Leave if you will not connect payments, you need session replay or feature flags, or you need Google Ads reporting. Plausible and Fathom fit traffic. GA4 is the free ads option. PostHog, Mixpanel, and Amplitude fit the product."

@@ -1,6 +1,7 @@
 ---
 title: "DataFast vs Google Analytics"
-seoTitle: "DataFast vs Google Analytics"
+seoTitle: "DataFast vs Google Analytics: Add It, or Replace the Tag?"
+seoDescription: "DataFast vs Google Analytics for founders on free GA4. Add a $9 revenue tool beside the Google tag, or replace it and lose ads reporting. See which path fits."
 description: "DataFast vs Google Analytics for founders deciding whether to add a paid revenue tool beside free GA4, or to replace the Google tag and lose ads reporting."
 kicker: Compare
 lede: "Keep Google Analytics 4 if Google Ads, a warehouse export, or a finished reporting habit is why the tag is there. Add DataFast beside it when you still cannot see which channel brought a paying customer. Replacing GA4 with DataFast deletes the ads report. DataFast is from $9 a month. Standard GA4 is free."

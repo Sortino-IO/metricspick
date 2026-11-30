@@ -6,6 +6,8 @@ const articles = defineCollection({
   schema: z.object({
     title: z.string(),
     seoTitle: z.string().optional(),
+    /** Meta description. The description field stays the visible card summary. */
+    seoDescription: z.string().optional(),
     description: z.string(),
     kicker: z.string(),
     lede: z.string(),
@@ -74,8 +76,6 @@ const articles = defineCollection({
     sources: z.array(z.object({ label: z.string(), href: z.string() })).optional(),
     /** When true, the sources list is only this article's links. */
     sourcesExclusive: z.boolean().optional(),
-    /** When true, the document title is the SEO title with no brand suffix. */
-    exactTitle: z.boolean().optional(),
   }),
 });
 

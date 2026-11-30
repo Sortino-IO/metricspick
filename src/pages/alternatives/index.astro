@@ -8,10 +8,11 @@ const articles = (await getCollection("articles", ({ data }) => data.section ===
   (a, b) => a.data.order - b.data.order,
 );
 const description =
-  "Analytics alternatives for founders leaving GA4, PostHog, Mixpanel, Plausible, Fathom, or Amplitude. See who should switch, who should stay, and the price.";
+  "Analytics alternatives if you want a lighter report than GA4, a privacy-first script, or a product suite. See who should switch, who should stay, and why.";
 ---
 <Simple
   title="Analytics Alternatives"
+  seoTitle="Analytics Alternatives: Who Should Switch, Who Should Stay"
   description={description}
   kicker="Alternatives"
   lede="Switch when the tool you have is not answering the question you open every week. Stay when it already does. DataFast fits revenue by channel. It does not fit a product analytics suite."

@@ -1,6 +1,7 @@
 ---
 title: "DataFast vs Mixpanel"
-seoTitle: "DataFast vs Mixpanel"
+seoTitle: "DataFast vs Mixpanel: Which Team Should Use Which Tool?"
+seoDescription: "DataFast vs Mixpanel: revenue by channel against event analytics with a free million events. See the first paid pack, and which team should use which product."
 description: "DataFast vs Mixpanel: revenue by channel against event analytics with a free million events. See the first paid pack and which team should use which product."
 kicker: Compare
 lede: "Choose Mixpanel if you analyze product events and you are inside the free million, or you will pay for a Growth pack. Choose DataFast if the report is which marketing source brought a payment and you do not want an event system. One is product analytics. The other is channel revenue."

@@ -114,10 +114,9 @@ const jsonLd = [
 ---
 <Base
   title={data.seoTitle ?? data.title}
-  description={data.description}
+  description={data.seoDescription ?? data.description}
   ogType="article"
   jsonLd={jsonLd}
-  exactTitle={data.exactTitle === true}
 >
   <main id="main">
     <header class="article-hero">

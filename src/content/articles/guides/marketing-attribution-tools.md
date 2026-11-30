@@ -1,6 +1,7 @@
 ---
 title: "Marketing attribution tools"
-seoTitle: "Marketing Attribution Tools"
+seoTitle: "Marketing Attribution Tools: What Each Tool Can Really Show"
+seoDescription: "Marketing attribution tools for founders who need credit for a payment. See what DataFast, GA4, Fathom, Plausible, and PostHog actually show, tool by tool."
 description: "Marketing attribution tools for founders who need credit for a payment. DataFast, GA4, Fathom, Plausible, Mixpanel, PostHog, and Amplitude, by what they show."
 kicker: Guides
 lede: "Pick a marketing attribution tool by the credit you need. DataFast fits a payment joined to a channel or page. GA4 fits ad clicks inside Google's stack. Fathom and Plausible fit a lighter revenue line on a site dashboard. Mixpanel, PostHog, and Amplitude fit a product action, and they are a project, not a snippet."
