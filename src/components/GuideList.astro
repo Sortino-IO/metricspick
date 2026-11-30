@@ -11,8 +11,10 @@ interface Item {
 }
 interface Props {
   items: Item[];
+  /** Show the affiliate line under the first Visit DataFast button. */
+  affiliateNote?: boolean;
 }
-const { items } = Astro.props;
+const { items, affiliateNote = false } = Astro.props;
 const seen = new Set<ToolId>();
 const listed = items.map((item) => ({
   ...item,
@@ -31,7 +33,9 @@ const listed = items.map((item) => ({
           <h3>{item.title}</h3>
           <p>{item.description}</p>
           <div class="visit-row">
-            {item.visits?.map((id) => <VisitTool id={id} placement="guide-list" />)}
+            {item.visits?.map((id) => (
+              <VisitTool id={id} placement="guide-list" note={affiliateNote && id === "datafast"} />
+            ))}
             <Button href={item.href} variant="secondary" size="sm" label={`Read guide: ${item.title}`}>
               Read guide
             </Button>

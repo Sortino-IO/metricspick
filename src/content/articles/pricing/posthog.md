@@ -14,7 +14,7 @@ tldr:
   - "Anonymous events from 1 to 2 million are $0.00005 each on the published card."
   - "Session replay includes 5,000 recordings a month free. Flags include 1 million requests."
   - "The free plan drops usage past the allowance. Pay-as-you-go bills the overage."
-tldrNote: "Rates as of 26 November 2026, from posthog.com/pricing and the product-analytics pricing doc."
+tldrNote: "Rates as of 26 November 2026, from posthog.com/pricing and the product-analytics pricing doc. Links to DataFast are affiliate links."
 comparison: posthog-pricing
 ladders:
   - posthog

@@ -14,7 +14,7 @@ tldr:
   - "GA4 is the pick when the payment is downstream of Google Ads."
   - "Fathom includes revenue tracking on all plans. Plausible puts that feature on Business."
   - "Mixpanel, PostHog, and Amplitude can attribute product events. They are a project."
-tldrNote: "These tools use different credit rules. This guide does not rank them on accuracy. Details as of 26 November 2026."
+tldrNote: "These tools use different credit rules. This guide does not rank them on accuracy. Details as of 26 November 2026. Links to DataFast are affiliate links."
 jobs:
   - title: Credit a payment
     body: You want the channel, campaign, or page that showed up when money arrived.
@@ -63,8 +63,6 @@ faqs:
     a: "DataFast, once you connect a documented payment provider. Starter is from $9 a month for 10,000 events. Fathom lists revenue tracking on every plan, from $15 a month. Plausible puts it on Business. See the [DataFast review](/reviews/datafast/) and [DataFast vs Plausible](/compare/datafast-vs-plausible/)."
   - q: Do I need cookies?
     a: "Long gaps between the first visit and the payment are harder without a stable identifier. The [cookieless guide](/guides/cookieless-analytics/) is that tradeoff. GA4's standard tag uses cookies."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino."
 related:
   - href: /reviews/datafast/
     type: Reviews
@@ -107,7 +105,7 @@ Write the question in one sentence before you compare prices.
 
 ## DataFast for the payment join
 
-DataFast is built for the first question. Starter is $9 a month and Growth is $19 a month. Both figures are published starting prices for 10,000 events. You connect Stripe, Lemon Squeezy, Polar, Shopify, or send payments through the API. You give up replay, flags, and Google Ads reporting. The [pricing page](/pricing/datafast/) is the ladder. The [review](/reviews/datafast/) is the product. The link is an affiliate link. The [alternatives](/alternatives/datafast/) page is where to go if the payment join is not what you wanted.
+DataFast is built for the first question. Starter is $9 a month and Growth is $19 a month. Both figures are published starting prices for 10,000 events. You connect Stripe, Lemon Squeezy, Polar, Shopify, or send payments through the API. You give up replay, flags, and Google Ads reporting. The [pricing page](/pricing/datafast/) is the ladder. The [review](/reviews/datafast/) is the product. The [alternatives](/alternatives/datafast/) page is where to go if the payment join is not what you wanted.
 
 ## GA4 when ads are the system
 

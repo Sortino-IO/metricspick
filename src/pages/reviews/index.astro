@@ -15,7 +15,7 @@ const articles = (await getCollection("articles", ({ data }) => data.section ===
   lede="A review here covers the public product: price, docs, and who it fits. DataFast fits revenue by channel. GA4 is the free ads tool. PostHog and Amplitude fit product work. Fathom and Plausible fit cookieless traffic. Mixpanel fits product events."
   crumbs={[{ href: "/", label: "Home" }, { label: "Reviews" }]}
 >
-  <p>DataFast is listed first because it is the revenue tool this site recommends, and because some links to it earn a commission. The <a href="/reviews/datafast/">DataFast review</a> is about datafa.st, Marc Lou's analytics product. It is not the Arizona IT company and it is not the Ecuador payments company that share the name. The price ladder lives on the <a href="/pricing/datafast/">DataFast pricing</a> page.</p>
+  <p>DataFast is listed first because it is the revenue tool this site recommends. The <a href="/reviews/datafast/">DataFast review</a> is about datafa.st, Marc Lou's analytics product. It is not the Arizona IT company and it is not the Ecuador payments company that share the name. The price ladder lives on the <a href="/pricing/datafast/">DataFast pricing</a> page.</p>
   <p>The other reviews are product pages, not switching guides. The <a href="/reviews/google-analytics/">Google Analytics 4 review</a> covers the free product. The <a href="/reviews/posthog/">PostHog review</a> and the <a href="/reviews/amplitude/">Amplitude review</a> cover product suites, next to the <a href="/reviews/mixpanel/">Mixpanel review</a>. The <a href="/reviews/fathom-analytics/">Fathom Analytics review</a> and the <a href="/reviews/plausible/">Plausible analytics review</a> cover cookieless site analytics. If you already want to leave a tool, start with <a href="/alternatives/">alternatives</a>. Side-by-side choices are in <a href="/compare/">compare</a>.</p>
   <section slot="wide" class="band band-yellow">
     <div class="article-wide">
@@ -27,6 +27,7 @@ const articles = (await getCollection("articles", ({ data }) => data.section ===
           description: article.data.description,
           visits: visitIdsForArticle(article.id),
         }))}
+        affiliateNote
       />
     </div>
   </section>

@@ -14,7 +14,7 @@ tldr:
   - "Plausible fits a cookieless traffic dashboard. Revenue tracking is on Business."
   - "At the first step, both Starter prices are $9 a month. DataFast meters events. Plausible meters pageviews."
   - "Neither one replaces PostHog, Mixpanel, or Amplitude."
-tldrNote: "Prices and plan gates as of 26 November 2026. DataFast links are affiliate links."
+tldrNote: "Prices and plan gates as of 26 November 2026. Links to DataFast are affiliate links."
 jobs:
   - title: Payment joined to a source
     body: The weekly question is which channel brought customers who paid.
@@ -32,7 +32,7 @@ comparison: datafast-vs-plausible
 tools:
   - id: datafast
     title: "DataFast, if revenue is the product"
-    blurb: "Starter from $9 a month at 10,000 events. The button is an affiliate link."
+    blurb: "Starter from $9 a month at 10,000 events."
     cta: "Visit DataFast"
     placement: datafast-vs-plausible-card
     featured: true
@@ -58,8 +58,6 @@ faqs:
     a: "DataFast is built around the payment, once you connect a provider. On Plausible, revenue tracking, funnels, journeys, custom properties, the Stats API, and Data Studio are Business features. Starter and Growth are the site and team plans."
   - q: Which one is cookieless?
     a: "Plausible uses no cookies. DataFast's default script uses cookies. Its cookieless script avoids a cookie for the visitor id and is less reliable for revenue journeys that last weeks. The [cookieless guide](/guides/cookieless-analytics/) is that tradeoff."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino. Plausible links on this site do not."
 related:
   - href: /pricing/datafast/
     type: Pricing

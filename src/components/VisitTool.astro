@@ -7,13 +7,22 @@ interface Props {
   id: ToolId;
   placement?: string;
   size?: "md" | "sm";
+  /** Small line under this button. Use only for the first DataFast visit on a page with no summary box. */
+  note?: boolean;
 }
-const { id, placement = "visit", size = "sm" } = Astro.props;
+const { id, placement = "visit", size = "sm", note = false } = Astro.props;
 const tool = tools[id];
 const label = `Visit ${tool.name}`;
 ---
 {tool.affiliate ? (
-  <AffiliateLink placement={placement} size={size}>{label}</AffiliateLink>
+  note ? (
+    <span class="visit-affiliate">
+      <AffiliateLink placement={placement} size={size}>{label}</AffiliateLink>
+      <span class="affiliate-note">Links to DataFast are affiliate links.</span>
+    </span>
+  ) : (
+    <AffiliateLink placement={placement} size={size}>{label}</AffiliateLink>
+  )
 ) : tool.site ? (
   <Button href={tool.site} size={size} rel="nofollow noopener" target="_blank">{label}</Button>
 ) : null}

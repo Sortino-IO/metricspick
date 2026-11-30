@@ -3,7 +3,7 @@ title: "PostHog review"
 seoTitle: "PostHog Review: Free for 1 Million Events"
 description: "PostHog review: free for 1 million events, with replay and flags in the same suite. See who it fits, and when a simpler analytics bill is enough."
 kicker: Review
-lede: "A PostHog review is a product-suite decision. PostHog suits a team that will use events, replay, or feature flags, and can stay inside the free allowances or pay for usage. It does not suit a marketing site that only needs referrers. The first million analytics events each month are free."
+lede: "PostHog gives you the first million analytics events each month free, plus replay and feature flags. It suits a team that will use events, replay, or feature flags, and can stay inside the free allowances or pay for usage. It does not suit a marketing site that only needs referrers."
 accent: "PostHog"
 updated: 2026-11-30
 section: reviews
@@ -55,7 +55,7 @@ tools:
     href: /reviews/amplitude/
   - id: datafast
     title: "DataFast, for channel revenue"
-    blurb: "From $9 a month when the report is revenue by channel, not the suite. The button is an affiliate link."
+    blurb: "From $9 a month when the report is revenue by channel, not the suite."
     cta: "Visit DataFast"
     placement: posthog-review-datafast
     secondaryHref: /compare/datafast-vs-posthog/
@@ -72,8 +72,6 @@ faqs:
     a: "The product analytics calculator prices the first million events at $0 and events from 1 to 2 million at $0.00005 each. At 1.5 million events, the extra 500,000 cost $25 before replay, flags, or other products. Anonymous events can cost up to 4 times less than identified events. The first million is free either way. Check current pricing for identified events above that million."
   - q: How does PostHog compare with GA4?
     a: "Standard GA4 is free and connects to Google Ads. PostHog is the product suite, free inside a large allowance, then usage-priced. Many teams run both. The matchup is [PostHog vs Google Analytics](/compare/posthog-vs-google-analytics/). The [Google Analytics 4 review](/reviews/google-analytics/) is the GA4 product page."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino. PostHog links on this page do not. The [disclosure](/affiliate-disclosure/) explains the commission."
 related:
   - href: /pricing/posthog/
     type: Pricing
@@ -105,8 +103,6 @@ sources:
 ---
 
 PostHog is a product suite, not a one-page traffic script. You can record events, watch session replays, ship feature flags, run experiments, collect surveys, and track errors in the same account. Start a PostHog review with the part someone will actually open. A referrer chart is a different product. Details are as of 30 November 2026. There is no star rating.
-
-Some links to DataFast are affiliate links. If you subscribe through one of them, MetricsPick may earn a commission at no extra cost to you. Links to PostHog are not affiliate links.
 
 ## What you get before a card
 

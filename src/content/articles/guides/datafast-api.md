@@ -14,7 +14,7 @@ tldr:
   - "A df_ key is for one website. A dft_ token is for the account, the CLI, and agents."
   - "Custom goals use POST /api/v1/goals. Custom payments use POST /api/v1/payments."
   - "API, CLI, and MCP are on both the $9 Starter card and the $19 Growth card at 10,000 events."
-tldrNote: "Checked against the DataFast docs on 26 November 2026. Links to datafa.st are affiliate links. Do not paste a real token into a page or a chat."
+tldrNote: "Checked against the DataFast docs on 26 November 2026. Links to DataFast are affiliate links. Do not paste a real token into a page or a chat."
 barMetric: datafast-sites
 jobs:
   - title: Send a goal or a payment from your server
@@ -32,7 +32,7 @@ jobs:
 tools:
   - id: datafast
     title: "DataFast, open the docs"
-    blurb: "Keys are created in the account, not on this page. The button is an affiliate link."
+    blurb: "Keys are created in the account, not on this page."
     cta: "Visit DataFast"
     placement: datafast-api-card
     featured: true
@@ -53,8 +53,6 @@ faqs:
     a: "Use a df_ website key for one site: analytics, goals, payments, and identify. Use a dft_ account token when you manage websites, funnels, alerts, or an agent. On website routes, a dft_ token has to pass a website id. A df_ key does not."
   - q: Does the API cost extra?
     a: "There is no separate public API fee. As of 26 November 2026, both 10,000-event cards include API, CLI, and MCP. Starter is $9 a month and Growth is $19. Both figures are published prices for 10,000 monthly events. Events you send still count toward the allowance. See [DataFast pricing](/pricing/datafast/)."
-  - q: Are these affiliate links?
-    a: "Links to datafa.st on this page use via=sortino. The [disclosure](/affiliate-disclosure/) explains the commission. The [review](/reviews/datafast/) is the product, and the [alternatives](/alternatives/datafast/) page is the shortlist if you wanted a different API."
 related:
   - href: /guides/datafast-mcp/
     type: Guides

@@ -14,7 +14,7 @@ tldr:
   - "Plus has a published starting price of $0, requires a card, and scales toward 70 million events."
   - "DataFast is from $9 a month at 10,000 events, for revenue by channel."
   - "Qualifying startups can get one year of Amplitude Growth at no cost."
-tldrNote: "Plans as of 26 November 2026. DataFast links are affiliate links."
+tldrNote: "Plans as of 26 November 2026. Links to DataFast are affiliate links."
 jobs:
   - title: Product analytics under 2 million events
     body: The free plan's feature list covers the reports you open.
@@ -32,7 +32,7 @@ comparison: datafast-vs-amplitude
 tools:
   - id: datafast
     title: "DataFast, for channel revenue"
-    blurb: "Starter from $9 a month. Not an Amplitude feature match. The button is an affiliate link."
+    blurb: "Starter from $9 a month. Not an Amplitude feature match."
     cta: "Visit DataFast"
     placement: datafast-vs-amplitude-card
     featured: true
@@ -63,8 +63,6 @@ faqs:
     a: "Plus has a published starting price of $0, includes the first 2 million events, and requires a card. It scales up to 70 million events. Growth and Enterprise are quoted. Dollar amounts above the free allowance come from Amplitude's calculator, not a single public rate."
   - q: When is DataFast the relevant comparison?
     a: "When the report is revenue by channel rather than product analytics. Starter is $9 a month at 10,000 events. See the [pricing ladder](/pricing/datafast/), the [Amplitude alternatives](/alternatives/amplitude/), and the [review](/reviews/datafast/)."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino. Amplitude links on this site do not."
 related:
   - href: /pricing/amplitude/
     type: Pricing

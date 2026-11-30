@@ -14,7 +14,7 @@ tldr:
   - "Mixpanel publishes dollar packs after a free million events."
   - "DataFast is from $9 a month for revenue by channel, not for cohorts."
   - "Amplitude Free is 2 million events a month, with no card."
-tldrNote: "Amplitude plans as of 26 November 2026."
+tldrNote: "Amplitude plans as of 26 November 2026. Links to DataFast are affiliate links."
 jobs:
   - title: A published rate
     body: You want the price in writing after the free allowance.
@@ -49,7 +49,7 @@ tools:
     href: /alternatives/mixpanel/
   - id: datafast
     title: "DataFast, for channel revenue"
-    blurb: "Fixed monthly tiers for revenue attribution. Not an Amplitude feature match. The button is an affiliate link."
+    blurb: "Fixed monthly tiers for revenue attribution. Not an Amplitude feature match."
     cta: "Visit DataFast"
     placement: amplitude-alt-card
     featured: true
@@ -65,8 +65,6 @@ faqs:
     a: "The Free plan includes 2 million events a month, no card, and no time limit, plus 10,000 monthly session replays and limited experiments, guides, and surveys. Plus has a published starting price of $0 and requires a card. Growth and Enterprise are quoted."
   - q: When should a marketing site skip Amplitude?
     a: "When the report is referrers or revenue by channel. GA4 is free. Plausible and Fathom publish pageview prices. DataFast is from $9 a month for the payment join. See the [Google Analytics alternatives](/alternatives/google-analytics/) and the [attribution guide](/guides/marketing-attribution-tools/)."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino. Amplitude links on this site do not."
 related:
   - href: /pricing/amplitude/
     type: Pricing
@@ -114,7 +112,7 @@ Startups with fewer than 20 employees and less than $10 million raised can apply
 
 ## DataFast if you did not need Amplitude
 
-DataFast is from $9 a month for 10,000 events. It is built for which channel brought a payment. It will not give you behavioral cohorts, replay, or Amplitude's experiment tools. Choose it when the events you were about to send were marketing visits and payments. The comparison is [DataFast vs Amplitude](/compare/datafast-vs-amplitude/). The [review](/reviews/datafast/) is the product note. The link is an affiliate link.
+DataFast is from $9 a month for 10,000 events. It is built for which channel brought a payment. It will not give you behavioral cohorts, replay, or Amplitude's experiment tools. Choose it when the events you were about to send were marketing visits and payments. The comparison is [DataFast vs Amplitude](/compare/datafast-vs-amplitude/). The [review](/reviews/datafast/) is the product note.
 
 ## GA4, Plausible, and Fathom for the marketing site
 

@@ -14,7 +14,7 @@ tldr:
   - "Plausible and Fathom are the closer traffic alternatives. Revenue is on Plausible Business and on every Fathom plan."
   - "GA4 is the free alternative when Google Ads is the channel."
   - "PostHog, Mixpanel, and Amplitude are alternatives only if you need product analytics."
-tldrNote: "DataFast prices as of 26 November 2026, from the DataFast homepage."
+tldrNote: "DataFast prices as of 26 November 2026, from the DataFast homepage. Links to DataFast are affiliate links."
 jobs:
   - title: Keep the revenue report
     body: You will connect Stripe or another documented provider and open channel revenue every week.
@@ -32,7 +32,7 @@ comparison: datafast-alternatives
 tools:
   - id: datafast
     title: "DataFast, when revenue is still the report"
-    blurb: "Stay if you will connect a payment provider. The button is an affiliate link."
+    blurb: "Stay if you will connect a payment provider."
     cta: "Visit DataFast"
     placement: datafast-alternatives-card
     featured: true
@@ -68,8 +68,6 @@ faqs:
     a: "When DataFast is already answering the revenue question and the event bill is one you understand. The [pricing page](/pricing/datafast/) is that bill."
   - q: Is there a free DataFast alternative?
     a: "GA4's standard product is free. Umami self-hosting is free. DataFast's terms describe a 14-day trial, not an ongoing free tier. PostHog, Mixpanel, and Amplitude have large free event allowances, and they are product-analytics products."
-  - q: Are the links affiliate links?
-    a: "Links to datafa.st are, with via=sortino. Plausible, Fathom, Google, PostHog, Mixpanel, Amplitude, Simple Analytics, and Umami are cited as alternatives, not as paid placements."
 related:
   - href: /compare/datafast-vs-plausible/
     type: Compare

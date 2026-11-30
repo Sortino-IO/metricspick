@@ -3,7 +3,7 @@ title: "Mixpanel review"
 seoTitle: "Mixpanel Review: Free for 1 Million Events"
 description: "Mixpanel review for product teams. Free for 1 million events, then $100 a month at 1.5 million on a yearly plan. See who should stay and who should not buy it."
 kicker: Review
-lede: "A Mixpanel review is a product-analytics decision. Mixpanel suits a team that will send events and can stay inside the free million, or will pay for a Growth pack. It does not suit a marketing site that only needs referrers. The free plan covers 1 million events a month."
+lede: "Mixpanel is free for up to 1 million events a month. It suits a team that will send events and stay inside the free million, or pay for a Growth pack. It does not suit a marketing site that only needs referrers."
 accent: "Mixpanel"
 updated: 2026-11-30
 section: reviews
@@ -55,7 +55,7 @@ tools:
     href: /alternatives/amplitude/
   - id: datafast
     title: "DataFast, for channel revenue"
-    blurb: "From $9 a month when the report is revenue by channel, not cohorts. The button is an affiliate link."
+    blurb: "From $9 a month when the report is revenue by channel, not cohorts."
     cta: "Visit DataFast"
     placement: mixpanel-review-datafast
     secondaryHref: /compare/datafast-vs-mixpanel/
@@ -72,8 +72,6 @@ faqs:
     a: "Growth's published starting price is $0, with 1 million events included. The next slider step is 1.5 million events: $100 a month on yearly billing, or $140 on monthly billing. Both figures are published prices for that step. Yearly billing at 1.5 million is $1,200 for the year."
   - q: Does the free plan include attribution?
     a: "Multi-touch attribution is not available on Free. It is available on Growth and Enterprise. That is a different report from revenue by marketing source. The [attribution guide](/guides/marketing-attribution-tools/) separates the two. [DataFast vs Mixpanel](/compare/datafast-vs-mixpanel/) is the channel-revenue matchup."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino. Mixpanel links on this page do not. The [disclosure](/affiliate-disclosure/) explains the commission."
 related:
   - href: /pricing/mixpanel/
     type: Pricing
@@ -107,8 +105,6 @@ sources:
 ---
 
 Mixpanel is product analytics for an app, not a snippet for a marketing site. You send events, then read funnels, retention, cohorts, session replay, experiments, and feature flags. Start a Mixpanel review with that unit. Pageviews on a blog are a different bill. Details are as of 30 November 2026. There is no star rating.
-
-Some links to DataFast are affiliate links. If you subscribe through one of them, MetricsPick may earn a commission at no extra cost to you. Links to Mixpanel are not affiliate links.
 
 ## What you are buying
 

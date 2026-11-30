@@ -3,7 +3,7 @@ title: "Amplitude review"
 seoTitle: "Amplitude Review: Free for 2 Million Events"
 description: "Amplitude review for product teams: free for 2 million events a month, no card and no time limit. See who it fits, what Plus adds, and when a lighter tool fits."
 kicker: Review
-lede: "An Amplitude review starts with the free plan. Amplitude suits a product team inside 2 million events a month, or one that will add a card for Plus. It does not suit a marketing site that only needs referrers. The free plan is $0, with no card and no time limit."
+lede: "Amplitude is free for up to 2 million events a month, with no card and no time limit. It suits a product team inside 2 million events a month, or one that will add a card for Plus. It does not suit a marketing site that only needs referrers."
 accent: "Amplitude"
 updated: 2026-11-30
 section: reviews
@@ -55,7 +55,7 @@ tools:
     href: /reviews/mixpanel/
   - id: datafast
     title: "DataFast, for channel revenue"
-    blurb: "From $9 a month when the report is revenue by channel, not cohorts. The button is an affiliate link."
+    blurb: "From $9 a month when the report is revenue by channel, not cohorts."
     cta: "Visit DataFast"
     placement: amplitude-review-datafast
     secondaryHref: /compare/datafast-vs-amplitude/
@@ -72,8 +72,6 @@ faqs:
     a: "Plus has a published starting price of $0. The first 2 million events are free, a card is required, and the plan scales to 70 million events. Added items on the card include custom events, 20 behavioral cohorts, alerts, heatmaps, and 2 years of data retention. There is no single public dollar rate for every step above the free allowance. Check current pricing in Amplitude's calculator for that total. Growth and Enterprise are quotes."
   - q: Who qualifies for the startup year?
     a: "Startups with fewer than 20 employees and less than $10 million raised can get one year of Growth at no cost, with no card. The year is metered at up to 100 million events a month or 200,000 monthly tracked users. Those are alternative meters, not a conversion rate. The [pricing guide](/pricing/amplitude/) has the same rules."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino. Amplitude links on this page do not. The [disclosure](/affiliate-disclosure/) explains the commission."
 related:
   - href: /pricing/amplitude/
     type: Pricing
@@ -103,8 +101,6 @@ sources:
 ---
 
 Amplitude is product analytics with a large free event tier. You send events from a product, then read funnels, retention, cohorts, replay, and experiments. An Amplitude review is the wrong page if the only question is which blog post brought a signup. Details are as of 30 November 2026. There is no star rating.
-
-Some links to DataFast are affiliate links. If you subscribe through one of them, MetricsPick may earn a commission at no extra cost to you. Links to Amplitude are not affiliate links.
 
 ## What the free plan includes
 

@@ -20,7 +20,7 @@ tldr:
   - "**Pick PostHog** if your product team needs events, replays, feature flags, or A/B tests."
   - "**Run both** if your marketing site and your product need different answers."
   - "**Add DataFast** if you want revenue tied to the channel or page that drove it, without building it yourself."
-tldrNote: "Standard GA4 is free. PostHog is free up to 1 million analytics events a month, then usage-based."
+tldrNote: "Standard GA4 is free. PostHog is free up to 1 million analytics events a month, then usage-based. Links to DataFast are affiliate links."
 faqs:
   - q: "Is PostHog a good Google Analytics alternative?"
     a: "For product analytics, yes. PostHog goes deeper on in-app behavior and adds replay, flags, and experiments. For a marketing site that depends on Google Ads, GA4 is still the better fit. See [GA4 alternatives](/alternatives/google-analytics/) and [PostHog alternatives](/alternatives/posthog/) for other options."
@@ -252,7 +252,6 @@ Consider DataFast if you've tried both and still can't see which channels drive 
 
 <div class="visit-row">
 <a class="btn btn-primary btn-sm datafast-cta" href="https://datafa.st/?via=sortino" rel="sponsored nofollow noopener" target="_blank" data-placement="posthog-vs-ga-cta">Visit DataFast</a>
-<em>(affiliate link)</em>
 </div>
 
 ## How to decide

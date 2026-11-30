@@ -14,7 +14,7 @@ tldr:
   - "Amplitude is free for 2 million events, then quoted above the free allowance."
   - "DataFast is from $9 a month for channel revenue, not for cohorts."
   - "Mixpanel Free is up to 1 million events. The first paid pack is 1.5 million."
-tldrNote: "Mixpanel packs as of 26 November 2026."
+tldrNote: "Mixpanel packs as of 26 November 2026. Links to DataFast are affiliate links."
 jobs:
   - title: Another product suite
     body: You still need events, and you want a different bill or a wider suite.
@@ -47,7 +47,7 @@ tools:
     href: /alternatives/amplitude/
   - id: datafast
     title: "DataFast, for channel revenue"
-    blurb: "A small fixed tier when the report is revenue by channel. The button is an affiliate link."
+    blurb: "A small fixed tier when the report is revenue by channel."
     cta: "Visit DataFast"
     placement: mixpanel-alt-card
     featured: true
@@ -63,8 +63,6 @@ faqs:
     a: "PostHog or Amplitude. PostHog prices anonymous events after a free million. Amplitude is free to 2 million events. See [PostHog alternatives](/alternatives/posthog/) and [Amplitude alternatives](/alternatives/amplitude/)."
   - q: When is DataFast the Mixpanel alternative?
     a: "When the report is revenue by marketing source, not cohorts. DataFast is from $9 a month at 10,000 events. It is not a full Mixpanel replacement. See [DataFast vs Mixpanel](/compare/datafast-vs-mixpanel/) and the [review](/reviews/datafast/)."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino."
 related:
   - href: /pricing/mixpanel/
     type: Pricing
@@ -110,7 +108,7 @@ If you are close to 1 million, watch the meter before a launch. The [pricing pag
 
 ## If you wanted revenue by channel
 
-DataFast is from $9 a month for 10,000 events. It joins payments to marketing sources. It does not include Mixpanel's cohorts. Choose it when the campaign question is the one you open, and you will not instrument the product. The comparison is [DataFast vs Mixpanel](/compare/datafast-vs-mixpanel/). The [attribution guide](/guides/marketing-attribution-tools/) separates multi-touch on Growth from a marketing-side revenue report. The [review](/reviews/datafast/) covers the cap. The link is an affiliate link.
+DataFast is from $9 a month for 10,000 events. It joins payments to marketing sources. It does not include Mixpanel's cohorts. Choose it when the campaign question is the one you open, and you will not instrument the product. The comparison is [DataFast vs Mixpanel](/compare/datafast-vs-mixpanel/). The [attribution guide](/guides/marketing-attribution-tools/) separates multi-touch on Growth from a marketing-side revenue report. The [review](/reviews/datafast/) covers the cap.
 
 ## If Mixpanel was only on the marketing site
 

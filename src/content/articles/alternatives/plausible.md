@@ -14,7 +14,7 @@ tldr:
   - "DataFast fits revenue by channel from $9 a month, with cookies on the default script."
   - "GA4 is the free option if you will live with cookies and Google's reports."
   - "PostHog is a different product: a suite, not a one-page traffic dashboard."
-tldrNote: "Plausible prices as of 26 November 2026, from the homepage volume control."
+tldrNote: "Plausible prices as of 26 November 2026, from the homepage volume control. Links to DataFast are affiliate links."
 jobs:
   - title: Same dashboard, more sites
     body: Fifty sites on the entry plan matters more than a $9 sticker.
@@ -44,7 +44,7 @@ tools:
     href: /alternatives/fathom-analytics/
   - id: datafast
     title: "DataFast, for channel revenue"
-    blurb: "From $9 a month at 10,000 events. The button is an affiliate link."
+    blurb: "From $9 a month at 10,000 events."
     cta: "Visit DataFast"
     placement: plausible-alt-card
     featured: true
@@ -65,8 +65,6 @@ faqs:
     a: "Fathom lists event and revenue tracking on every plan, from $15 a month for up to 100,000 pageviews and 50 sites. DataFast is built around the payment join, from $9 a month for 10,000 events. Plausible keeps revenue tracking on Business. See [DataFast vs Plausible](/compare/datafast-vs-plausible/)."
   - q: Is there a free Plausible alternative?
     a: "Standard GA4 is free and uses cookies. PostHog, Mixpanel, and Amplitude have large free event allowances and are product-analytics products. The [Google Analytics alternatives](/alternatives/google-analytics/) guide starts from the free option."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino. Plausible, Fathom, Google, and PostHog links on this site do not."
 related:
   - href: /compare/datafast-vs-plausible/
     type: Compare
@@ -106,7 +104,7 @@ Fathom is from $15 a month for up to 100,000 pageviews and 50 sites, with unlimi
 
 ## DataFast when revenue is why you would buy Business
 
-DataFast Starter is $9 a month and Growth is $19 a month. Both figures are published starting prices for 10,000 events. Connecting a documented payment provider is how you get channel revenue, on those plans, not on a higher analytics tier. You give up Plausible's default cookieless design unless you use DataFast's cookieless script, which is weaker for long journeys. The comparison is [DataFast vs Plausible](/compare/datafast-vs-plausible/). The [review](/reviews/datafast/) is the product note. The link is an affiliate link.
+DataFast Starter is $9 a month and Growth is $19 a month. Both figures are published starting prices for 10,000 events. Connecting a documented payment provider is how you get channel revenue, on those plans, not on a higher analytics tier. You give up Plausible's default cookieless design unless you use DataFast's cookieless script, which is weaker for long journeys. The comparison is [DataFast vs Plausible](/compare/datafast-vs-plausible/). The [review](/reviews/datafast/) is the product note.
 
 ## GA4 and PostHog
 
