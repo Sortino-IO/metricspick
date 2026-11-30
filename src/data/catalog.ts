@@ -109,8 +109,16 @@ export type PlanUnit = "events" | "pageviews";
 export interface PlanMetrics {
   /** Published starting monthly price in USD. 0 when the entry plan is free. */
   startingMonthlyUsd: number;
-  /** Events included on a free plan. Null when there is no free plan. */
+  /**
+   * Events included on a free plan. Null when there is no free plan.
+   * Also null when `freeEventsPublished` is false, which means no comparable figure exists.
+   */
   freeMonthlyEvents: number | null;
+  /**
+   * False when the vendor has not published a free-event allowance or a "no free plan".
+   * GA4 is false: this file does not store an event cap, so free-event charts leave it out.
+   */
+  freeEventsPublished: boolean;
   /** Units on the entry plan. Null when this file does not publish a unit cap we chart. */
   entryPlanUnits: number | null;
   entryPlanUnit: PlanUnit | null;
@@ -127,6 +135,7 @@ export const planMetrics: Record<ToolId, PlanMetrics> = {
   datafast: {
     startingMonthlyUsd: 9,
     freeMonthlyEvents: null,
+    freeEventsPublished: true,
     entryPlanUnits: 10_000,
     entryPlanUnit: "events",
     entryPlanSites: 1,
@@ -135,6 +144,7 @@ export const planMetrics: Record<ToolId, PlanMetrics> = {
   plausible: {
     startingMonthlyUsd: 9,
     freeMonthlyEvents: null,
+    freeEventsPublished: true,
     entryPlanUnits: 10_000,
     entryPlanUnit: "pageviews",
     entryPlanSites: 1,
@@ -143,6 +153,7 @@ export const planMetrics: Record<ToolId, PlanMetrics> = {
   fathom: {
     startingMonthlyUsd: 15,
     freeMonthlyEvents: null,
+    freeEventsPublished: true,
     entryPlanUnits: 100_000,
     entryPlanUnit: "pageviews",
     entryPlanSites: 50,
@@ -151,6 +162,7 @@ export const planMetrics: Record<ToolId, PlanMetrics> = {
   posthog: {
     startingMonthlyUsd: 0,
     freeMonthlyEvents: 1_000_000,
+    freeEventsPublished: true,
     entryPlanUnits: 1_000_000,
     entryPlanUnit: "events",
     entryPlanSites: null,
@@ -159,6 +171,7 @@ export const planMetrics: Record<ToolId, PlanMetrics> = {
   ga4: {
     startingMonthlyUsd: 0,
     freeMonthlyEvents: null,
+    freeEventsPublished: false,
     entryPlanUnits: null,
     entryPlanUnit: null,
     entryPlanSites: null,
@@ -167,6 +180,7 @@ export const planMetrics: Record<ToolId, PlanMetrics> = {
   mixpanel: {
     startingMonthlyUsd: 0,
     freeMonthlyEvents: 1_000_000,
+    freeEventsPublished: true,
     entryPlanUnits: 1_000_000,
     entryPlanUnit: "events",
     entryPlanSites: null,
@@ -175,6 +189,7 @@ export const planMetrics: Record<ToolId, PlanMetrics> = {
   amplitude: {
     startingMonthlyUsd: 0,
     freeMonthlyEvents: 2_000_000,
+    freeEventsPublished: true,
     entryPlanUnits: 2_000_000,
     entryPlanUnit: "events",
     entryPlanSites: null,
@@ -570,8 +585,12 @@ function assertPlanMetrics() {
     throw new Error(`Amplitude entry row changed: ${amplitude.join("|")}`);
   }
   if (tools.ga4.priceLabel !== "Free") throw new Error("GA4 price label changed");
-  if (planMetrics.ga4.freeMonthlyEvents !== null || planMetrics.ga4.entryPlanUnits !== null) {
+  if (planMetrics.ga4.freeMonthlyEvents !== null || planMetrics.ga4.entryPlanUnits !== null || planMetrics.ga4.freeEventsPublished) {
     throw new Error("GA4 must not store an event cap");
+  }
+  const unpublished = (Object.keys(planMetrics) as ToolId[]).filter((id) => !planMetrics[id].freeEventsPublished);
+  if (unpublished.join(",") !== "ga4") {
+    throw new Error(`Only GA4 should omit a free-event figure, got ${unpublished.join(",")}`);
   }
   if (
     planMetrics.mixpanel.entryPlanSites !== null ||

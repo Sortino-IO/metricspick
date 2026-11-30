@@ -23,7 +23,9 @@ export interface PlanBarBox {
   note: string;
 }
 
-const PRODUCT: ReadonlySet<ToolId> = new Set(["posthog", "mixpanel", "amplitude"]);
+const TRAFFIC: ReadonlySet<ToolId> = new Set(["datafast", "plausible", "fathom"]);
+
+type ChartMetric = Exclude<BarMetric, "datafast-sites">;
 
 const TITLES: Record<BarMetric, string> = {
   "entry-units": "Monthly units on the entry plan",
@@ -32,16 +34,50 @@ const TITLES: Record<BarMetric, string> = {
   "datafast-sites": "Websites on the 10,000-event plans",
 };
 
+/** A tool with no published figure for this metric is left off the chart. */
+function comparable(id: ToolId, metric: ChartMetric): boolean {
+  const plan = planMetrics[id];
+  if (metric === "starting-price") return true;
+  if (metric === "free-events") return plan.freeEventsPublished;
+  return plan.entryPlanUnits != null && plan.entryPlanUnit != null;
+}
+
+function metricValue(id: ToolId, metric: ChartMetric): number {
+  const plan = planMetrics[id];
+  if (metric === "starting-price") return plan.startingMonthlyUsd;
+  if (metric === "free-events") return plan.freeMonthlyEvents ?? 0;
+  return plan.entryPlanUnits ?? 0;
+}
+
+function numericCount(ids: readonly ToolId[], metric: ChartMetric): number {
+  return ids.filter((id) => comparable(id, metric) && metricValue(id, metric) > 0).length;
+}
+
 /**
- * One metric for the tools actually drawn (at most four).
- * GA4 in that set means the starting monthly price, because this file does not chart a GA4 event cap.
- * A product tool, with no GA4, means the free monthly allowance.
- * A DataFast, Plausible, and Fathom set means the entry-plan units.
+ * Pick the metric with the most non-zero bars among the tools drawn (at most four).
+ * Entry units are only a candidate for a DataFast, Plausible, and Fathom set.
+ * A tie keeps the original fit: price when GA4 is in the set, entry units for traffic tools, otherwise free events.
  */
-export function chooseBarMetric(ids: readonly ToolId[]): Exclude<BarMetric, "datafast-sites"> {
-  if (ids.includes("ga4")) return "starting-price";
-  if (ids.some((id) => PRODUCT.has(id))) return "free-events";
-  return "entry-units";
+export function chooseBarMetric(ids: readonly ToolId[]): ChartMetric {
+  const onlyTraffic = ids.length > 0 && ids.every((id) => TRAFFIC.has(id));
+  const candidates: ChartMetric[] = onlyTraffic
+    ? ["entry-units", "free-events", "starting-price"]
+    : ["free-events", "starting-price"];
+  const prefer: ChartMetric[] = ids.includes("ga4")
+    ? ["starting-price", "free-events", "entry-units"]
+    : onlyTraffic
+      ? ["entry-units", "starting-price", "free-events"]
+      : ["free-events", "starting-price", "entry-units"];
+  let best: ChartMetric = candidates[0];
+  let bestCount = -1;
+  for (const metric of candidates) {
+    const count = numericCount(ids, metric);
+    if (count > bestCount || (count === bestCount && prefer.indexOf(metric) < prefer.indexOf(best))) {
+      best = metric;
+      bestCount = count;
+    }
+  }
+  return best;
 }
 
 function formatCount(value: number): string {
@@ -106,6 +142,7 @@ function reading(id: ToolId, metric: Exclude<BarMetric, "datafast-sites">): { la
     };
   }
   if (metric === "free-events") {
+    if (!plan.freeEventsPublished) throw new Error(`${id} has no published free-event figure`);
     if (plan.freeMonthlyEvents == null) return { value: 0, label: "No free plan" };
     return { value: plan.freeMonthlyEvents, label: `${formatCount(plan.freeMonthlyEvents)} events` };
   }
@@ -118,9 +155,9 @@ function reading(id: ToolId, metric: Exclude<BarMetric, "datafast-sites">): { la
   };
 }
 
-export function toolBars(ids: readonly ToolId[], metric: Exclude<BarMetric, "datafast-sites">): PlanBarBox {
-  const shown = ids.slice(0, 4);
-  if (shown.length === 0) throw new Error("Plan bars need at least one tool");
+export function toolBars(ids: readonly ToolId[], metric: ChartMetric): PlanBarBox {
+  const shown = ids.slice(0, 4).filter((id) => comparable(id, metric));
+  if (shown.length === 0) throw new Error("Plan bars need at least one comparable tool");
   return finish(
     metric,
     shown.map((id) => {
@@ -162,18 +199,35 @@ export function datafastSiteBars(): PlanBarBox {
   );
 }
 
+function numericBars(box: PlanBarBox): number {
+  return box.bars.filter((bar) => bar.width > 0).length;
+}
+
+/** The build fails when a box cannot show two real non-zero values. */
+function requireTwoNumeric(box: PlanBarBox, label: string): PlanBarBox {
+  const numeric = numericBars(box);
+  if (numeric < 2) {
+    const detail = box.bars.map((bar) => `${bar.name} ${bar.label}`).join(", ");
+    throw new Error(`${label} has ${numeric} numeric plan bars (${box.metricTitle}: ${detail})`);
+  }
+  return box;
+}
+
 export function buildArticleBars(input: { comparison?: string; metric?: BarMetric }): PlanBarBox | null {
-  if (input.metric === "datafast-sites") return datafastSiteBars();
+  if (input.metric === "datafast-sites") return requireTwoNumeric(datafastSiteBars(), "datafast-sites");
   if (!input.comparison) return null;
   const set = comparisons[input.comparison];
   if (!set) throw new Error(`Unknown comparison for plan bars: ${input.comparison}`);
   const ids = set.ids.slice(0, 4);
   const metric = input.metric ?? chooseBarMetric(ids);
-  return toolBars(ids, metric);
+  return requireTwoNumeric(toolBars(ids, metric), input.comparison);
 }
 
 export function homeEntryPriceBars(): PlanBarBox {
-  return toolBars(["ga4", "datafast", "plausible", "fathom"], "starting-price");
+  return requireTwoNumeric(
+    toolBars(["ga4", "datafast", "plausible", "fathom"], "starting-price"),
+    "homepage",
+  );
 }
 
 function expectBox(box: PlanBarBox | null, title: string, labels: string[], note?: string) {
@@ -216,7 +270,32 @@ function verifyPlanBars() {
   if (byName.Fathom !== 100 || byName.DataFast !== 60 || byName.Plausible !== 60 || byName.GA4 !== 0) {
     throw new Error(`Homepage price widths drifted: ${JSON.stringify(byName)}`);
   }
-  const sites = datafastSiteBars();
+  expectBox(buildArticleBars({ comparison: "posthog-review" }), "Free monthly events", [
+    "PostHog 1M events",
+    "Mixpanel 1M events",
+    "Amplitude 2M events",
+  ]);
+  expectBox(buildArticleBars({ comparison: "datafast-vs-posthog" }), "Free monthly events", [
+    "DataFast No free plan",
+    "PostHog 1M events",
+    "Mixpanel 1M events",
+  ]);
+  expectBox(buildArticleBars({ comparison: "posthog-vs-ga" }), "Free monthly events", [
+    "PostHog 1M events",
+    "DataFast No free plan",
+    "Mixpanel 1M events",
+  ]);
+  const priceLabels = ["DataFast $9", "Plausible $9", "Fathom $15", "PostHog Free"];
+  for (const key of ["datafast-alternatives", "ga-alternatives", "datafast-pricing", "datafast-review"]) {
+    expectBox(buildArticleBars({ comparison: key }), "Starting monthly price", priceLabels);
+  }
+  for (const key of Object.keys(comparisons)) {
+    const box = buildArticleBars({ comparison: key });
+    if (!box || numericBars(box) < 2) {
+      throw new Error(`${key} has fewer than 2 numeric plan bars`);
+    }
+  }
+  const sites = requireTwoNumeric(datafastSiteBars(), "datafast-sites");
   expectBox(sites, "Websites on the 10,000-event plans", ["Starter 1 website", "Growth 30 websites"]);
   if (sites.note !== "Published plan limits. DataFast checked 26 November 2026.") {
     throw new Error(`DataFast site note drifted: ${sites.note}`);
