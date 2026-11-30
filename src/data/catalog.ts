@@ -131,6 +131,9 @@ const articleVisits: Record<string, ToolId[]> = {
   "pricing/mixpanel": ["mixpanel"],
   "pricing/posthog": ["posthog"],
   "reviews/datafast": ["datafast"],
+  "reviews/fathom-analytics": ["fathom"],
+  "reviews/plausible": ["plausible"],
+  "reviews/mixpanel": ["mixpanel"],
   "compare/datafast-vs-amplitude": ["datafast", "amplitude"],
   "compare/datafast-vs-fathom": ["datafast", "fathom"],
   "compare/datafast-vs-google-analytics": ["datafast", "ga4"],
@@ -205,7 +208,7 @@ export const comparisons: Record<string, { highlight: ToolId; ids: ToolId[]; not
   "fathom-alternatives": {
     highlight: "datafast",
     ids: ["fathom", "plausible", "datafast", "ga4", "posthog"],
-    note: priceNote,
+    note: "Fathom monthly prices were re-read on usefathom.com/pricing on 30 November 2026. Other list prices in this table are as of 26 November 2026. Confirm the current rate before you buy.",
   },
   "posthog-vs-ga": {
     highlight: "posthog",
@@ -226,6 +229,21 @@ export const comparisons: Record<string, { highlight: ToolId; ids: ToolId[]; not
     highlight: "datafast",
     ids: ["datafast", "plausible", "fathom", "posthog", "ga4", "mixpanel", "amplitude"],
     note: priceNote,
+  },
+  "fathom-review": {
+    highlight: "fathom",
+    ids: ["fathom", "plausible", "datafast", "ga4"],
+    note: "Fathom prices as of 30 November 2026 are the monthly USD amounts on usefathom.com/pricing. Plausible and DataFast headline figures are as of 26 November 2026. Standard GA4 is free.",
+  },
+  "plausible-review": {
+    highlight: "plausible",
+    ids: ["plausible", "fathom", "datafast", "ga4"],
+    note: "Plausible prices as of 30 November 2026 are the monthly USD amounts on the plausible.io homepage slider. Fathom’s entry price was re-read the same day. DataFast’s headline figure is as of 26 November 2026. Standard GA4 is free.",
+  },
+  "mixpanel-review": {
+    highlight: "mixpanel",
+    ids: ["mixpanel", "posthog", "amplitude", "datafast"],
+    note: "Mixpanel’s free cap and the 1.5 million event pack were re-read on mixpanel.com/pricing on 30 November 2026. PostHog and Amplitude headline figures are as of 26 November 2026. DataFast’s headline figure is from the same earlier check.",
   },
   "posthog-pricing": {
     highlight: "posthog",
@@ -260,7 +278,7 @@ export const comparisons: Record<string, { highlight: ToolId; ids: ToolId[]; not
   "datafast-vs-fathom": {
     highlight: "datafast",
     ids: ["datafast", "fathom", "plausible"],
-    note: "DataFast prices as of 26 November 2026 are from the DataFast homepage. Fathom’s prices are from usefathom.com/pricing the same day. The full DataFast ladder is on the DataFast pricing page.",
+    note: "DataFast prices as of 26 November 2026 are from the DataFast homepage. Fathom’s prices were re-read on usefathom.com/pricing on 30 November 2026. The full DataFast ladder is on the DataFast pricing page.",
   },
   "datafast-vs-ga": {
     highlight: "datafast",
@@ -331,21 +349,21 @@ export const ladders: Record<string, Ladder> = {
   fathom: {
     title: "Fathom monthly prices",
     intro:
-      "Monthly USD prices from the pageview control on usefathom.com/pricing as of 26 November 2026. Standard is the entry plan. Business adds team seats and a higher API limit. Both include the same analytics features.",
-    columns: ["Monthly pageviews", "Sites included", "Standard", "Business"],
+      "Monthly USD prices from the pageview control on usefathom.com/pricing as of 30 November 2026. Every plan includes the same analytics features. Yearly billing is ten times the monthly price.",
+    columns: ["Monthly pageviews", "Sites included", "Monthly price"],
     rows: [
-      ["Up to 100k", "50", "$15", "$39"],
-      ["Up to 200k", "50", "$25", "$49"],
-      ["Up to 500k", "50", "$45", "$89"],
-      ["Up to 1M", "75", "$60", "$119"],
-      ["Up to 2M", "100", "$100", "$199"],
-      ["Up to 5M", "150", "$140", "$239"],
-      ["Up to 10M", "200", "$200", "$299"],
-      ["Up to 15M", "250", "$290", "$439"],
-      ["Up to 20M", "300", "$380", "$569"],
-      ["Up to 25M", "350", "$470", "$699"],
+      ["Up to 100k", "50", "$15"],
+      ["Up to 200k", "50", "$25"],
+      ["Up to 500k", "50", "$45"],
+      ["Up to 1M", "75", "$60"],
+      ["Up to 2M", "100", "$100"],
+      ["Up to 5M", "150", "$140"],
+      ["Up to 10M", "200", "$200"],
+      ["Up to 15M", "250", "$290"],
+      ["Up to 20M", "300", "$380"],
+      ["Up to 25M", "350", "$470"],
     ],
-    note: "Yearly plans cost 10 times the monthly price. Above 25 million pageviews, Fathom quotes a custom plan. Extra seats are $10 a month or $100 a year, up to 50 seats. Extra site packs of 50 are $10 a month or $100 a year. The trial is 7 days and requires a card. There is no free plan. Event and revenue tracking are listed on every plan.",
+    note: "Yearly plans cost 10 times the monthly price. Above 25 million pageviews, Fathom quotes a custom plan. Team members are unlimited. Extra site packs of 50 are $10 a month or $100 a year. The trial is 7 days and requires a card. There is no free plan. Event and revenue tracking are on every plan. Custom events count toward the pageview allowance.",
   },
   posthog: {
     title: "PostHog product analytics rates",

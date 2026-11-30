@@ -5,7 +5,7 @@ description: "Fathom Analytics alternatives if you want a free plan, fewer sites
 kicker: Alternatives
 lede: "Leave Fathom if you need a free plan, a lower entry price for a single site, or a tool that treats revenue as the product. Stay if you want a simple cookieless dashboard, revenue on every plan, and up to 50 sites at $15 a month. Plausible is the nearest neighbor. DataFast fits channel revenue. GA4 is the free option."
 accent: "Fathom Analytics alternatives"
-updated: 2026-11-26
+updated: 2026-11-30
 section: alternatives
 breadcrumb: Fathom
 order: 50
@@ -14,7 +14,7 @@ tldr:
   - "DataFast is from $9 a month for 10,000 events and is built around payments."
   - "GA4 is free and uses cookies. PostHog is free inside a large event allowance."
   - "Fathom's entry price is $15 a month for up to 100,000 pageviews and 50 sites."
-tldrNote: "Fathom prices as of 26 November 2026, from usefathom.com/pricing."
+tldrNote: "Fathom prices as of 30 November 2026, from usefathom.com/pricing."
 jobs:
   - title: A lower sticker for one site
     body: You have one site and you do not need 50 sites in the base price.
@@ -60,7 +60,7 @@ honesty: |
   If you use the sites included at your pageview step, and you want revenue without a higher tier, Fathom is doing the thing you bought it for. An alternative that is cheaper at 10,000 units can be more expensive once you count sites, or once revenue moves to a higher plan.
 faqs:
   - q: What does Fathom cost above 100,000 pageviews?
-    a: "Monthly Standard and Business prices, as of 26 November 2026: 200k is $25 and $49, 500k is $45 and $89, 1 million is $60 and $119, 2 million is $100 and $199, 5 million is $140 and $239, 10 million is $200 and $299. The table on this page continues through 25 million. Above that, Fathom quotes a custom plan. Yearly billing is ten times the monthly price."
+    a: "As of 30 November 2026, monthly prices include $25 at 200,000 pageviews, $45 at 500,000, $60 at 1 million, $100 at 2 million, $140 at 5 million, and $200 at 10 million. The table on this page continues through 25 million. Above that, Fathom quotes a custom plan. Yearly billing is ten times the monthly price. Team members are unlimited on every step."
   - q: Which Fathom alternative is closest?
     a: "Plausible. It is cookieless, from $9 a month for 10,000 pageviews, and keeps revenue tracking on Business. The [Plausible alternatives](/alternatives/plausible/) page is that comparison from the other side. [DataFast vs Fathom](/compare/datafast-vs-fathom/) is the revenue matchup."
   - q: Is there a free Fathom alternative?
@@ -80,19 +80,23 @@ related:
     type: Guides
     title: Cookieless analytics
     description: What a rotating visitor id changes.
+  - href: /reviews/fathom-analytics/
+    type: Reviews
+    title: Fathom Analytics review
+    description: Who the cookieless dashboard fits, and the current entry price.
   - href: /reviews/datafast/
     type: Reviews
     title: DataFast review
     description: When to leave a simple dashboard for channel revenue.
 ---
 
-Fathom Analytics alternatives are worth a look when the simple dashboard is fine and the commercial terms are not: no free plan, a card for the trial, or an entry price built for many sites. If you use those sites and you want revenue included, staying is coherent.
+Fathom Analytics alternatives are worth a look when the simple dashboard is fine and the commercial terms are not: no free plan, a card for the trial, or an entry price built for many sites. If you use those sites and you want revenue included, staying is coherent. The [Fathom Analytics review](/reviews/fathom-analytics/) is the product page. This page is the shortlist if you may leave.
 
-Prices below are as of 26 November 2026.
+Fathom prices below are as of 30 November 2026. Neighbor prices are dated on the linked pages.
 
 ## Fathom Analytics alternatives at a glance
 
-Fathom's published starting price is $15 a month for up to 100,000 pageviews and 50 sites. Business at that step is $39. Both figures are published prices for that step. Every plan includes the same analytics features, including event and revenue tracking. Extra seats are $10 a month or $100 a year. Extra site packs of 50 are the same. The table above continues through 25 million pageviews. Custom plans sit above that.
+Fathom is from $15 a month for up to 100,000 pageviews and 50 sites. At 1 million pageviews the monthly price is $60 and the plan includes 75 sites. Every plan includes the same analytics features, including event and revenue tracking. Team members are unlimited. Extra site packs of 50 are $10 a month or $100 a year. The table above continues through 25 million pageviews. Custom plans sit above that.
 
 ## Plausible
 

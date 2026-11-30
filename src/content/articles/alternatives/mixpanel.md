@@ -5,7 +5,7 @@ description: "Mixpanel alternatives if you still need product events, or if you 
 kicker: Alternatives
 lede: "Leave Mixpanel if the event packs are larger than the reports you open, or if you never needed product analytics. Stay if you are inside the free million events and the free reports cover the work. PostHog and Amplitude are the other product tools. DataFast fits revenue by channel. GA4, Plausible, and Fathom fit a marketing site."
 accent: "Mixpanel alternatives"
-updated: 2026-11-26
+updated: 2026-11-30
 section: alternatives
 breadcrumb: Mixpanel
 order: 30
@@ -82,15 +82,19 @@ related:
     type: Guides
     title: Marketing attribution tools
     description: Multi-touch on Growth versus a marketing-side tool.
+  - href: /reviews/mixpanel/
+    type: Reviews
+    title: Mixpanel review
+    description: Who the free plan fits, and what the first paid pack costs.
   - href: /reviews/datafast/
     type: Reviews
     title: DataFast review
     description: What a revenue tool includes and leaves out.
 ---
 
-Mixpanel alternatives split into other product-analytics tools and into marketing tools that were never trying to be Mixpanel. The expensive mistake is treating those as one list.
+Mixpanel alternatives split into other product-analytics tools and into marketing tools that were never trying to be Mixpanel. The expensive mistake is treating those as one list. The [Mixpanel review](/reviews/mixpanel/) is the product page. This page is the shortlist if you may leave.
 
-Figures below are as of 26 November 2026.
+Mixpanel figures below are as of 30 November 2026. Neighbor prices are dated on the linked pages.
 
 ## If the bill is the reason
 

@@ -5,7 +5,7 @@ description: "DataFast vs Fathom: from $9 a month for 10,000 events, or Fathom f
 kicker: Compare
 lede: "Choose Fathom if you want a cookieless dashboard, revenue tracking on every plan, and up to 50 sites at the entry price. Choose DataFast if one site's revenue by channel is the report you will open, and you will accept its cookie choice. Fathom is from $15 a month. DataFast is from $9 a month. The cheaper invoice depends on site count and on how the sale is attributed."
 accent: "DataFast vs Fathom"
-updated: 2026-11-26
+updated: 2026-11-30
 section: compare
 breadcrumb: DataFast vs Fathom
 order: 30
@@ -13,7 +13,7 @@ tldr:
   - "Fathom fits cookieless analytics, revenue on every plan, and 50 sites at $15 a month."
   - "DataFast fits revenue by source on a smaller event plan, from $9 a month."
   - "Fathom has no free plan. The trial is 7 days and requires a card. DataFast's trial is 14 days and does not require a card."
-  - "Fathom Business is about seats and API limits, not about unlocking revenue."
+  - "Fathom includes the same analytics features on every plan, including revenue. A higher step adds pageviews and sites."
 tldrNote: "Prices as of 26 November 2026. DataFast links are affiliate links."
 jobs:
   - title: Revenue by source
@@ -50,12 +50,12 @@ tools:
     href: /compare/datafast-vs-plausible/
 honestyTitle: Site count can beat the lower sticker
 honesty: |
-  DataFast Starter at 10,000 events is one website. Fathom Standard at up to 100,000 pageviews includes 50 sites. A portfolio of client sites can cost less on Fathom even though $15 is higher than $9. A single store that lives on channel revenue can be the reverse.
+  DataFast Starter at 10,000 events is one website. Fathom at up to 100,000 pageviews includes 50 sites. A portfolio of client sites can cost less on Fathom even though $15 is higher than $9. A single store that lives on channel revenue can be the reverse.
 faqs:
   - q: Is DataFast or Fathom cheaper?
-    a: "DataFast Starter is $9 a month and Fathom Standard is $15 a month. Both figures are published starting prices: DataFast for 10,000 events, Fathom for up to 100,000 pageviews and 50 sites. At that Fathom step, Business is $39 and adds seats, roles, and a higher API limit. Yearly billing on both is ten times the monthly price. The [DataFast pricing](/pricing/datafast/) page lists the event steps. The [Fathom alternatives](/alternatives/fathom-analytics/) page lists Fathom's higher pageview steps."
+    a: "DataFast Starter is $9 a month and Fathom is from $15 a month. Both figures are published starting prices: DataFast for 10,000 events, Fathom for up to 100,000 pageviews and 50 sites. Fathom includes unlimited team members and the same analytics features on every plan. Yearly billing on both products is ten times the monthly price. The [DataFast pricing](/pricing/datafast/) page lists the event steps. The [Fathom Analytics review](/reviews/fathom-analytics/) is the product page, and the [Fathom alternatives](/alternatives/fathom-analytics/) page lists the higher pageview steps."
   - q: Which one tracks revenue?
-    a: "Both can. Fathom lists event and revenue tracking on every plan. DataFast is built around the payment join and expects a connected provider. Fathom Business does not unlock revenue. It adds team features."
+    a: "Both can. Fathom lists event and revenue tracking on every plan, and team members are unlimited. DataFast is built around the payment join and expects a connected provider. A higher Fathom step adds pageviews and sites. It does not unlock revenue."
   - q: Which one is cookieless?
     a: "Fathom does not require a cookie banner for its script. DataFast's default script uses cookies. The cookieless script rotates its visitor salt about every 24 hours, which weakens journeys that take weeks. See the [cookieless guide](/guides/cookieless-analytics/)."
   - q: Are the DataFast links affiliate links?
@@ -69,6 +69,10 @@ related:
     type: Pricing
     title: DataFast pricing
     description: The event ladder above the $9 step.
+  - href: /reviews/fathom-analytics/
+    type: Reviews
+    title: Fathom Analytics review
+    description: Who the cookieless dashboard fits, and the current price.
   - href: /reviews/datafast/
     type: Reviews
     title: DataFast review
@@ -84,11 +88,11 @@ sources:
 
 DataFast vs Fathom is a choice between a revenue-attribution product and a simple privacy analytics product that includes revenue on the plans. Founders usually leave one of them because of site count, cookies, or how the sale is credited.
 
-Figures below are as of 26 November 2026. DataFast is [datafa.st](https://datafa.st/). The [review](/reviews/datafast/) separates it from the other companies that use the name.
+DataFast figures below are as of 26 November 2026. Fathom figures are as of 30 November 2026. DataFast is [datafa.st](https://datafa.st/). The [DataFast review](/reviews/datafast/) separates it from the other companies that use the name. The [Fathom Analytics review](/reviews/fathom-analytics/) is the product page. This comparison is the choice between the two.
 
 ## DataFast vs Fathom at the entry price
 
-Fathom's published starting price is $15 a month, for up to 100,000 monthly pageviews and 50 sites. At that step, Business is $39 a month. Both figures are published prices for that step. Standard includes every analytics feature, including event and revenue tracking, UTM campaigns, and history while you subscribe. Business adds 10 team seats plus you, roles, an audit log, and a higher API limit. There is no free plan. The trial is 7 days and requires a card. Yearly billing is ten times the monthly price. Above 25 million pageviews, Fathom quotes a custom plan.
+Fathom is from $15 a month, for up to 100,000 monthly pageviews and 50 sites. Every plan includes the same analytics features, including event and revenue tracking, UTM campaigns, and unlimited data retention. Team members are unlimited. There is no free plan. The trial is 7 days and requires a card. Yearly billing is ten times the monthly price. Above 25 million pageviews, Fathom quotes a custom plan.
 
 DataFast Starter is $9 a month and Growth is $19 a month. Both figures are published starting prices for 10,000 monthly events. Starter is 1 website and 1 team member. Growth is 30 websites and 30 team members. The trial is 14 days and does not require a card. The full ladder is on the [pricing page](/pricing/datafast/).
 
