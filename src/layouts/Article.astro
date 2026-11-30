@@ -12,7 +12,7 @@ import Related from "../components/Related.astro";
 import SourceList from "../components/SourceList.astro";
 import { comparisons, rows } from "../data/catalog";
 import { plainText, renderMarkdown } from "../lib/markdown";
-import { SITE_URL } from "../config/site";
+import { CHECKED_LABEL, SITE_URL } from "../config/site";
 
 interface Props {
   article: CollectionEntry<"articles">;
@@ -160,7 +160,7 @@ const jsonLd = [
         <p class="byline">
           <span>By <strong>{data.author}</strong></span>
           <span>Updated {updated}</span>
-          <span>Prices and product behavior were read from public vendor pages. MetricsPick did not invent benchmark scores or run a paid lab test for this article.</span>
+          <span>Prices checked on official vendor sites on {CHECKED_LABEL}. <a href="/how-we-test/">How we review tools</a></span>
         </p>
       </div>
     </section>
