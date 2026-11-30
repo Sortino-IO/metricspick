@@ -3,7 +3,7 @@ title: "Fathom Analytics review"
 seoTitle: "Fathom Analytics Review From $15 a Month"
 description: "Fathom Analytics review: a cookieless dashboard from $15 a month, revenue on every plan, and 50 sites. See who it fits and when a free plan suits you better."
 kicker: Review
-lede: "A Fathom Analytics review should start with fit. Fathom suits a cookieless dashboard, revenue tracking on every plan, and up to 50 sites at the entry price. It does not suit a free plan, session replay, or a product built to join payments to a channel. The published starting price is $15 a month."
+lede: "Fathom Analytics starts at $15 a month. It suits a cookieless dashboard, with revenue tracking on every plan and up to 50 sites at the entry price. It does not suit anyone who needs a free plan, session replay, or payments joined to a channel."
 accent: "Fathom Analytics"
 updated: 2026-11-30
 section: reviews

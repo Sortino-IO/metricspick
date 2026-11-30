@@ -3,7 +3,7 @@ title: "Mixpanel review"
 seoTitle: "Mixpanel Review: Free for 1 Million Events"
 description: "Mixpanel review for product teams. Free for 1 million events, then $100 a month at 1.5 million on a yearly plan. See who should stay and who should not buy it."
 kicker: Review
-lede: "A Mixpanel review is a product-analytics decision. Mixpanel suits a team that will send events and can stay inside the free million, or will pay for a Growth pack. It does not suit a marketing site that only needs referrers. The free plan covers 1 million events a month."
+lede: "Mixpanel is free for up to 1 million events a month. It suits a team that will send events and stay inside the free million, or pay for a Growth pack. It does not suit a marketing site that only needs referrers."
 accent: "Mixpanel"
 updated: 2026-11-30
 section: reviews
