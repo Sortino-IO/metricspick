@@ -18,7 +18,7 @@ const links = (exclusive ? extra : [...extra, ...priceSources]).filter((link) =>
 <section class="band band-cream" aria-labelledby="sources-title">
   <div class="article-body">
     <h2 id="sources-title">Sources</h2>
-    {!exclusive && <p>Prices and product details link to the vendor pages below. DataFast links include the affiliate parameter.</p>}
+    {!exclusive && <p>Prices and product details link to the vendor pages below.</p>}
     <ul class="sources">
       {links.map((link) => {
         const href = withAffiliate(link.href);

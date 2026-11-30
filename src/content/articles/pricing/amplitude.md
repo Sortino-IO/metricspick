@@ -14,7 +14,7 @@ tldr:
   - "Plus has a published starting price of $0. It requires a card and scales up to 70 million events."
   - "Growth and Enterprise are event-based quotes. Qualifying startups can get one year of Growth free."
   - "A marketing-site question has a different price: GA4, Plausible, Fathom, or DataFast."
-tldrNote: "Plans as of 26 November 2026, from amplitude.com/pricing and the startup page."
+tldrNote: "Plans as of 26 November 2026, from amplitude.com/pricing and the startup page. Links to DataFast are affiliate links."
 comparison: amplitude-pricing
 ladders:
   - amplitude
@@ -110,6 +110,6 @@ PostHog publishes a rate after a free million events. Mixpanel publishes a pack:
 
 If the report you need is revenue by marketing channel, Amplitude's event meter is a costly way to store pageviews. DataFast publishes Starter at $9 a month for 10,000 events and is built for that report. It will not give you 20 behavioral cohorts. GA4 is free if the channel is Google Ads. Plausible and Fathom publish site-analytics prices.
 
-Pay Amplitude when a person on the team will use product analytics. The revenue path is a different price: the [DataFast pricing](/pricing/datafast/) ladder and the [DataFast vs Amplitude](/compare/datafast-vs-amplitude/) comparison. The DataFast link is an affiliate link. It is not an Amplitude coupon.
+Pay Amplitude when a person on the team will use product analytics. The revenue path is a different price: the [DataFast pricing](/pricing/datafast/) ladder and the [DataFast vs Amplitude](/compare/datafast-vs-amplitude/) comparison.
 
 Before you add a card, save three numbers: monthly events, monthly replay recordings, and whether you need more than the free cohort behavior. Free includes 10,000 replays. If you are under that and under 2 million events, the card is optional. Custom events, saved behavioral cohorts, alerts, and heatmaps are on Plus.

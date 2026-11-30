@@ -50,7 +50,7 @@ tools:
     href: /reviews/plausible/
   - id: datafast
     title: "DataFast, for channel revenue"
-    blurb: "From $9 a month when the report is which source brought a payment. The button is an affiliate link."
+    blurb: "From $9 a month when the report is which source brought a payment."
     cta: "Visit DataFast"
     placement: fathom-review-datafast
     secondaryHref: /compare/datafast-vs-fathom/
@@ -72,8 +72,6 @@ faqs:
     a: "No. The trial is 7 days and requires a card. The card is not charged until the trial ends. Standard GA4 is the free option if you will accept cookies. See [Google Analytics alternatives](/alternatives/google-analytics/)."
   - q: What happens if I pass my pageview limit?
     a: "An occasional spike does not turn collection off. If you stay well over the limit, Fathom emails you about a larger plan. Dashboard and API access pause after those reminders, and collection continues. Custom events count toward the same allowance as pageviews."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino. Fathom, Plausible, and Google links on this page do not. The [disclosure](/affiliate-disclosure/) explains the commission."
 related:
   - href: /alternatives/fathom-analytics/
     type: Alternatives
@@ -103,8 +101,6 @@ sources:
 ---
 
 Fathom is website analytics for a single dashboard, not a product suite. The split in this Fathom Analytics review is narrow. Cookieless traffic and revenue sit on the same plan. Replay, flags, and a free plan do not. Details are as of 30 November 2026. There is no star rating.
-
-Some links to DataFast are affiliate links. If you subscribe through one of them, MetricsPick may earn a commission at no extra cost to you. Links to Fathom are not affiliate links.
 
 ## What Fathom includes
 

@@ -14,7 +14,7 @@ tldr:
   - "DataFast fits revenue by source on a smaller event plan, from $9 a month."
   - "Fathom has no free plan. The trial is 7 days and requires a card. DataFast's trial is 14 days and does not require a card."
   - "Fathom includes the same analytics features on every plan, including revenue. A higher step adds pageviews and sites."
-tldrNote: "Prices as of 26 November 2026. DataFast links are affiliate links."
+tldrNote: "Prices as of 26 November 2026. Links to DataFast are affiliate links."
 jobs:
   - title: Revenue by source
     body: You will connect Stripe or another documented provider and read channel revenue.
@@ -32,7 +32,7 @@ comparison: datafast-vs-fathom
 tools:
   - id: datafast
     title: "DataFast, for channel revenue"
-    blurb: "Starter from $9 a month at 10,000 events. The button is an affiliate link."
+    blurb: "Starter from $9 a month at 10,000 events."
     cta: "Visit DataFast"
     placement: datafast-vs-fathom-card
     featured: true
@@ -58,8 +58,6 @@ faqs:
     a: "Both can. Fathom lists event and revenue tracking on every plan, and team members are unlimited. DataFast is built around the payment join and expects a connected provider. A higher Fathom step adds pageviews and sites. It does not unlock revenue."
   - q: Which one is cookieless?
     a: "Fathom does not require a cookie banner for its script. DataFast's default script uses cookies. The cookieless script rotates its visitor salt about every 24 hours, which weakens journeys that take weeks. See the [cookieless guide](/guides/cookieless-analytics/)."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino. Fathom links on this site do not."
 related:
   - href: /alternatives/fathom-analytics/
     type: Alternatives

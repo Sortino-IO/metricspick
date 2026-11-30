@@ -14,7 +14,7 @@ tldr:
   - "DataFast fits revenue by channel, from $9 a month at 10,000 events."
   - "PostHog's free plan drops usage past the allowance. Pay-as-you-go bills the overage."
   - "Anonymous events can be up to 4× cheaper than identified events, PostHog says."
-tldrNote: "Prices as of 26 November 2026. DataFast links are affiliate links."
+tldrNote: "Prices as of 26 November 2026. Links to DataFast are affiliate links."
 jobs:
   - title: Replay, flags, or funnels in the app
     body: Someone on the team will use the suite, not only a traffic chart.
@@ -32,7 +32,7 @@ comparison: datafast-vs-posthog
 tools:
   - id: datafast
     title: "DataFast, for channel revenue"
-    blurb: "Starter from $9 a month. Not a replay or flags product. The button is an affiliate link."
+    blurb: "Starter from $9 a month. Not a replay or flags product."
     cta: "Visit DataFast"
     placement: datafast-vs-posthog-card
     featured: true
@@ -63,8 +63,6 @@ faqs:
     a: "Starter is $9 a month and Growth is $19 a month. Both figures are published starting prices for 10,000 events. It will not give you PostHog's replay and flags. See the [pricing ladder](/pricing/datafast/) and the [review](/reviews/datafast/)."
   - q: When do people leave PostHog for something smaller?
     a: "When the bill is marketing pageviews they never needed as product events, or when they installed the suite and only open a traffic chart. The [PostHog alternatives](/alternatives/posthog/) page starts from that point. [DataFast vs Mixpanel](/compare/datafast-vs-mixpanel/) is the closer product-analytics comparison."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino. PostHog links on this site do not."
 related:
   - href: /pricing/posthog/
     type: Pricing

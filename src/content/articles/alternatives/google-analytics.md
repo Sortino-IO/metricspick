@@ -14,7 +14,7 @@ tldr:
   - "For cookieless traffic stats, look at Plausible or Fathom."
   - "For product analytics, replay, or flags, look at PostHog, Mixpanel, or Amplitude."
   - "Stay on GA4 if you depend on Google Ads or an export the team already uses."
-tldrNote: "Prices and product details as of 26 November 2026."
+tldrNote: "Prices and product details as of 26 November 2026. Links to DataFast are affiliate links."
 jobs:
   - title: See what pays
     body: You want traffic joined to payments, without a full product stack.
@@ -63,8 +63,6 @@ faqs:
     a: "DataFast's default script uses cookies and is the more accurate option for long journeys. The cookieless script weakens attribution when a payment happens days or weeks later. Plausible and Fathom are cookieless. GA4's standard web tag uses a first-party _ga cookie."
   - q: What will these tools cost?
     a: "Standard GA4 is free. DataFast Starter is from $9 a month for 10,000 events. Plausible Starter is from $9 a month for 10,000 pageviews. Fathom is from $15 a month for up to 100,000 pageviews. PostHog's first million analytics events each month are free. These are public prices as of 26 November 2026."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. Links to datafa.st include via=sortino. Plausible, Fathom, PostHog, Mixpanel, Amplitude, and Google are covered without an affiliate link on this site."
 related:
   - href: /compare/datafast-vs-google-analytics/
     type: Compare
@@ -118,7 +116,7 @@ The other cost is time. If nobody opens GA4 except to glance at sessions, you ar
 
 DataFast is the pick on this page for revenue attribution only. As of 26 November 2026, Starter is $9 a month and Growth is $19 a month. Both figures are published starting prices for 10,000 monthly events. Starter is one website, one team member, and three years of retention. Growth is 30 websites, 30 members, five or more years of retention, plus social mentions and link attribution. Yearly billing is ten times the monthly price. There is a 14-day trial and no card is required.
 
-It is not a session-replay suite or a feature-flag platform. If your week is spent on a button inside the app, read the [PostHog pricing](/pricing/posthog/) notes. If your week is spent asking which article brought the last twenty payments, DataFast is the tool this site recommends for that question. The affiliate link is labeled.
+It is not a session-replay suite or a feature-flag platform. If your week is spent on a button inside the app, read the [PostHog pricing](/pricing/posthog/) notes. If your week is spent asking which article brought the last twenty payments, DataFast is the tool this site recommends for that question.
 
 The default script uses cookies. The cookieless script builds a visitor id from signals such as IP address, user agent, the site domain, and a salt that rotates about every 24 hours. Daily totals can still be useful. A 30-day campaign story is weaker. The [cookieless guide](/guides/cookieless-analytics/) puts that limit next to Plausible and Fathom.
 

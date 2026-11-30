@@ -55,7 +55,7 @@ tools:
     href: /reviews/fathom-analytics/
   - id: datafast
     title: "DataFast, for channel revenue"
-    blurb: "From $9 a month when the missing report is which channel paid. The button is an affiliate link."
+    blurb: "From $9 a month when the missing report is which channel paid."
     cta: "Visit DataFast"
     placement: ga4-review-datafast
     secondaryHref: /compare/datafast-vs-google-analytics/
@@ -72,8 +72,6 @@ faqs:
     a: "Yes. The standard web tag sets a first-party `_ga` cookie, kept for 2 years, to distinguish users. A second cookie, `_ga_` plus the container id, is kept for 2 years to persist session state. Linking the property to Google Ads adds further advertising cookies. The [cookieless guide](/guides/cookieless-analytics/) covers tools that start without that cookie."
   - q: When is PostHog the other product?
     a: "When the question is behavior inside the app, plus replay, flags, or experiments. PostHog's first million analytics events each month are free, then usage rates apply. The matchup is [PostHog vs Google Analytics](/compare/posthog-vs-google-analytics/). The [PostHog review](/reviews/posthog/) is that product."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino. Google, PostHog, Plausible, and Fathom links on this page do not. The [disclosure](/affiliate-disclosure/) explains the commission."
 related:
   - href: /alternatives/google-analytics/
     type: Alternatives
@@ -103,8 +101,6 @@ sources:
 ---
 
 Google Analytics 4 is the free analytics product in Google's advertising stack. It measures sites and apps, and it connects to Google's ad tools. A Google Analytics 4 review is useful when the open question is whether that free tag is the right one to keep. It is not a list of replacements. Details are as of 30 November 2026. There is no star rating.
-
-Some links to DataFast are affiliate links. If you subscribe through one of them, MetricsPick may earn a commission at no extra cost to you. Links to Google are not affiliate links.
 
 ## What standard GA4 includes
 

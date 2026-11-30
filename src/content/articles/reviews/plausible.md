@@ -50,7 +50,7 @@ tools:
     href: /reviews/fathom-analytics/
   - id: datafast
     title: "DataFast, for channel revenue"
-    blurb: "From $9 a month when the report is which source brought a payment. The button is an affiliate link."
+    blurb: "From $9 a month when the report is which source brought a payment."
     cta: "Visit DataFast"
     placement: plausible-review-datafast
     secondaryHref: /compare/datafast-vs-plausible/
@@ -72,8 +72,6 @@ faqs:
     a: "Business. At 10,000 pageviews, Business is $19 a month. Starter at that step is $9 and Growth is $14. Funnels, user journeys, custom properties, the Stats API, and Data Studio are on Business too. [Fathom](/reviews/fathom-analytics/) lists revenue on every plan. [DataFast vs Plausible](/compare/datafast-vs-plausible/) is the payment matchup."
   - q: What happens if I exceed my pageview limit?
     a: "One month over the limit does not add a fee and does not require an upgrade. Two consecutive months over the tier brings a notice. If you do not upgrade within a week of that notice, dashboards lock. Collection continues, and site and account settings stay available. The billable total is pageviews plus custom events. A pageview goal does not count."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino. Plausible, Fathom, and Google links on this page do not. The [disclosure](/affiliate-disclosure/) explains the commission."
 related:
   - href: /alternatives/plausible/
     type: Alternatives
@@ -103,8 +101,6 @@ sources:
 ---
 
 Plausible is cookieless website analytics, made and hosted in the EU, with the code published as open source. The script does not use cookies or persistent identifiers, and visitor data stays in the EU. The plan names matter more than the logo in a Plausible analytics review, because revenue is not on every tier. Details are as of 30 November 2026. There is no star rating.
-
-Some links to DataFast are affiliate links. If you subscribe through one of them, MetricsPick may earn a commission at no extra cost to you. Links to Plausible are not affiliate links.
 
 ## What the plans include
 

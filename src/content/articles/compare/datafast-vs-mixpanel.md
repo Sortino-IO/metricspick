@@ -14,7 +14,7 @@ tldr:
   - "The first paid Growth pack is 1.5 million events: $100 a month on yearly billing, or $140 on monthly billing."
   - "Multi-touch attribution is on Growth and Enterprise, not on Free."
   - "DataFast is from $9 a month for 10,000 events, for revenue by channel."
-tldrNote: "Prices as of 26 November 2026. DataFast links are affiliate links."
+tldrNote: "Prices as of 26 November 2026. Links to DataFast are affiliate links."
 jobs:
   - title: Product events and cohorts
     body: You will instrument the app and compare groups of users.
@@ -32,7 +32,7 @@ comparison: datafast-vs-mixpanel
 tools:
   - id: datafast
     title: "DataFast, for channel revenue"
-    blurb: "Starter from $9 a month. Not a cohort product. The button is an affiliate link."
+    blurb: "Starter from $9 a month. Not a cohort product."
     cta: "Visit DataFast"
     placement: datafast-vs-mixpanel-card
     featured: true
@@ -63,8 +63,6 @@ faqs:
     a: "Mixpanel lists multi-touch attribution as not available on Free and available on Growth and Enterprise. DataFast's channel revenue is a different report. The [attribution guide](/guides/marketing-attribution-tools/) separates those meanings."
   - q: How does DataFast's price compare?
     a: "Starter is $9 a month at 10,000 events. It does not include Mixpanel's cohort product. See the [pricing ladder](/pricing/datafast/), the [alternatives](/alternatives/mixpanel/), and the [review](/reviews/datafast/)."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino. Mixpanel links on this site do not."
 related:
   - href: /pricing/mixpanel/
     type: Pricing

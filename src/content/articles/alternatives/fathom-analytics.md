@@ -14,7 +14,7 @@ tldr:
   - "DataFast is from $9 a month for 10,000 events and is built around payments."
   - "GA4 is free and uses cookies. PostHog is free inside a large event allowance."
   - "Fathom's entry price is $15 a month for up to 100,000 pageviews and 50 sites."
-tldrNote: "Fathom prices as of 30 November 2026, from usefathom.com/pricing."
+tldrNote: "Fathom prices as of 30 November 2026, from usefathom.com/pricing. Links to DataFast are affiliate links."
 jobs:
   - title: A lower sticker for one site
     body: You have one site and you do not need 50 sites in the base price.
@@ -44,7 +44,7 @@ tools:
     href: /alternatives/plausible/
   - id: datafast
     title: "DataFast, for channel revenue"
-    blurb: "From $9 a month at 10,000 events. The button is an affiliate link."
+    blurb: "From $9 a month at 10,000 events."
     cta: "Visit DataFast"
     placement: fathom-alt-card
     featured: true
@@ -65,8 +65,6 @@ faqs:
     a: "Plausible. It is cookieless, from $9 a month for 10,000 pageviews, and keeps revenue tracking on Business. The [Plausible alternatives](/alternatives/plausible/) page is that comparison from the other side. [DataFast vs Fathom](/compare/datafast-vs-fathom/) is the revenue matchup."
   - q: Is there a free Fathom alternative?
     a: "Standard GA4 is free. There is no free Fathom plan. The trial is 7 days and requires a card. PostHog's first million analytics events are free if you need a suite rather than a simple dashboard. See [PostHog pricing](/pricing/posthog/)."
-  - q: Are the DataFast links affiliate links?
-    a: "Yes. They use via=sortino. Fathom links on this site do not."
 related:
   - href: /compare/datafast-vs-fathom/
     type: Compare
@@ -104,7 +102,7 @@ Plausible is from $9 a month for 10,000 pageviews. Growth at that step is $14 an
 
 ## DataFast when revenue is why you are shopping
 
-DataFast is from $9 a month for 10,000 events. It is built to show which source brought a payment, once you connect a provider. Starter is one website. You give up Fathom's 50-site entry plan and its cookieless default, unless you accept DataFast's cookieless mode and its shorter memory. The comparison is [DataFast vs Fathom](/compare/datafast-vs-fathom/). The [review](/reviews/datafast/) covers the limits. The button on this page is an affiliate link.
+DataFast is from $9 a month for 10,000 events. It is built to show which source brought a payment, once you connect a provider. Starter is one website. You give up Fathom's 50-site entry plan and its cookieless default, unless you accept DataFast's cookieless mode and its shorter memory. The comparison is [DataFast vs Fathom](/compare/datafast-vs-fathom/). The [review](/reviews/datafast/) covers the limits.
 
 ## GA4 and PostHog
 
