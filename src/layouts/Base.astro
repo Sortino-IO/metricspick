@@ -36,7 +36,12 @@ const graph: Record<string, unknown>[] = [
     "@type": "Organization",
     name: SITE_NAME,
     url: `${SITE_URL}/`,
-    logo: `${SITE_URL}/favicon.svg`,
+    logo: {
+      "@type": "ImageObject",
+      url: `${SITE_URL}/apple-touch-icon.png`,
+      width: 180,
+      height: 180,
+    },
     description: "Independent comparisons of web and product analytics tools for founders.",
   },
   {
@@ -60,7 +65,10 @@ const graph: Record<string, unknown>[] = [
     {noindex ? <meta name="robots" content="noindex, follow" /> : <meta name="robots" content="index, follow" />}
     {gsc && <meta name="google-site-verification" content={gsc} />}
     <meta name="theme-color" content="#FFF6EB" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
     <link rel="preload" href={bricolage} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={nunito} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={nunito700} as="font" type="font/woff2" crossorigin />

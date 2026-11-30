@@ -106,7 +106,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--blue); outline
 }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; width: min(calc(100% - 3.5rem), var(--wrap)); margin-inline: auto; }
 .wordmark { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--text); }
-.wordmark svg { width: 1.85rem; height: 1.85rem; }
+.wordmark img { width: 1.85rem; height: 1.85rem; flex-shrink: 0; }
 .wordmark-text { font-family: var(--font-d); font-weight: 800; font-size: 1.25rem; letter-spacing: -0.05em; }
 .wordmark-text .pick { color: var(--coral-deep); }
 .nav-toggle { display: none; }
