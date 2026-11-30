@@ -15,7 +15,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/check-no-inline-style.mjs",
     "preview": "astro preview",
     "og": "node scripts/og.mjs"
   },
