@@ -1,6 +1,7 @@
 ---
 title: "Mixpanel alternatives"
-seoTitle: "Mixpanel Alternatives"
+seoTitle: "Mixpanel Alternatives: Keep Product Events, or Switch Away?"
+seoDescription: "Mixpanel alternatives if you still need product events, or only wanted revenue by channel. Compare PostHog and DataFast against a free million events."
 description: "Mixpanel alternatives if you still need product events, or if you only wanted revenue by channel. Compare PostHog, Amplitude, DataFast, GA4, and Fathom."
 kicker: Alternatives
 lede: "Leave Mixpanel if the event packs are larger than the reports you open, or if you never needed product analytics. Stay if you are inside the free million events and the free reports cover the work. PostHog and Amplitude are the other product tools. DataFast fits revenue by channel. GA4, Plausible, and Fathom fit a marketing site."

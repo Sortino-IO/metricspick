@@ -1,6 +1,7 @@
 ---
 title: "DataFast vs PostHog"
-seoTitle: "DataFast vs PostHog"
+seoTitle: "DataFast vs PostHog: Channel Revenue or the Product Suite?"
+seoDescription: "DataFast vs PostHog: a fixed monthly revenue plan against 1 million free events and usage rates. See who needs replay and flags, and who needs channel revenue."
 description: "DataFast vs PostHog: fixed monthly revenue pricing against a free million events and usage rates. See who needs replay and flags, and who needs channel revenue."
 kicker: Compare
 lede: "Choose PostHog if you need product analytics, session replay, or feature flags, and the free allowances cover the month you actually have. Choose DataFast if the only missing report is which marketing source brought a payment. They overlap on the word analytics and diverge on the bill."

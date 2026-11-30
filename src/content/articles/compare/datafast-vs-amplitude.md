@@ -1,6 +1,7 @@
 ---
 title: "DataFast vs Amplitude"
-seoTitle: "DataFast vs Amplitude"
+seoTitle: "DataFast vs Amplitude: Product Analytics or Channel Revenue?"
+seoDescription: "DataFast vs Amplitude: a $9 revenue plan against 2 million free events. Stay for product analytics, or pick DataFast to track channel payments. See the table."
 description: "DataFast vs Amplitude: a $9 revenue plan against 2 million free events. See who should stay on product analytics and who should track channel payments."
 kicker: Compare
 lede: "Stay on Amplitude if you use product analytics and you are inside the free 2 million events, or you qualify for the startup year. Choose DataFast if the report you need is which marketing source brought a payment. Amplitude's free plan is not a trial. DataFast's published starting price is $9 a month."

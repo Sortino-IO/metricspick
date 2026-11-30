@@ -1,6 +1,7 @@
 ---
 title: "DataFast analytics review"
-seoTitle: "DataFast Analytics Review"
+seoTitle: "DataFast Review: Who Should Try It, and Who Shouldn't"
+seoDescription: "DataFast analytics review of the tool at datafa.st: who it fits for revenue by channel, what Starter from $9 a month costs, and when GA4 is a better fit."
 description: "DataFast analytics review of the tool at datafa.st. See who it fits for revenue by channel, what Starter costs, and when GA4 or a product suite is a better fit."
 kicker: Review
 lede: "Try DataFast if you sell from a site, you can connect a documented payment provider, and the question you open every week is which channel brought a paying customer. Look elsewhere for session replay, feature flags, or a Google Ads replacement. Starter is from $9 a month."

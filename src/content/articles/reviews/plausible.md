@@ -1,6 +1,6 @@
 ---
 title: "Plausible analytics review"
-seoTitle: "Plausible Analytics Review From $9 a Month"
+seoTitle: "Plausible Analytics Review: Is It Worth It for Your Site?"
 description: "Plausible analytics review from $9 a month for cookieless traffic. Revenue and funnels start at $19 on Business. See who it fits and when Fathom suits better."
 kicker: Review
 lede: "Plausible is cookieless, EU-hosted analytics on a one-page dashboard, from $9 a month. It is a poor fit for session replay, a free plan, or revenue tracking on the cheapest tier."

@@ -1,6 +1,7 @@
 ---
 title: "Cookieless analytics"
-seoTitle: "Cookieless Analytics Guide"
+seoTitle: "Cookieless Analytics Guide: The Catch When a Sale Comes Late"
+seoDescription: "Cookieless analytics on Plausible, Fathom, or DataFast: what you gain, and what you lose when a sale happens days after the first visit. See the tradeoffs."
 description: "Cookieless analytics for founders: what you gain and lose with Plausible, Fathom, and DataFast when a sale happens days after the first visit, not the same day."
 kicker: Guides
 lede: "Choose cookieless analytics if you want a simpler consent story and you can accept a weaker memory across days. Keep a cookie, with consent handled, if a payment often happens days or weeks after the first visit and you need that first visit to stay attached. Plausible and Fathom start cookieless. DataFast offers it as a mode. GA4's standard tag uses cookies."

@@ -1,6 +1,7 @@
 ---
 title: "Mixpanel pricing"
-seoTitle: "Mixpanel Pricing Explained"
+seoTitle: "Mixpanel Pricing: What the First Paid Step Will Cost"
+seoDescription: "Mixpanel pricing for founders: a free million events, then Growth packs. See the first paid step, yearly versus monthly, and what you get on Free versus Growth."
 description: "Mixpanel pricing for founders: a free million events, then Growth packs. See the first paid step, yearly versus monthly, and what sits on Free versus Growth."
 kicker: Pricing
 lede: "Mixpanel pricing is an event pack, not a seat fee. The free plan covers a million events a month. Growth's published starting price is $0, with that million included, then a visible jump at 1.5 million events. Read the pack you would actually buy. If you are under the free cap and the free reports are enough, the price is $0."

@@ -1,6 +1,7 @@
 ---
 title: "Amplitude alternatives"
-seoTitle: "Amplitude Alternatives"
+seoTitle: "Amplitude Alternatives: Stay for Product Work, or Switch?"
+seoDescription: "Amplitude alternatives if you still need product events, or only a marketing report. Compare PostHog and Mixpanel with Amplitude's 2 million free events."
 description: "Amplitude alternatives if you still need product analytics, or only a marketing report. Compare PostHog, Mixpanel, DataFast, GA4, Plausible, and Fathom."
 kicker: Alternatives
 lede: "Leave Amplitude if you never needed product analytics, or if a quoted plan is higher than a published rate you can check. Stay if you are under 2 million events and the free plan covers the reports you open. PostHog and Mixpanel are the other product tools. DataFast, GA4, Plausible, and Fathom fit a marketing question Amplitude was not built to answer cheaply."

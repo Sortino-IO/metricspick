@@ -1,6 +1,7 @@
 ---
 title: "DataFast MCP"
-seoTitle: "DataFast MCP Guide"
+seoTitle: "DataFast MCP Guide: What an Agent Can Do, and What It Can't"
+seoDescription: "DataFast MCP lets an assistant use your analytics. See the server URL, OAuth and account tokens, what an agent can change, and what stays in the dashboard."
 description: "DataFast MCP connects an assistant to your analytics. See the server URL, OAuth and account tokens, what an agent can change, and what stays in the dashboard."
 kicker: Guides
 lede: "Use DataFast MCP if you already have an account and you want an assistant to ask about your analytics in plain language. It is not a way to connect payments, and it is not a public dataset. The server is https://datafa.st/api/mcp. Both entry plans include it."

@@ -1,6 +1,7 @@
 ---
 title: "Google Analytics alternatives"
-seoTitle: "Google Analytics Alternatives"
+seoTitle: "Google Analytics Alternatives: What You Give Up If You Leave"
+seoDescription: "Google Analytics alternatives for founders who want a clearer revenue report than GA4. Compare Plausible, Fathom, and DataFast on cookies, ads data, and price."
 description: "Google Analytics alternatives for founders who want a clearer revenue report. Compare Plausible, Fathom, DataFast, and PostHog on price, cookies, and tradeoffs."
 kicker: Alternatives
 lede: "Leave GA4 if the dashboard is not telling you which channel brings paying customers, and nobody on the team has finished the setup. Stay if Google Ads or a warehouse export is a report you use. Plausible and Fathom fit a lighter traffic view. DataFast fits revenue by channel. PostHog, Mixpanel, and Amplitude fit product behavior."

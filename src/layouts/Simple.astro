@@ -8,12 +8,14 @@ interface Crumb {
 }
 interface Props {
   title: string;
+  /** Document title. The visible heading stays `title`. */
+  seoTitle?: string;
   description: string;
   kicker: string;
   lede: string;
   crumbs: Crumb[];
 }
-const { title, description, kicker, lede, crumbs } = Astro.props;
+const { title, seoTitle, description, kicker, lede, crumbs } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const jsonLd = [
   {
@@ -33,7 +35,7 @@ const jsonLd = [
   },
 ];
 ---
-<Base title={title} description={description} jsonLd={jsonLd}>
+<Base title={seoTitle ?? title} description={description} jsonLd={jsonLd}>
   <main id="main">
     <header class="article-hero">
       <div class="wrap">

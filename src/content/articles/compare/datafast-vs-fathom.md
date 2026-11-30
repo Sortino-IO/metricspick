@@ -1,6 +1,7 @@
 ---
 title: "DataFast vs Fathom"
-seoTitle: "DataFast vs Fathom"
+seoTitle: "DataFast vs Fathom: Which One Should You Start With?"
+seoDescription: "DataFast vs Fathom: from $9 a month for 10,000 events, or Fathom from $15 for 100,000 pageviews and 50 sites. See cookies, revenue, and which price fits."
 description: "DataFast vs Fathom: from $9 a month for 10,000 events, or Fathom from $15 a month for 100,000 pageviews and 50 sites. See cookies, revenue, and fit."
 kicker: Compare
 lede: "Choose Fathom if you want a cookieless dashboard, revenue tracking on every plan, and up to 50 sites at the entry price. Choose DataFast if one site's revenue by channel is the report you will open, and you will accept its cookie choice. Fathom is from $15 a month. DataFast is from $9 a month. The cheaper invoice depends on site count and on how the sale is attributed."

@@ -1,6 +1,7 @@
 ---
 title: "PostHog vs Google Analytics: Which One Fits Your Team?"
-seoTitle: "PostHog vs Google Analytics (GA4): Which Should You Use?"
+seoTitle: "PostHog vs Google Analytics 4: Keep One Tool, or Run Both?"
+seoDescription: "PostHog vs Google Analytics 4: keep GA4 for ads reporting, or PostHog for product analytics with 1 million free events. See when one tool is enough, or both."
 description: "PostHog vs Google Analytics 4: free tiers, pricing, retention, and cookies compared, plus when to pick one tool, when to run both, and what each misses."
 kicker: Compare
 lede: |
@@ -12,7 +13,6 @@ updated: 2026-11-25
 section: compare
 breadcrumb: PostHog vs GA4
 order: 80
-exactTitle: true
 barComparison: posthog-vs-ga
 tldrTitle: Quick answer
 tldr:

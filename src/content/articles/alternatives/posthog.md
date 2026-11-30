@@ -1,6 +1,7 @@
 ---
 title: "PostHog alternatives"
-seoTitle: "PostHog Alternatives"
+seoTitle: "PostHog Alternatives: If You Only Use One Part of the Suite"
+seoDescription: "PostHog alternatives if you use only one part of the suite: Mixpanel for events, DataFast for revenue, or a lighter script for a marketing site. See the fit."
 description: "PostHog alternatives for founders using one part of the suite. Mixpanel and Amplitude for events, DataFast for revenue, and lighter tools for a marketing site."
 kicker: Alternatives
 lede: "Leave PostHog if you installed a suite and only open a traffic chart, or if the usage bill is marketing pageviews you never needed as product events. Stay if replay, flags, or product funnels are in weekly use and the free allowance, or a billing limit, covers you. Mixpanel and Amplitude are the suite-shaped alternatives. DataFast is the revenue alternative."

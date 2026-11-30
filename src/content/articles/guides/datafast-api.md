@@ -1,6 +1,7 @@
 ---
 title: "DataFast API"
-seoTitle: "DataFast API Guide"
+seoTitle: "DataFast API Guide: How to Send Goals, Revenue & Events"
+seoDescription: "DataFast API guide for goals and revenue: website keys versus account tokens, the payments endpoint, and what entry plans include for the CLI and MCP."
 description: "DataFast API guide for goals and revenue. See website keys versus account tokens, the payments endpoint, and what the CLI and MCP include on the entry plans."
 kicker: Guides
 lede: "Use the DataFast API when a backend should record a goal or a payment after your server confirms it. Skip it if connecting Stripe, Lemon Squeezy, Polar, or Shopify in the dashboard already answers the question. Website keys start with df_. Account tokens start with dft_. Both entry plans include the API."

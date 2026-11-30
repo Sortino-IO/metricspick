@@ -1,6 +1,7 @@
 ---
 title: "PostHog pricing"
-seoTitle: "PostHog Pricing Explained"
+seoTitle: "PostHog Pricing: What You'll Actually Pay Each Month"
+seoDescription: "PostHog pricing for founders: 1 million free events, then anonymous event rates. See what a small overage costs, and when a fixed monthly plan is enough."
 description: "PostHog pricing for founders: 1 million free events, then anonymous event rates. See what a small overage costs and when a fixed monthly plan is enough."
 kicker: Pricing
 lede: "PostHog pricing is a free monthly allowance, then usage. The first million analytics events are free. The next anonymous events are where a small bill can start. Stay on the free plan if those limits cover you. Add a card only when you need the overage, more projects, or a feature that requires it."

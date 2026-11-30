@@ -1,6 +1,7 @@
 ---
 title: "Plausible alternatives"
-seoTitle: "Plausible Alternatives"
+seoTitle: "Plausible Alternatives: Which Tool Fits If You Outgrow It?"
+seoDescription: "Plausible alternatives for cookieless analytics, more sites, or revenue without the Business plan. Compare Fathom and DataFast against the $9 starting price."
 description: "Plausible alternatives for cookieless analytics, more sites, or revenue on a lower plan. Compare Fathom, DataFast, GA4, and PostHog using published prices."
 kicker: Alternatives
 lede: "Leave Plausible if you need revenue on a cheaper plan, more than a few sites, or a free product. Stay if the cookieless traffic dashboard is the report you open and Business is an acceptable price for funnels and revenue. Fathom is the nearest neighbor. DataFast fits when the payment join is the whole point."

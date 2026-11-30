@@ -1,6 +1,7 @@
 ---
 title: "Fathom Analytics alternatives"
-seoTitle: "Fathom Analytics Alternatives"
+seoTitle: "Fathom Analytics Alternatives: What to Use If It Isn't a Fit"
+seoDescription: "Fathom Analytics alternatives if you want a free plan, fewer sites, or revenue as the product. Compare Plausible and DataFast against Fathom from $15 a month."
 description: "Fathom Analytics alternatives if you want a free plan, fewer sites, or revenue as the whole product. Compare Plausible, DataFast, GA4, and PostHog on price."
 kicker: Alternatives
 lede: "Leave Fathom if you need a free plan, a lower entry price for a single site, or a tool that treats revenue as the product. Stay if you want a simple cookieless dashboard, revenue on every plan, and up to 50 sites at $15 a month. Plausible is the nearest neighbor. DataFast fits channel revenue. GA4 is the free option."
