@@ -5,7 +5,7 @@ description: "Amplitude alternatives if you still need product analytics, or onl
 kicker: Alternatives
 lede: "Leave Amplitude if you never needed product analytics, or if a quoted plan is higher than a published rate you can check. Stay if you are under 2 million events and the free plan covers the reports you open. PostHog and Mixpanel are the other product tools. DataFast, GA4, Plausible, and Fathom fit a marketing question Amplitude was not built to answer cheaply."
 accent: "Amplitude alternatives"
-updated: 2026-11-26
+updated: 2026-11-30
 section: alternatives
 breadcrumb: Amplitude
 order: 15
@@ -84,15 +84,19 @@ related:
     type: Alternatives
     title: Mixpanel alternatives
     description: Printed packs after 1 million events.
+  - href: /reviews/amplitude/
+    type: Reviews
+    title: Amplitude review
+    description: Who the free 2 million events fit, and what Plus adds.
   - href: /reviews/datafast/
     type: Reviews
     title: DataFast review
     description: What the revenue tool will not replace.
 ---
 
-Amplitude alternatives depend on why you are leaving. Price, complexity, and "we never needed product analytics" are three different shortlists. Amplitude is a product-analytics platform with a large free event tier.
+Amplitude alternatives depend on why you are leaving. Price, complexity, and "we never needed product analytics" are three different shortlists. Amplitude is a product-analytics platform with a large free event tier. The [Amplitude review](/reviews/amplitude/) is the product page. This page is the shortlist if you may leave.
 
-Plans below are as of 26 November 2026.
+Amplitude figures below are as of 30 November 2026. Neighbor prices are dated on the linked pages.
 
 ## Leave the category, or stay in it
 
