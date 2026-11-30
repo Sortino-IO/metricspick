@@ -583,6 +583,8 @@ table.compare { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-w
       radial-gradient(circle at -28px calc(100% - 4px), #ff6a3d 0 42px, transparent 43px),
       #fff6eb;
   }
+  .nav-toggle { display: block; }
+  .header-inner > .nav-menu { display: none; }
 }
 @media (max-width: 720px) {
   .wrap, .header-inner { width: min(calc(100% - 2rem), var(--wrap)); }
@@ -593,8 +595,6 @@ table.compare { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-w
   .article-hero { padding: 2rem 0 1.6rem; }
   .section, .band { padding: 2.6rem 0; }
   .hero-grid, .picks, .trust, .hubs, .footer-grid, .jobs, .guides { grid-template-columns: 1fr; }
-  .nav-toggle { display: block; }
-  .header-inner > .nav-menu { display: none; }
   .hero h1, .article-hero h1 { font-size: 2rem; }
   .footer-legal { grid-template-columns: 1fr; }
   .bar-row { grid-template-columns: 6rem 1fr 2.3rem; }
