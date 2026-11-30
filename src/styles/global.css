@@ -492,6 +492,8 @@ table.compare { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-w
 .tool-card p { margin: 0; color: var(--muted); font-size: 0.925rem; }
 .tool-card .price { margin-top: 0.45rem; font-family: var(--font-d); font-weight: 800; font-variant-numeric: tabular-nums; }
 .visit-row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.visit-affiliate { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 0.3rem; vertical-align: top; }
+.affiliate-note { margin: 0; max-width: 14rem; color: var(--muted); font-size: 0.75rem; font-weight: 600; line-height: 1.35; }
 .job .visit-row { margin-top: 0.75rem; }
 .compare .visit-row { margin-top: 0.45rem; }
 .tool-card .visit-row,
@@ -752,6 +754,8 @@ table.compare { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-w
     align-items: stretch;
     justify-content: flex-start;
   }
+  .hero-actions .visit-affiliate,
+  .guide .visit-row .visit-affiliate { width: 100%; }
   .hero-actions .btn,
   .tool-card .card-actions .btn,
   .pick-card .card-links .btn,
