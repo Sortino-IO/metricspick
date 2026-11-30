@@ -13,6 +13,7 @@ section: compare
 breadcrumb: PostHog vs GA4
 order: 80
 exactTitle: true
+barComparison: posthog-vs-ga
 tldrTitle: Quick answer
 tldr:
   - "**Pick GA4** if Google Ads, audiences, or a BigQuery export are part of how you work."

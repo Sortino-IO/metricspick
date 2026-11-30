@@ -4,6 +4,7 @@ import Base from "./Base.astro";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import Tldr from "../components/Tldr.astro";
 import Jobs from "../components/Jobs.astro";
+import PlanBars from "../components/PlanBars.astro";
 import CompareTable from "../components/CompareTable.astro";
 import ToolCards from "../components/ToolCards.astro";
 import PriceLadder from "../components/PriceLadder.astro";
@@ -11,6 +12,7 @@ import Faq from "../components/Faq.astro";
 import Related from "../components/Related.astro";
 import SourceList from "../components/SourceList.astro";
 import { comparisons, rows } from "../data/catalog";
+import { buildArticleBars } from "../lib/planBars";
 import { plainText, renderMarkdown } from "../lib/markdown";
 import { CHECKED_LABEL, SITE_URL } from "../config/site";
 
@@ -35,6 +37,13 @@ const updated = new Intl.DateTimeFormat("en-GB", {
 const iso = data.updated.toISOString().slice(0, 10);
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const set = data.comparison ? comparisons[data.comparison] : undefined;
+const bars = buildArticleBars({
+  comparison: data.barComparison ?? data.comparison,
+  metric: data.barMetric,
+});
+if (data.jobs && data.jobs.length > 0 && !bars) {
+  throw new Error(`${article.id} has a choice section but no plan bars`);
+}
 const accent = data.accent;
 const title = data.title;
 const accentAt = accent ? title.indexOf(accent) : -1;
@@ -133,7 +142,15 @@ const jsonLd = [
       </div>
     </header>
     <Tldr items={data.tldr} note={data.tldrNote} title={data.tldrTitle} />
-    {data.jobs && data.jobs.length > 0 && <Jobs jobs={data.jobs} />}
+    {data.jobs && data.jobs.length > 0 && bars && <Jobs jobs={data.jobs} bars={bars} />}
+    {(!data.jobs || data.jobs.length === 0) && bars && (
+      <section class="band band-blue" aria-labelledby="plan-bars-heading">
+        <div class="article-wide">
+          <p class="band-lede">One published plan figure for the tools on this page. The bar length is scaled to the largest value in the box.</p>
+          <PlanBars box={bars} headingLevel="h2" />
+        </div>
+      </section>
+    )}
     {set && <CompareTable rows={rows(set.ids, set.highlight)} note={set.note} />}
     {data.tools && data.tools.length > 0 && <ToolCards cards={data.tools} />}
     {data.ladders && data.ladders.length > 0 && <PriceLadder ids={data.ladders} />}
