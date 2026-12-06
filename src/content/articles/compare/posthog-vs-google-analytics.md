@@ -9,7 +9,7 @@ lede: |
 
   Many teams end up using both: GA4 on the marketing site and PostHog in the app. If your real question is which channel brings paying customers, neither tool answers it out of the box. That is where a revenue-focused tool like DataFast fits.
 accent: "PostHog vs Google Analytics"
-updated: 2026-11-25
+updated: 2026-12-06
 section: compare
 breadcrumb: PostHog vs GA4
 order: 80
@@ -63,6 +63,8 @@ sourcesExclusive: true
 sources:
   - label: PostHog pricing
     href: https://posthog.com/pricing
+  - label: PostHog pricing document
+    href: https://posthog.com/pricing.md
   - label: PostHog product analytics pricing
     href: https://posthog.com/docs/product-analytics/pricing
   - label: PostHog anonymous vs identified events
@@ -211,7 +213,7 @@ The free plan includes 1 project and 1 year of data retention, and it stops at t
 </table>
 </div>
 
-These rates apply to anonymous events. Identified events, which attach activity to a user profile, cost more. PostHog says anonymous events can be up to 4 times cheaper, so send identified events only where you need a user profile. Our [PostHog pricing guide](/pricing/posthog/) works through example bills.
+These rates apply to anonymous events. An identified event pays this rate plus an add-on. From 1 to 2 million events that add-on is $0.000198, re-read on [PostHog’s pricing document](https://posthog.com/pricing.md) on 6 December 2026. At 1.5 million identified events the combined bill is $124, and PostHog’s own example for 10 million identified events is $1,080. The anonymous-vs-identified doc still says anonymous events can be up to 4 times cheaper, so send identified events only where you need a user profile. Our [PostHog pricing guide](/pricing/posthog/) works through the full add-on table.
 
 Pick PostHog if a developer will instrument events and someone will act on replays, flags, or experiments. Using it only for marketing-site pageviews usually costs more effort than it saves.
 

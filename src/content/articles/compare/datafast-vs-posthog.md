@@ -6,7 +6,7 @@ description: "DataFast vs PostHog: fixed monthly revenue pricing against a free 
 kicker: Compare
 lede: "Choose PostHog if you need product analytics, session replay, or feature flags, and the free allowances cover the month you actually have. Choose DataFast if the only missing report is which marketing source brought a payment. They overlap on the word analytics and diverge on the bill."
 accent: "DataFast vs PostHog"
-updated: 2026-11-30
+updated: 2026-12-06
 section: compare
 breadcrumb: DataFast vs PostHog
 order: 50
@@ -14,8 +14,8 @@ tldr:
   - "PostHog fits a product suite. The first million analytics events each month are free."
   - "DataFast fits revenue by channel, from $9 a month at 10,000 events."
   - "PostHog's free plan drops usage past the allowance. Pay-as-you-go bills the overage."
-  - "Anonymous events can be up to 4× cheaper than identified events, PostHog says."
-tldrNote: "Prices as of 26 November 2026. Links to DataFast are affiliate links."
+  - "Identified events add $0.000198 each from 1 to 2 million, on top of the anonymous rate."
+tldrNote: "PostHog rates re-read on 6 December 2026. DataFast prices are as of 26 November 2026. Links to DataFast are affiliate links."
 jobs:
   - title: Replay, flags, or funnels in the app
     body: Someone on the team will use the suite, not only a traffic chart.
@@ -88,19 +88,21 @@ related:
 sources:
   - label: PostHog pricing
     href: https://posthog.com/pricing
+  - label: PostHog pricing document
+    href: https://posthog.com/pricing.md
   - label: PostHog anonymous vs identified events
     href: https://posthog.com/docs/data/anonymous-vs-identified-events
 ---
 
 DataFast vs PostHog splits a marketing-revenue question from a product suite. PostHog can collect pageviews. It is still the wrong purchase if all you wanted was which channel paid.
 
-Figures below are as of 26 November 2026.
+DataFast figures below are as of 26 November 2026. PostHog figures were re-read on 6 December 2026.
 
 ## PostHog's free allowance and the bill after it
 
 PostHog does not list a per-seat fee. Analytics includes 1 million events a month free. Session replay includes 5,000 recordings. Feature flags include 1 million requests. Error tracking includes 100,000 exceptions. Surveys include 1,500 responses. The free plan is 1 project and 1 year of event retention, and usage stops at the limits. Pay-as-you-go keeps the free allowances, then bills overage, with 6 projects and 2 years of retention.
 
-Above 1 million events, anonymous events from 1 to 2 million are $0.00005 each on the published card. A month of 1.5 million anonymous events is the free million plus 500,000 events at that rate, which is $25, before replay, flags, or identified events. PostHog says anonymous events can be up to 4× cheaper than identified events because they skip the person profile. The full rate card is on the [pricing guide](/pricing/posthog/).
+Above 1 million events, anonymous events from 1 to 2 million are $0.00005 each on the published card. A month of 1.5 million anonymous events is the free million plus 500,000 events at that rate, which is $25, before replay, flags, or identified events. Identified events add $0.000198 at that step, so the same 1.5 million identified events are $124. [PostHog’s pricing document](https://posthog.com/pricing.md) prices 10 million identified events at $1,080. The anonymous-vs-identified doc still says anonymous events can be up to 4× cheaper because they skip the person profile. The full rate card is on the [pricing guide](/pricing/posthog/).
 
 ## DataFast's fixed tier
 

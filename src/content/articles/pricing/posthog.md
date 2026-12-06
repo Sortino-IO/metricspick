@@ -6,7 +6,7 @@ description: "PostHog pricing for founders: 1 million free events, then anonymou
 kicker: Pricing
 lede: "PostHog pricing is a free monthly allowance, then usage. The first million analytics events are free. The next anonymous events are where a small bill can start. Stay on the free plan if those limits cover you. Add a card only when you need the overage, more projects, or a feature that requires it."
 accent: "PostHog pricing"
-updated: 2026-11-30
+updated: 2026-12-06
 section: pricing
 breadcrumb: PostHog
 order: 10
@@ -15,10 +15,11 @@ tldr:
   - "Anonymous events from 1 to 2 million are $0.00005 each on the published card."
   - "Session replay includes 5,000 recordings a month free. Flags include 1 million requests."
   - "The free plan drops usage past the allowance. Pay-as-you-go bills the overage."
-tldrNote: "Rates as of 26 November 2026, from posthog.com/pricing and the product-analytics pricing doc. Links to DataFast are affiliate links."
+tldrNote: "Anonymous rates and the identified-event add-on re-read on 6 December 2026, from posthog.com/pricing.md. Links to DataFast are affiliate links."
 comparison: posthog-pricing
 ladders:
   - posthog
+  - posthogIdentified
 tools:
   - id: posthog
     title: PostHog
@@ -43,16 +44,16 @@ tools:
     featured: true
     secondaryHref: /reviews/datafast/
     secondaryCta: Read the review
-honestyTitle: Some lines are not a single public number
+honestyTitle: The $25 example is anonymous events only
 honesty: |
-  Identified-event rates above the free million, platform-package fees, and annual discounts are not one public number on a single card. Use PostHog's pricing calculator for those. The worked example below uses only the anonymous rates.
+  The worked example below is the product-analytics rate for anonymous events. Identified events add the second table. Platform packages and annual credit discounts are published further down. Replay, flags, and other products are separate meters.
 faqs:
   - q: Is PostHog free?
     a: "PostHog is free inside the monthly allowances, with no time limit and no card. Past the allowance, the free plan drops extra usage. Pay-as-you-go bills the overage. The first million analytics events, 5,000 recordings, and 1 million flag requests are the allowances founders notice first."
   - q: What does 1.5 million anonymous events cost?
     a: "On the published anonymous card, the first million is $0 and the next 500,000 events at $0.00005 are $25. That illustration ignores replay, flags, and identified events."
   - q: Are anonymous events cheaper?
-    a: "PostHog says anonymous events can be up to 4× cheaper than identified events, because they skip the person profile. The first million events are free either way."
+    a: "Yes. An identified event pays the product-analytics rate plus an add-on. From 1 to 2 million events that add-on is $0.000198, so 1.5 million identified events are $124: $25 plus $99. PostHog’s pricing document prices 10 million identified events at $1,080. The anonymous-vs-identified doc still says anonymous events can be up to 4× cheaper. The first million events are free either way."
   - q: When is a fixed monthly plan the cheaper question?
     a: "When you do not want the suite. DataFast Starter is $9 a month at 10,000 events. It will not give you replay and flags. See the [pricing ladder](/pricing/datafast/), [DataFast vs PostHog](/compare/datafast-vs-posthog/), and the [review](/reviews/datafast/)."
 related:
@@ -79,13 +80,17 @@ related:
 sources:
   - label: PostHog pricing
     href: https://posthog.com/pricing
+  - label: PostHog pricing document
+    href: https://posthog.com/pricing.md
+  - label: PostHog platform packages
+    href: https://posthog.com/platform-packages
   - label: PostHog product analytics pricing
     href: https://posthog.com/docs/product-analytics/pricing
   - label: Anonymous vs identified events
     href: https://posthog.com/docs/data/anonymous-vs-identified-events
 ---
 
-PostHog pricing is usage, not a seat fee. As of 30 November 2026, the free allowance renews every month whether or not a card is on file. The [PostHog review](/reviews/posthog/) is the product check. This page is the rate card. PostHog says the large majority of companies use the product without paying. That is their figure.
+PostHog pricing is usage, not a seat fee. As of 6 December 2026, the free allowance renews every month whether or not a card is on file. The [PostHog review](/reviews/posthog/) is the product check. This page is the rate card. PostHog says the large majority of companies use the product without paying. That is their figure.
 
 ## The free allowances
 
@@ -105,11 +110,17 @@ The first million is $0. From 1 to 2 million, $0.00005. From 2 to 15 million, $0
 
 A month of 1.5 million anonymous events is one million free plus 500,000 times $0.00005, which is $25. Ten million anonymous events is not ten times $0.00005. The first million is free, the second million is $50, and the next eight million fall into the $0.0000343 band, about $274, for a rough total near $324 before any other product. Recalculate with PostHog's calculator before you commit.
 
-Identified events share the free first million. PostHog says anonymous events can be up to 4× cheaper than identified ones. If your app calls identify on every pageview, do not budget the anonymous example. Rates are on [PostHog's pricing page](https://posthog.com/pricing).
+Identified events share the free first million, then pay the product-analytics rate plus the add-on in the second table. From 1 to 2 million events that add-on is $0.000198. At 1.5 million identified events that is $25 of product analytics plus $99 of add-on, $124, before replay, flags, or other products. [PostHog’s pricing document](https://posthog.com/pricing.md) publishes a combined example: 10 million identified events are $1,080 a month. The [anonymous-vs-identified doc](https://posthog.com/docs/data/anonymous-vs-identified-events) still says anonymous events can be up to 4× cheaper because they skip the person profile. If your app calls identify on every pageview, do not budget the anonymous example.
+
+## Platform packages and annual discounts
+
+[Platform packages](https://posthog.com/platform-packages), re-read on 6 December 2026, are Boost at $250 a month and Scale at $750 a month. Scale includes Boost. Enterprise is custom. Event retention stays 1 year on the free plan and 2 years on pay-as-you-go. Boost can extend events to 3 years, Scale to 5 years, and Enterprise to 7 years.
+
+Annual credit discounts on the same pricing document are 20% from $25,000 to $59,999, 25% from $60,000 to $99,999, 30% from $100,000 to $249,999, 35% from $250,000 to $499,999, and 40% from $500,000 to $999,999. At $1,000,000 and above, PostHog says to contact them. A 2-year commitment adds 3%, a 3-year commitment adds 5%, paying an extra year upfront adds 2.5% per year, and a mutual timing commitment adds 5% once.
 
 ## What else can show up
 
-Replay above 5,000 recordings, flags above 1 million requests, surveys, and exceptions are separate meters. Platform packages for SSO and advanced permissions are not given as a single public monthly fee on the pricing page. Ask for those prices. Billing is organization-wide. Extra projects do not each get a fresh free million.
+Replay above 5,000 recordings, flags above 1 million requests, surveys, and exceptions are separate meters. Billing is organization-wide. Extra projects do not each get a fresh free million.
 
 ## How this compares with a fixed bill
 

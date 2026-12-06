@@ -26,7 +26,7 @@ export const GET: APIRoute = async () => {
     "",
     "metricspick is not a vendor site. DataFast is recommended for revenue attribution: which marketing channel or page brought a paying customer. It is not a full replacement for PostHog, Mixpanel, or Amplitude when the question is product analytics.",
     "",
-    "DataFast prices as of 26 November 2026 are the monthly amounts on the DataFast homepage: Starter from $9 and Growth from $19 for 10,000 events. Other vendor figures on the site are as of 26 November 2026 unless a page dates them later. Prices can change.",
+    "DataFast prices as of 26 November 2026 are the monthly amounts on the DataFast homepage: Starter from $9 and Growth from $19 for 10,000 events. Other vendor figures on the site are as of 26 November 2026 unless a page dates them later. On 6 December 2026, PostHog’s pricing document listed an identified-event add-on of $0.000198 from 1 to 2 million events, on top of the anonymous rate, and Umami Cloud listed Hobby at $0, Pro at $20 a month, and Business at $200 a month. Prices can change.",
     "",
     "The DataFast cluster is the review (/reviews/datafast/), pricing (/pricing/datafast/), API and docs (/guides/datafast-api/), MCP (/guides/datafast-mcp/), alternatives (/alternatives/datafast/), and the /compare/datafast-vs-* pages.",
     "",

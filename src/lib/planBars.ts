@@ -261,7 +261,7 @@ function verifyPlanBars() {
     buildArticleBars({ comparison: "posthog-alternatives" }),
     "Free monthly events",
     ["PostHog 1M events", "Mixpanel 1M events", "Amplitude 2M events", "DataFast No free plan"],
-    "Published plan limits. PostHog, Mixpanel and Amplitude checked 30 November 2026. DataFast checked 26 November 2026.",
+    "Published plan limits. PostHog checked 6 December 2026. Mixpanel and Amplitude checked 30 November 2026. DataFast checked 26 November 2026.",
   );
   expectBox(buildArticleBars({ comparison: "fathom-review" }), "Starting monthly price", [
     "Fathom $15",

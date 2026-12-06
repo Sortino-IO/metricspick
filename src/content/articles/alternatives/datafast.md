@@ -6,7 +6,7 @@ description: "DataFast alternatives for cookieless traffic, free ads reports, or
 kicker: Alternatives
 lede: "Stay with DataFast if you connect a payment provider and the weekly report is which channel brought a paying customer. Leave if you will not connect payments, you need session replay or feature flags, or you need Google Ads reporting. Plausible and Fathom fit traffic. GA4 is the free ads option. PostHog, Mixpanel, and Amplitude fit the product."
 accent: "DataFast alternatives"
-updated: 2026-11-26
+updated: 2026-12-06
 section: alternatives
 breadcrumb: DataFast
 order: 8
@@ -68,7 +68,7 @@ faqs:
   - q: When should I not look for an alternative?
     a: "When DataFast is already answering the revenue question and the event bill is one you understand. The [pricing page](/pricing/datafast/) is that bill."
   - q: Is there a free DataFast alternative?
-    a: "GA4's standard product is free. Umami self-hosting is free. DataFast's terms describe a 14-day trial, not an ongoing free tier. PostHog, Mixpanel, and Amplitude have large free event allowances, and they are product-analytics products."
+    a: "GA4's standard product is free. You can self-host Umami's open-source software, and Umami Cloud's Hobby plan is $0 for up to 100,000 events a month. DataFast's terms describe a 14-day trial, not an ongoing free tier. PostHog, Mixpanel, and Amplitude have large free event allowances, and they are product-analytics products."
 related:
   - href: /compare/datafast-vs-plausible/
     type: Compare
@@ -107,6 +107,8 @@ sources:
     href: https://www.simpleanalytics.com/pricing
   - label: Umami
     href: https://umami.is/
+  - label: Umami Cloud pricing
+    href: https://umami.is/pricing
 ---
 
 A DataFast alternative is useful only if you name what you are leaving. DataFast is a revenue-attribution tool at [datafa.st](https://datafa.st/). Plausible, Fathom, GA4, PostHog, Simple Analytics, and Umami answer different questions. Sometimes the sensible move is to stay.
@@ -133,7 +135,7 @@ These three are alternatives only if you are leaving marketing analytics on purp
 
 [Simple Analytics](https://www.simpleanalytics.com/) is a privacy-friendly traffic dashboard. As of 26 November 2026, its pricing page shows $20 a month at the 100,000 pageview step, a free plan for hobby sites (1 user, 5 websites, 1 month of history), and an extra $20 a month per additional user. It does not publish a DataFast-style payment join.
 
-[Umami](https://umami.is/) is open-source analytics you can self-host. Self-hosting is free. Umami Cloud is the managed service. There is no single public list price for Cloud on the pages checked for this guide. Choose Umami when you want to run the server. Choose DataFast when you want a hosted report of which channel brought the payment.
+[Umami](https://umami.is/) is open-source analytics you can self-host. Umami Cloud, the managed service, publishes a price list. As of 6 December 2026, the [pricing page](https://umami.is/pricing) shows Hobby at $0 a month for up to 100,000 events, 1 website, and 6 months of retention. Pro is $20 a month, with 1 million events included, then $0.00003 per additional event, up to 20 websites, up to 10 team members, and 2 years of retention. Business is $200 a month, with 10 million events included, then $0.00002 per additional event, unlimited websites and team members, and 5 years of retention. Enterprise is custom. Pro and Business list a 14-day trial. Choose Umami when you want to run the server or use that hosted meter. Choose DataFast when you want a hosted report of which channel brought the payment.
 
 ## How to use the six comparisons
 

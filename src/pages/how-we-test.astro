@@ -4,7 +4,7 @@ import Simple from "../layouts/Simple.astro";
 <Simple
   title="How we test"
   seoTitle="How We Test Analytics Tools: What We Will and Won't Claim"
-  description="How metricspick reviews analytics tools: official vendor pricing and docs, checked on 26 November 2026, and when we recommend DataFast for revenue tracking."
+  description="How metricspick reviews analytics tools: official vendor pricing and docs, dated when each figure was current, and when we recommend DataFast for revenue tracking."
   kicker="Method"
   lede="Prices and product behavior come from the vendor’s public pages, with the date they were current. A published price stays separate from a guess. This site does not publish scores it did not measure."
   crumbs={[{ href: "/", label: "Home" }, { label: "How we test" }]}
@@ -13,7 +13,8 @@ import Simple from "../layouts/Simple.astro";
   <p>A price belongs on a page when it appears on the vendor’s pricing page, homepage, or official docs, with the date it was current. A product behavior belongs when the vendor’s docs or terms describe it. A recommendation belongs when it follows from that public record and from the job the reader described. A benchmark, a star rating, or a “measured X percent” line belongs only when this site ran that test and can show the method. This version of the site does not include original lab tests.</p>
   <h2>Where the 24 November 2026 figures come from</h2>
   <p>PostHog, Mixpanel, Amplitude, Fathom, and Google Analytics figures come from their public pricing or product pages. Plausible’s monthly ladder comes from the pricing slider data on plausible.io. DataFast does not publish a working /pricing URL (it returns 404). The monthly and yearly amounts come from the pricing data the homepage itself loads, and the plan limits come from the homepage FAQ and the terms. Bot-traffic overage pricing comes from the homepage and DataFast’s changelog. Cookieless behavior comes from DataFast’s tracking doc.</p>
-  <p>A number that is not public is absent here. That includes Fathom’s dollar steps above 100,000 pageviews, PostHog’s identified-event rate card, PostHog platform-package fees, Amplitude’s Plus calculator steps, Mixpanel add-on fees, and any list price for Google Analytics 360.</p>
+  <p>On 6 December 2026, PostHog’s pricing document published an identified-event add-on and monthly prices for the Boost and Scale platform packages, and Umami Cloud published a plan list. Those figures are on the <a href="/pricing/posthog/">PostHog pricing</a> page and the <a href="/alternatives/datafast/">DataFast alternatives</a> page. Fathom’s pageview steps above 100,000 are on the Fathom ladder. Unchanged ladders keep their earlier dates.</p>
+  <p>A number that is not public is absent here. That includes Amplitude’s Plus calculator steps, Mixpanel add-on fees, and any list price for Google Analytics 360.</p>
   <h2>How a recommendation is scoped</h2>
   <p>DataFast is recommended for revenue attribution. The product is built to join traffic to payments. It is not a full replacement for PostHog, Mixpanel, or Amplitude, which are product-analytics suites with replay, experiments, or feature flags. If acquisition is mostly Google Ads, or GA4 already feeds a warehouse the team uses, the guides say to stay. Affiliate links do not move a tool into a job it does not do.</p>
   <h2>What is outside this method</h2>
