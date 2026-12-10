@@ -40,6 +40,7 @@ const set = data.comparison ? comparisons[data.comparison] : undefined;
 const bars = buildArticleBars({
   comparison: data.barComparison ?? data.comparison,
   metric: data.barMetric,
+  checkedLabel: data.checkedLabel,
 });
 if (data.jobs && data.jobs.length > 0 && !bars) {
   throw new Error(`${article.id} has a choice section but no plan bars`);
@@ -98,6 +99,7 @@ if (data.schemaType === "Review") {
   };
 }
 const ledeHtml = /[*_\n]|<[a-z]/i.test(data.lede) ? renderMarkdown(data.lede) : "";
+const checkedLabel = data.checkedLabel ?? CHECKED_LABEL;
 const jsonLd = [
   {
     "@type": "BreadcrumbList",
@@ -109,6 +111,18 @@ const jsonLd = [
     })),
   },
   creativeWork,
+  ...(data.itemList ? [{
+    "@type": "ItemList",
+    name: data.itemList.name,
+    itemListOrder: "https://schema.org/ItemListOrderAscending",
+    numberOfItems: data.itemList.items.length,
+    itemListElement: data.itemList.items.map(({ name, href }, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name,
+      url: new URL(href, Astro.site).href,
+    })),
+  }] : []),
   ...(faqEntities.length > 0 ? [{ "@type": "FAQPage", mainEntity: faqEntities }] : []),
 ];
 ---
@@ -141,6 +155,13 @@ const jsonLd = [
       </div>
     </header>
     <Tldr items={data.tldr} note={data.tldrNote} title={data.tldrTitle} />
+    {data.summaryImage && (
+      <section class="band band-cream">
+        <div class="article-body">
+          <img {...data.summaryImage} width="720" height="420" class="article-graphic" loading="lazy" />
+        </div>
+      </section>
+    )}
     {data.jobs && data.jobs.length > 0 && bars && <Jobs jobs={data.jobs} bars={bars} />}
     {(!data.jobs || data.jobs.length === 0) && bars && (
       <section class="band band-blue" aria-labelledby="plan-bars-heading">
@@ -150,7 +171,7 @@ const jsonLd = [
         </div>
       </section>
     )}
-    {set && <CompareTable rows={rows(set.ids, set.highlight)} note={set.note} />}
+    {set && <CompareTable rows={rows(set.ids, set.highlight)} note={set.note} checkedLabel={data.checkedLabel} />}
     {data.tools && data.tools.length > 0 && <ToolCards cards={data.tools} />}
     {data.ladders && data.ladders.length > 0 && <PriceLadder ids={data.ladders} />}
     <section class="band band-cream">
@@ -176,7 +197,7 @@ const jsonLd = [
         <p class="byline">
           <span>By <strong>{data.author}</strong></span>
           <span>Updated {updated}</span>
-          <span>Prices checked on official vendor sites on {CHECKED_LABEL}. <a href="/how-we-test/">How we review tools</a></span>
+          <span>Prices checked on official vendor sites on {checkedLabel}. <a href="/how-we-test/">How we review tools</a></span>
         </p>
       </div>
     </section>
