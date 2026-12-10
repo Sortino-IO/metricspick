@@ -4,7 +4,7 @@ seoTitle: "DataFast API Guide: How to Send Goals, Revenue & Events"
 seoDescription: "DataFast API guide for goals and revenue: website keys versus account tokens, the payments endpoint, and what entry plans include for the CLI and MCP."
 description: "DataFast API guide for goals and revenue. See website keys versus account tokens, the payments endpoint, and what the CLI and MCP include on the entry plans."
 kicker: Guides
-lede: "Use the DataFast API when a backend should record a goal or a payment after your server confirms it. Skip it if connecting Stripe, Lemon Squeezy, Polar, or Shopify in the dashboard already answers the question. Website keys start with df_. Account tokens start with dft_. Both entry plans include the API."
+lede: "Use the DataFast API when a backend should record a goal or a payment after your server confirms it. Skip it if connecting Stripe, Lemon Squeezy, Polar, Shopify, WooCommerce, Paddle, or Dodo Payments in the dashboard already answers the question. Website keys start with df_. Account tokens start with dft_. Both entry plans include the API."
 accent: "DataFast API"
 updated: 2026-11-26
 section: guides
@@ -112,7 +112,7 @@ Identifying a known user is a separate endpoint, linked from the getting-started
 
 ## How to send revenue
 
-A connected provider is the path for completed purchases when DataFast already integrates it. In the dashboard, open the website, then revenue settings, and follow that provider's steps. The docs name Stripe, Lemon Squeezy, Polar, and Shopify, and they also cover other hosted checkouts.
+A connected provider is the path for completed purchases when DataFast already integrates it. In the dashboard, open the website, then revenue settings, and follow that provider's steps. The docs name Stripe, Lemon Squeezy, Polar, Shopify, WooCommerce, Paddle, and Dodo Payments.
 
 For a provider that is not integrated, call the payments API when your server sees a successful payment. The reference is [POST https://datafa.st/api/v1/payments](https://datafa.st/docs/api/website/payments/create). The create-payment doc marks `amount` and `currency` as required. Amount is in major units, and 0 can represent a free trial. A repeated `transaction_id` is handled as the same payment, not a second charge. Include the visitor id when you have it, because that is what ties the payment to a channel. A `df_` key does not need `websiteId`. A `dft_` token does, plus the payments write permission.
 
@@ -122,4 +122,4 @@ A successful payment create returns a plain object, not the success envelope use
 
 There is no separate public API price. Sending events still consumes the monthly allowance. Pageviews, payment events, and custom goals all count. A busy server can move you up the ladder without a change in plan type. The [pricing guide](/pricing/datafast/) has the steps and the trial.
 
-The API does not turn DataFast into PostHog. There is no session-replay endpoint and no feature-flag endpoint here. If that is the integration you wanted, the comparison is [DataFast vs PostHog](/compare/datafast-vs-posthog/). If you are deciding whether to use DataFast at all, start with the [alternatives](/alternatives/datafast/).
+The API does not turn DataFast into PostHog. There is no session-replay endpoint and no feature-flag endpoint here. If that is the integration you wanted, the comparison is [DataFast vs PostHog](/compare/datafast-vs-posthog/). If you are deciding whether to use DataFast at all, start with the [DataFast alternatives](/alternatives/datafast/).

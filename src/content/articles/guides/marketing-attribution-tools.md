@@ -106,7 +106,7 @@ Write the question in one sentence before you compare prices.
 
 ## DataFast for the payment join
 
-DataFast is built for the first question. Starter is $9 a month and Growth is $19 a month. Both figures are published starting prices for 10,000 events. You connect Stripe, Lemon Squeezy, Polar, Shopify, or send payments through the API. You give up replay, flags, and Google Ads reporting. The [pricing page](/pricing/datafast/) is the ladder. The [review](/reviews/datafast/) is the product. The [alternatives](/alternatives/datafast/) page is where to go if the payment join is not what you wanted.
+DataFast is built for the first question. Starter is $9 a month and Growth is $19 a month. Both figures are published starting prices for 10,000 events. You connect Stripe, Lemon Squeezy, Polar, Shopify, WooCommerce, Paddle, or Dodo Payments, or send payments through the API. You give up replay, flags, and Google Ads reporting. The [pricing page](/pricing/datafast/) is the ladder. The [review](/reviews/datafast/) is the product. The [DataFast alternatives](/alternatives/datafast/) page is where to go if the payment join is not what you wanted.
 
 ## GA4 when ads are the system
 

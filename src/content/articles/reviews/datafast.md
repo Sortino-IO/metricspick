@@ -133,11 +133,11 @@ Marc Lou identifies himself as the creator on the homepage. The footer credits h
 
 **Web analytics.** The terms count a pageview, a payment, a free-trial signup, or a custom goal as one event. Events share one monthly allowance across every site on the account.
 
-**Revenue attribution.** Native connections listed in the docs include Stripe, Lemon Squeezy, Polar, and Shopify. Paddle, WooCommerce, and other providers appear in the docs as well. You can also send payments through the API. The report is which source, campaign, or page showed up on a paying customer.
+**Revenue attribution.** Native connections listed in the docs include Stripe, Lemon Squeezy, Polar, Shopify, WooCommerce, Paddle, and Dodo Payments. You can also send payments through the API. The report is which source, campaign, or page showed up on a paying customer.
 
 **Goals and funnels.** You can track signups or other actions and follow a path to a conversion. The [API guide](/guides/datafast-api/) covers sending those events from a server.
 
-**Plan features at 10,000 events.** Both Starter and Growth include the API, CLI, and MCP, plus 100,000 AI bot requests per billing cycle. Growth includes social mentions and X link attribution. Starter does not. The [MCP guide](/guides/datafast-mcp/) is the assistant setup. The [alternatives](/alternatives/datafast/) page is the shortlist if you want a different product.
+**Plan features at 10,000 events.** Both Starter and Growth include the API, CLI, and MCP, plus 100,000 AI bot requests per billing cycle. Growth includes social mentions and X link attribution. Starter does not. The [MCP guide](/guides/datafast-mcp/) is the assistant setup. The [DataFast alternatives](/alternatives/datafast/) page is the shortlist if you want a different product.
 
 The default script uses cookies. The cookieless script hashes a visitor id from the IP address, user agent, domain, and a salt that rotates about every 24 hours. That makes longer customer journeys harder to attribute. The [cookieless guide](/guides/cookieless-analytics/) explains the tradeoff. You may still need a cookie banner for the default script, depending on your setup.
 
