@@ -1,13 +1,19 @@
 import { CHECKED_LABEL } from "../config/site";
 
-export type ToolId =
-  | "datafast"
-  | "plausible"
-  | "fathom"
-  | "posthog"
-  | "ga4"
-  | "mixpanel"
-  | "amplitude";
+export const toolIds = [
+  "datafast",
+  "plausible",
+  "fathom",
+  "posthog",
+  "ga4",
+  "mixpanel",
+  "amplitude",
+  "simpleanalytics",
+  "umami",
+  "databull",
+  "minilytics",
+] as const;
+export type ToolId = (typeof toolIds)[number];
 
 export interface ToolFact {
   id: ToolId;
@@ -100,6 +106,50 @@ export const tools: Record<ToolId, ToolFact> = {
     cookies: "Depends on setup",
     href: "/pricing/amplitude/",
     site: "https://amplitude.com/",
+  },
+  simpleanalytics: {
+    id: "simpleanalytics",
+    name: "Simple Analytics",
+    priceLabel: "Free plan; paid from $20/mo",
+    bestFor: "A clean EU-hosted traffic dashboard",
+    attribution: "Conversion events only",
+    attributionTone: "partial",
+    cookies: "Cookieless",
+    href: "https://www.simpleanalytics.com/",
+    site: "https://www.simpleanalytics.com/",
+  },
+  umami: {
+    id: "umami",
+    name: "Umami",
+    priceLabel: "Free to self-host; Cloud from $20/mo",
+    bestFor: "Open-source, self-hosted traffic analytics",
+    attribution: "Revenue as events you send",
+    attributionTone: "partial",
+    cookies: "Cookieless",
+    href: "https://umami.is/",
+    site: "https://umami.is/",
+  },
+  databull: {
+    id: "databull",
+    name: "DataBull",
+    priceLabel: "$9/mo hosted, or $49 once",
+    bestFor: "Revenue by channel, self-hosted or hosted",
+    attribution: "Stripe, Polar, Dodo, Creem",
+    attributionTone: "yes",
+    cookies: "Cookie or cookieless, per site",
+    href: "https://databull.app/",
+    site: "https://databull.app/",
+  },
+  minilytics: {
+    id: "minilytics",
+    name: "Minilytics",
+    priceLabel: "from $9/mo",
+    bestFor: "Revenue by channel, open source",
+    attribution: "Stripe, Dodo, Polar, Razorpay",
+    attributionTone: "yes",
+    cookies: "Two first-party cookies",
+    href: "https://minilytics.app/",
+    site: "https://minilytics.app/",
   },
 };
 
@@ -195,6 +245,42 @@ export const planMetrics: Record<ToolId, PlanMetrics> = {
     entryPlanSites: null,
     checkedDate: "30 November 2026",
   },
+  simpleanalytics: {
+    startingMonthlyUsd: 0,
+    freeMonthlyEvents: null,
+    freeEventsPublished: false,
+    entryPlanUnits: null,
+    entryPlanUnit: null,
+    entryPlanSites: 5,
+    checkedDate: "10 December 2026",
+  },
+  umami: {
+    startingMonthlyUsd: 0,
+    freeMonthlyEvents: 100_000,
+    freeEventsPublished: true,
+    entryPlanUnits: 100_000,
+    entryPlanUnit: "events",
+    entryPlanSites: 1,
+    checkedDate: "10 December 2026",
+  },
+  databull: {
+    startingMonthlyUsd: 9,
+    freeMonthlyEvents: null,
+    freeEventsPublished: true,
+    entryPlanUnits: 50_000,
+    entryPlanUnit: "events",
+    entryPlanSites: null,
+    checkedDate: "10 December 2026",
+  },
+  minilytics: {
+    startingMonthlyUsd: 9,
+    freeMonthlyEvents: null,
+    freeEventsPublished: true,
+    entryPlanUnits: null,
+    entryPlanUnit: null,
+    entryPlanSites: null,
+    checkedDate: "10 December 2026",
+  },
 };
 
 /**
@@ -215,6 +301,10 @@ const mentionedTools: { id: ToolId; pattern: RegExp }[] = [
   { id: "ga4", pattern: /\bGA4\b|\bGoogle Analytics\b/ },
   { id: "mixpanel", pattern: /\bMixpanel\b/ },
   { id: "amplitude", pattern: /\bAmplitude\b/ },
+  { id: "simpleanalytics", pattern: /\bSimple Analytics\b/ },
+  { id: "umami", pattern: /\bUmami\b/ },
+  { id: "databull", pattern: /\bDataBull\b/ },
+  { id: "minilytics", pattern: /\bMinilytics\b/ },
 ];
 
 /** Catalog tools named in a short recommendation line, in catalog order. */
@@ -286,7 +376,7 @@ export function rows(ids: ToolId[], highlight: ToolId): CompareRow[] {
 
 const priceNote = `Public list prices as of ${CHECKED_LABEL}. DataFast amounts are the monthly USD prices on the DataFast homepage. Plausible amounts are the monthly USD prices on the Plausible homepage. PostHog, Mixpanel, and Amplitude stay free inside a published allowance and bill usage after that. Confirm the current rate before you buy.`;
 
-export const comparisons: Record<string, { highlight: ToolId; ids: ToolId[]; note: string }> = {
+export const comparisons: Record<string, { highlight: ToolId; ids: ToolId[]; barIds?: ToolId[]; note: string }> = {
   "ga-alternatives": {
     highlight: "datafast",
     ids: ["datafast", "plausible", "fathom", "posthog", "ga4", "mixpanel"],
@@ -384,8 +474,9 @@ export const comparisons: Record<string, { highlight: ToolId; ids: ToolId[]; not
   },
   "datafast-alternatives": {
     highlight: "datafast",
-    ids: ["datafast", "plausible", "fathom", "posthog", "ga4", "mixpanel"],
-    note: "DataFast prices as of 26 November 2026 are the monthly USD amounts on the DataFast homepage. Neighbor prices are the figures dated on the linked pages. Simple Analytics and Umami are discussed in the article and are not rows in this table.",
+    ids: ["datafast", "plausible", "fathom", "simpleanalytics", "umami", "databull", "minilytics", "ga4", "posthog", "mixpanel", "amplitude"],
+    barIds: ["datafast", "plausible", "fathom", "posthog"],
+    note: "Prices as of 10 December 2026, from each vendor's pricing page. DataFast prices are the monthly USD amounts on the DataFast homepage. Standard GA4 is free, last checked 30 November 2026.",
   },
   "datafast-pricing": {
     highlight: "datafast",
@@ -589,8 +680,8 @@ function assertPlanMetrics() {
     throw new Error("GA4 must not store an event cap");
   }
   const unpublished = (Object.keys(planMetrics) as ToolId[]).filter((id) => !planMetrics[id].freeEventsPublished);
-  if (unpublished.join(",") !== "ga4") {
-    throw new Error(`Only GA4 should omit a free-event figure, got ${unpublished.join(",")}`);
+  if (unpublished.join(",") !== "ga4,simpleanalytics") {
+    throw new Error(`Unexpected tools without a comparable free-event figure: ${unpublished.join(",")}`);
   }
   if (
     planMetrics.mixpanel.entryPlanSites !== null ||
