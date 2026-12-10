@@ -28,8 +28,14 @@ const Heading = headingLevel;
     {box.bars.map((bar) => (
       <div class="bar-row">
         <span class="name">{bar.name}</span>
-        <div class="track" aria-hidden="true"><div class={`fill w-${bar.width}`}></div></div>
-        <span class="amt">{bar.label}</span>
+        {bar.label === "Free" ? (
+          <span class="amt free-plan-label">{bar.label}</span>
+        ) : (
+          <>
+            <div class="track" aria-hidden="true"><div class={`fill w-${bar.width}`}></div></div>
+            <span class="amt">{bar.label}</span>
+          </>
+        )}
       </div>
     ))}
   </div>
