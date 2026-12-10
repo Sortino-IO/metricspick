@@ -106,7 +106,7 @@ A move to a lighter tool removes Google Ads reporting. If that report is in use,
 
 ## What DataFast adds, and what it costs
 
-DataFast is for founders who can see traffic and still cannot explain which source brought the payments. Starter is $9 a month and Growth is $19 a month. Both figures are published starting prices for 10,000 monthly events. You connect Stripe, Lemon Squeezy, Polar, Shopify, or send payments through the API. There is a 14-day trial and no card is required. The terms do not describe an ongoing free plan. The ladder is on the [pricing page](/pricing/datafast/).
+DataFast is for founders who can see traffic and still cannot explain which source brought the payments. Starter is $9 a month and Growth is $19 a month. Both figures are published starting prices for 10,000 monthly events. You connect Stripe, Lemon Squeezy, Polar, Shopify, WooCommerce, Paddle, or Dodo Payments, or send payments through the API. There is a 14-day trial and no card is required. The terms do not describe an ongoing free plan. The ladder is on the [pricing page](/pricing/datafast/).
 
 DataFast does not replace a product suite. If the gap is behavior inside a logged-in app, read [PostHog vs Google Analytics](/compare/posthog-vs-google-analytics/).
 
