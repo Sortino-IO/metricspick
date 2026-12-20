@@ -4,19 +4,19 @@ seoTitle: "DataFast Review: Who Should Try It, and Who Shouldn't"
 seoDescription: "DataFast analytics review of the tool at datafa.st: who it fits for revenue by channel, what Starter from $9 a month costs, and when GA4 is a better fit."
 description: "DataFast analytics review of the tool at datafa.st. See who it fits for revenue by channel, what Starter costs, and when GA4 or a product suite is a better fit."
 kicker: Review
-lede: "Try DataFast if you sell from a site, you can connect a documented payment provider, and the question you open every week is which channel brought a paying customer. Look elsewhere for session replay, feature flags, or a Google Ads replacement. Starter is from $9 a month."
+lede: "Try DataFast if you sell from a site, you can connect a documented payment provider, and the question you open every week is which channel brought a paying customer. Growth includes session replay. Look elsewhere for feature flags or a Google Ads replacement. Starter is from $9 a month."
 accent: "DataFast analytics"
-updated: 2026-11-26
+updated: 2026-12-20
 section: reviews
 breadcrumb: DataFast
 schemaType: Review
 order: 10
 tldr:
   - "This page is about datafa.st, the analytics product Marc Lou created. It is not DataFast Networks in Arizona, and it is not Datafast S.A. in Ecuador."
-  - "It fits revenue by marketing source. It does not fit replay, flags, or a Google Ads report."
+  - "It fits revenue by marketing source. Growth includes session replay. It does not fit flags or a Google Ads report."
   - "Starter is $9 a month. Growth is $19. Both figures are published starting prices for 10,000 monthly events."
   - "The default script uses cookies. The cookieless option is weaker for payments that happen days later."
-tldrNote: "Public product details as of 26 November 2026. Links to DataFast are affiliate links."
+tldrNote: "Public product details as of 20 December 2026. Links to DataFast are affiliate links."
 jobs:
   - title: Channel revenue
     body: You want to connect a payment provider and see revenue by source.
@@ -25,7 +25,7 @@ jobs:
     body: You manage dozens of low-traffic sites and want them on one entry plan.
     who: Compare Fathom's 50-site plan
   - title: Product behavior
-    body: You need cohorts, replay, or flags inside the app.
+    body: You need cohorts, flags, or a product suite inside the app.
     who: PostHog, Mixpanel, or Amplitude
   - title: Google Ads is the channel
     body: You already use the Google Ads account for attribution.
@@ -57,7 +57,7 @@ tools:
     href: /compare/datafast-vs-posthog/
 honestyTitle: When another tool makes more sense
 honesty: |
-  Choose a product analytics tool if you need session replay, feature flags, or cohort analysis. If you only want pageview stats and will not connect a payment provider, Plausible or Fathom may fit better. Keep GA4 if you rely on it for Google Ads. If customers take weeks to buy, read the cookieless note before you turn cookies off. The Arizona IT company and the Ecuador payments company are different businesses.
+  Choose a product analytics tool if you need feature flags, cohort analysis, or replay kept longer than DataFast's 7 days. Growth includes session replay. If you only want pageview stats and will not connect a payment provider, Plausible or Fathom may fit better. Keep GA4 if you rely on it for Google Ads. If customers take weeks to buy, read the cookieless note before you turn cookies off. The Arizona IT company and the Ecuador payments company are different businesses.
 faqs:
   - q: Is DataFast worth it?
     a: "It is worth a trial when you sell from a site, you can connect a payment provider DataFast documents, and you will open channel or page revenue every week. It is not worth it as a substitute for PostHog, Mixpanel, or Amplitude, or as a quiet pageview dashboard. The published starting price is $9 a month. See the [pricing guide](/pricing/datafast/) and the comparisons with [Plausible](/compare/datafast-vs-plausible/), [Fathom](/compare/datafast-vs-fathom/), [GA4](/compare/datafast-vs-google-analytics/), [PostHog](/compare/datafast-vs-posthog/), [Mixpanel](/compare/datafast-vs-mixpanel/), and [Amplitude](/compare/datafast-vs-amplitude/)."
@@ -101,6 +101,8 @@ related:
 sources:
   - label: DataFast homepage
     href: https://datafa.st/
+  - label: DataFast session replay
+    href: https://datafa.st/docs/session-replay
   - label: DataFast Networks (a different company)
     href: https://datafast.net/about-us/
   - label: Datafast S.A. (a different company)
@@ -109,7 +111,7 @@ sources:
 
 DataFast is a web analytics tool for seeing which marketing channels bring in paying customers. This review covers the product at [datafa.st](https://datafa.st/). It is a fit when you will connect payments. It is a poor fit when you need a product suite or a Google Ads report. The plan ladder is on the [DataFast pricing](/pricing/datafast/) page.
 
-Details are from public product information as of 26 November 2026. There is no star rating.
+Details are from public product information as of 20 December 2026. There is no star rating.
 
 ## What is DataFast?
 
@@ -137,7 +139,7 @@ Marc Lou identifies himself as the creator on the homepage. The footer credits h
 
 **Goals and funnels.** You can track signups or other actions and follow a path to a conversion. The [API guide](/guides/datafast-api/) covers sending those events from a server.
 
-**Plan features at 10,000 events.** Both Starter and Growth include the API, CLI, and MCP, plus 100,000 AI bot requests per billing cycle. Growth includes social mentions and X link attribution. Starter does not. The [MCP guide](/guides/datafast-mcp/) is the assistant setup. The [alternatives](/alternatives/datafast/) page is the shortlist if you want a different product.
+**Plan features at 10,000 events.** Both Starter and Growth include the API, CLI, and MCP, plus 100,000 AI bot requests per billing cycle. Growth includes session replay, social mentions, and X link attribution. Starter does not. Replay is off by default, is not recorded in cookieless mode, and recordings are kept for 7 days. The [MCP guide](/guides/datafast-mcp/) is the assistant setup. The [alternatives](/alternatives/datafast/) page is the shortlist if you want a different product.
 
 The default script uses cookies. The cookieless script hashes a visitor id from the IP address, user agent, domain, and a salt that rotates about every 24 hours. That makes longer customer journeys harder to attribute. The [cookieless guide](/guides/cookieless-analytics/) explains the tradeoff. You may still need a cookie banner for the default script, depending on your setup.
 
@@ -155,4 +157,4 @@ At about 75 percent of the event limit, you get an email. At 100 percent, the da
 
 The trial is worth using if the site already gets traffic, you use a documented payment provider, and you have a specific attribution question. Send a real or test payment and see whether the source you expect gets the credit. Use the default script if your setup allows cookies and the sale can happen days later.
 
-If you need session replay, you will not connect payments, or you want 50 client sites on the lowest plan, use the comparisons on this page. If you came here for the Arizona IT company or the Ecuador payments company, their sites are in the sources.
+If you need feature flags, you will not connect payments, or you want 50 client sites on the lowest plan, use the comparisons on this page. If you came here for the Arizona IT company or the Ecuador payments company, their sites are in the sources.

@@ -6,7 +6,7 @@ description: "DataFast MCP connects an assistant to your analytics. See the serv
 kicker: Guides
 lede: "Use DataFast MCP if you already have an account and you want an assistant to ask about your analytics in plain language. It is not a way to connect payments, and it is not a public dataset. The server is https://datafa.st/api/mcp. Both entry plans include it."
 accent: "DataFast MCP"
-updated: 2026-11-26
+updated: 2026-12-20
 section: guides
 breadcrumb: DataFast MCP
 order: 30
@@ -15,7 +15,7 @@ tldr:
   - "The 10,000-event Starter and Growth cards both include API, CLI, and MCP."
   - "Connect with OAuth, or with an account token that starts with dft_. Keep that token out of source control."
   - "MCP cannot delete websites, and it cannot connect or disconnect payment providers."
-tldrNote: "Checked against DataFast's MCP docs on 26 November 2026. Links to DataFast are affiliate links. This guide does not include a live token."
+tldrNote: "Replay tools checked against DataFast's docs on 20 December 2026. Other MCP details are as of 26 November 2026. Links to DataFast are affiliate links. This guide does not include a live token."
 barMetric: datafast-sites
 jobs:
   - title: Ask an assistant about your sites
@@ -80,11 +80,13 @@ related:
 sources:
   - label: DataFast MCP introduction
     href: https://datafa.st/docs/mcp-introduction
+  - label: DataFast session replay
+    href: https://datafa.st/docs/session-replay
 ---
 
 DataFast MCP is a remote server that lets an MCP client ask about your own analytics. It is included on the entry plan cards. It does not connect Stripe for you, and it does not answer questions about sites you do not own.
 
-This guide was checked against the docs on 26 November 2026. DataFast means [datafa.st](https://datafa.st/). The [review](/reviews/datafast/) separates the other companies that use the name.
+This guide was checked against the docs on 26 November 2026. Replay tools were re-read on 20 December 2026. DataFast means [datafa.st](https://datafa.st/). The [review](/reviews/datafast/) separates the other companies that use the name.
 
 ## What you can ask it to do
 
@@ -112,4 +114,4 @@ Revoke a token by deleting or rolling it, and revoke an OAuth connection under c
 
 On the 10,000-event cards, both Starter and Growth include API, CLI, and MCP. Starter is $9 a month. Growth is $19. Both figures are published prices for 10,000 monthly events. The [pricing page](/pricing/datafast/) has the steps above that. If a later plan card removes the tick, the card wins.
 
-MCP does not make DataFast a product suite. The tools query visits, revenue, goals, and funnels. They do not add session replay or feature flags. If that is the assistant workflow you wanted, the comparison is [DataFast vs PostHog](/compare/datafast-vs-posthog/). Sending the events an assistant later reads is the [API guide](/guides/datafast-api/). The [alternatives](/alternatives/datafast/) page is the exit if you wanted a different product. The [attribution guide](/guides/marketing-attribution-tools/) is the report those questions are about.
+MCP does not make DataFast a product suite. The tools query visits, revenue, goals, and funnels. On Growth, API-token connections can list replay facts. Those tools do not return the recorded page, and they are not available to OAuth connections. MCP does not add feature flags. If flags are the assistant workflow you wanted, the comparison is [DataFast vs PostHog](/compare/datafast-vs-posthog/). Sending the events an assistant later reads is the [API guide](/guides/datafast-api/). The [alternatives](/alternatives/datafast/) page is the exit if you wanted a different product. The [attribution guide](/guides/marketing-attribution-tools/) is the report those questions are about.

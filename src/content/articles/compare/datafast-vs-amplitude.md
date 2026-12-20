@@ -106,7 +106,7 @@ Startups with fewer than 20 employees and less than $10 million raised can get o
 
 ## DataFast's narrower product
 
-DataFast's published starting price is $9 a month, for 10,000 events. Growth at that step is $19 a month. Both figures are published starting prices for that allowance. The product joins marketing traffic to payments. It will not give you 20 behavioral cohorts, session replay, or Amplitude's experiment tools. The [pricing page](/pricing/datafast/) is the ladder. The [review](/reviews/datafast/) explains the cap.
+DataFast's published starting price is $9 a month, for 10,000 events. Growth at that step is $19 a month. Both figures are published starting prices for that allowance. The product joins marketing traffic to payments. Growth includes session replay. It will not give you 20 behavioral cohorts or Amplitude's experiment tools. The [pricing page](/pricing/datafast/) is the ladder. The [review](/reviews/datafast/) explains the cap.
 
 ## How to place them
 
