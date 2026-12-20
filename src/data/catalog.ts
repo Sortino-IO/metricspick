@@ -139,7 +139,7 @@ export const planMetrics: Record<ToolId, PlanMetrics> = {
     entryPlanUnits: 10_000,
     entryPlanUnit: "events",
     entryPlanSites: 1,
-    checkedDate: "26 November 2026",
+    checkedDate: "20 December 2026",
   },
   plausible: {
     startingMonthlyUsd: 9,
@@ -166,7 +166,7 @@ export const planMetrics: Record<ToolId, PlanMetrics> = {
     entryPlanUnits: 1_000_000,
     entryPlanUnit: "events",
     entryPlanSites: null,
-    checkedDate: "30 November 2026",
+    checkedDate: "20 December 2026",
   },
   ga4: {
     startingMonthlyUsd: 0,
@@ -184,7 +184,7 @@ export const planMetrics: Record<ToolId, PlanMetrics> = {
     entryPlanUnits: 1_000_000,
     entryPlanUnit: "events",
     entryPlanSites: null,
-    checkedDate: "30 November 2026",
+    checkedDate: "20 December 2026",
   },
   amplitude: {
     startingMonthlyUsd: 0,
@@ -350,12 +350,12 @@ export const comparisons: Record<string, { highlight: ToolId; ids: ToolId[]; not
   "mixpanel-review": {
     highlight: "mixpanel",
     ids: ["mixpanel", "posthog", "amplitude", "datafast"],
-    note: "Mixpanel’s free cap and the 1.5 million event pack were re-read on mixpanel.com/pricing on 30 November 2026. PostHog and Amplitude headline figures are as of 26 November 2026. DataFast’s headline figure is from the same earlier check.",
+    note: "Mixpanel’s free cap and Growth packs were re-read on mixpanel.com/pricing on 20 December 2026. PostHog headline figures were re-read the same day. Amplitude headline figures are as of 30 November 2026. DataFast’s headline figure is as of 26 November 2026.",
   },
   "posthog-review": {
     highlight: "posthog",
     ids: ["posthog", "mixpanel", "amplitude", "ga4", "datafast"],
-    note: "PostHog’s free allowances and the product analytics calculator were re-read on 30 November 2026. Mixpanel and Amplitude headline figures are from the same day. Standard GA4 is free. DataFast’s headline figure is as of 26 November 2026.",
+    note: "PostHog’s free allowances, anonymous rates, and identified-event add-on were re-read on 20 December 2026. Mixpanel headline figures were re-read the same day. Amplitude headline figures are as of 30 November 2026. Standard GA4 is free. DataFast’s headline figure is as of 26 November 2026.",
   },
   "amplitude-review": {
     highlight: "amplitude",
@@ -410,12 +410,12 @@ export const comparisons: Record<string, { highlight: ToolId; ids: ToolId[]; not
   "datafast-vs-posthog": {
     highlight: "datafast",
     ids: ["datafast", "posthog", "mixpanel", "ga4"],
-    note: "DataFast prices as of 26 November 2026 are from the DataFast homepage. PostHog’s free analytics allowance and anonymous event rates are from posthog.com the same day.",
+    note: "DataFast prices as of 26 November 2026 are from the DataFast homepage. PostHog’s free analytics allowance, anonymous event rates, and identified-event add-on were re-read on posthog.com on 20 December 2026.",
   },
   "datafast-vs-mixpanel": {
     highlight: "datafast",
     ids: ["datafast", "mixpanel", "posthog", "amplitude"],
-    note: "DataFast prices as of 26 November 2026 are from the DataFast homepage. Mixpanel’s free cap and the 1.5 million event pack are from mixpanel.com/pricing the same day.",
+    note: "DataFast prices as of 26 November 2026 are from the DataFast homepage. Mixpanel’s free cap and Growth packs were re-read on mixpanel.com/pricing on 20 December 2026.",
   },
   "datafast-vs-amplitude": {
     highlight: "datafast",
@@ -449,7 +449,7 @@ export const ladders: Record<string, Ladder> = {
       ["10M", "$169", "$339"],
       ["10M+", "$199", "$399"],
     ],
-    note: "On the 10,000-event cards, both plans include 100,000 AI bot requests and API, CLI, and MCP. Starter is 1 website, 1 team member, and 3 years of retention. Social mentions and X link attribution are off on Starter. Growth is 30 websites, 30 team members, and 5+ years of retention, and those two features are on. A 14-day trial does not require a card. Extra bot-traffic capacity is $9 per extra million requests per month. A separate AI visibility product has its own prices and is not in this table.",
+    note: "On the 10,000-event cards, both plans include 100,000 AI bot requests and API, CLI, and MCP. Starter is 1 website, 1 team member, and 3 years of retention. Session replay, social mentions, and X link attribution are off on Starter. Growth is 30 websites, 30 team members, and 5+ years of retention, and those features are on. Session replay is off by default and is a Growth feature. A 14-day trial does not require a card. Extra bot-traffic capacity is $9 per extra million requests per month. A separate AI visibility product has its own prices and is not in this table.",
   },
   plausible: {
     title: "Plausible monthly prices",
@@ -490,7 +490,7 @@ export const ladders: Record<string, Ladder> = {
   posthog: {
     title: "PostHog product analytics rates",
     intro:
-      "PostHog publishes usage pricing rather than a seat fee. The free allowance and the anonymous-event rates below are from posthog.com/pricing and the product-analytics pricing doc, as of 26 November 2026.",
+      "PostHog publishes usage pricing rather than a seat fee. The free allowance and the anonymous-event rates below are from posthog.com/pricing and the product-analytics pricing doc, as of 20 December 2026. Identified events add a second rate, in the next table.",
     columns: ["Anonymous events / month", "Price per event"],
     rows: [
       ["First 1 million", "$0"],
@@ -501,23 +501,40 @@ export const ladders: Record<string, Ladder> = {
       ["100 to 250 million", "$0.000015"],
       ["250 million and above", "$0.000009"],
     ],
-    note: "Other free monthly allowances: 5,000 session recordings, 1 million feature-flag requests, 100,000 exceptions, and 1,500 survey responses. The free plan includes 1 project and 1 year of event retention, and usage stops at the free limits. Pay-as-you-go keeps the same free allowance, then bills overage, with 6 projects and 2 years of retention. Identified events share the first 1 million free and then cost more. Anonymous events can cost up to 4 times less.",
+    note: "Other free monthly allowances: 5,000 session recordings, 1 million feature-flag requests, 100,000 exceptions, and 1,500 survey responses. The free plan includes 1 project and 1 year of event retention, and usage stops at the free limits. Pay-as-you-go keeps the same free allowance, then bills overage, with 6 projects and 2 years of retention. An identified event pays this rate plus the add-on in the next table. PostHog’s anonymous-vs-identified doc still says anonymous events can be up to 4 times cheaper.",
+  },
+  posthogIdentified: {
+    title: "PostHog identified-event add-on",
+    intro:
+      "Add-on prices for identified events, from posthog.com/pricing.md on 20 December 2026. An identified event is one PostHog processes with a person profile. The add-on is billed on top of the product-analytics rate, not instead of it.",
+    columns: ["Identified events / month", "Add-on price per event"],
+    rows: [
+      ["First 1 million", "$0"],
+      ["1 to 2 million", "$0.000198"],
+      ["2 to 15 million", "$0.0000697"],
+      ["15 to 50 million", "$0.000036"],
+      ["50 to 100 million", "$0.0000146"],
+      ["100 to 250 million", "$0.0000037"],
+      ["250 million and above", "$0.000001"],
+    ],
+    note: "PostHog’s published example for 10 million identified events is $1,080 a month, the product-analytics bill plus this add-on. Using the same tiers, 1.5 million identified events are $124: $25 on the product-analytics card plus $99 of add-on, before replay, flags, or other products. The first million events are free either way.",
   },
   mixpanel: {
     title: "Mixpanel Growth event packs",
     intro:
-      "As of 26 November 2026, Mixpanel’s free plan covers up to 1 million events per month. Growth’s published starting price is $0, with that first million included. These are the published Growth packs.",
+      "As of 20 December 2026, Mixpanel’s free plan covers up to 1 million events per month. Growth’s published starting price is $0, with the first 2 million events included. These are the published Growth packs.",
     columns: ["Events / month", "Yearly billing", "Monthly billing"],
     rows: [
       ["1M", "$0", "$0"],
-      ["1.5M", "$100", "$140"],
-      ["2M", "$185", "$259"],
-      ["3M", "$270", "$378"],
-      ["5M", "$438", "$613"],
-      ["10M", "$840", "$1,176"],
-      ["20M", "$1,635", "$2,289"],
+      ["1.5M", "$0", "$0"],
+      ["2M", "$0", "$0"],
+      ["2.5M", "Not available", "$50"],
+      ["3M", "$75", "$94"],
+      ["5M", "$225", "$281"],
+      ["10M", "$576", "$720"],
+      ["20M", "$1,260", "$1,575"],
     ],
-    note: "Free also includes 10,000 session replays, up to 10 active feature flags, and up to 1,000 experiment MEUs. Growth includes multi-touch attribution; the free plan does not. Group Analytics and Data Pipelines are paid add-ons, and their prices are not publicly listed. Above 20 million events, contact sales. Enterprise is custom.",
+    note: "Free also includes 10,000 session replays, up to 10 active feature flags, and up to 1,000 experiment MEUs. Growth includes the first 2 million events, 25,000 session replays, up to 50 active feature flags, and 50,000 experiment MEUs, plus multi-touch attribution. The free plan does not include multi-touch attribution. Group Analytics and Data Pipelines are paid add-ons, and their prices are not publicly listed. Metric Trees is listed as available on all plans. Above 70 million events, contact sales. Enterprise is custom.",
   },
   amplitude: {
     title: "Amplitude plans with a published price",
@@ -577,6 +594,16 @@ function assertPlanMetrics() {
   if (ladders.posthog.rows[0].join("|") !== "First 1 million|$0") {
     throw new Error(`PostHog entry row changed: ${ladders.posthog.rows[0].join("|")}`);
   }
+  if (ladders.posthogIdentified.rows[1].join("|") !== "1 to 2 million|$0.000198") {
+    throw new Error(`PostHog identified add-on row changed: ${ladders.posthogIdentified.rows[1].join("|")}`);
+  }
+  requireText(ladders.posthogIdentified.note, "$1,080", "PostHog identified example");
+  if (ladders.mixpanel.rows[2].join("|") !== "2M|$0|$0") {
+    throw new Error(`Mixpanel 2M row changed: ${ladders.mixpanel.rows[2].join("|")}`);
+  }
+  if (ladders.mixpanel.rows[4].join("|") !== "3M|$75|$94") {
+    throw new Error(`Mixpanel 3M row changed: ${ladders.mixpanel.rows[4].join("|")}`);
+  }
   if (ladders.mixpanel.rows[0][0] !== "1M" || ladders.mixpanel.rows[0][1] !== "$0") {
     throw new Error(`Mixpanel entry row changed: ${ladders.mixpanel.rows[0].join("|")}`);
   }
@@ -614,8 +641,12 @@ export const priceSources: SourceLink[] = [
   { label: "Plausible subscription plans", href: "https://plausible.io/docs/subscription-plans" },
   { label: "Fathom pricing", href: "https://usefathom.com/pricing" },
   { label: "PostHog pricing", href: "https://posthog.com/pricing" },
+  { label: "PostHog pricing document", href: "https://posthog.com/pricing.md" },
+  { label: "PostHog platform packages", href: "https://posthog.com/platform-packages" },
   { label: "PostHog product analytics pricing", href: "https://posthog.com/docs/product-analytics/pricing" },
   { label: "PostHog anonymous vs identified events", href: "https://posthog.com/docs/data/anonymous-vs-identified-events" },
+  { label: "Umami Cloud pricing", href: "https://umami.is/pricing" },
+  { label: "DataFast session replay", href: "https://datafa.st/docs/session-replay" },
   { label: "Mixpanel pricing", href: "https://mixpanel.com/pricing/" },
   { label: "Mixpanel pricing docs", href: "https://docs.mixpanel.com/docs/pricing" },
   { label: "Amplitude pricing", href: "https://amplitude.com/pricing" },

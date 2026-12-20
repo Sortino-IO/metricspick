@@ -6,16 +6,16 @@ description: "DataFast vs Mixpanel: revenue by channel against event analytics w
 kicker: Compare
 lede: "Choose Mixpanel if you analyze product events and you are inside the free million, or you will pay for a Growth pack. Choose DataFast if the report is which marketing source brought a payment and you do not want an event system. One is product analytics. The other is channel revenue."
 accent: "DataFast vs Mixpanel"
-updated: 2026-11-30
+updated: 2026-12-20
 section: compare
 breadcrumb: DataFast vs Mixpanel
 order: 60
 tldr:
   - "Mixpanel's free plan covers up to 1 million events a month."
-  - "The first paid Growth pack is 1.5 million events: $100 a month on yearly billing, or $140 on monthly billing."
+  - "Growth includes the first 2 million events at $0. The first paid yearly pack is 3 million events: $75 a month, or $94 on monthly billing."
   - "Multi-touch attribution is on Growth and Enterprise, not on Free."
   - "DataFast is from $9 a month for 10,000 events, for revenue by channel."
-tldrNote: "Prices as of 26 November 2026. Links to DataFast are affiliate links."
+tldrNote: "Mixpanel packs re-read on 20 December 2026. DataFast prices are as of 26 November 2026. Links to DataFast are affiliate links."
 jobs:
   - title: Product events and cohorts
     body: You will instrument the app and compare groups of users.
@@ -56,10 +56,10 @@ tools:
     href: /compare/datafast-vs-amplitude/
 honestyTitle: Do not buy product events to see referrers
 honesty: |
-  Mixpanel's packs are product-analytics prices. A content site that only needs referrers should not buy 1.5 million product events to see them. Plausible, Fathom, and GA4 price that question differently. DataFast prices the payment join, not cohorts.
+  Mixpanel's packs are product-analytics prices. A content site that only needs referrers should not buy millions of product events to see them. Plausible, Fathom, and GA4 price that question differently. DataFast prices the payment join, not cohorts.
 faqs:
   - q: What is Mixpanel's first paid step?
-    a: "Growth's published starting price is $0, with 1 million events included. The next yearly step is 1.5 million events at $100 a month. Monthly billing at that step is $140. Both figures are published prices for 1.5 million events. The [Mixpanel pricing](/pricing/mixpanel/) guide has the higher packs."
+    a: "Growth's published starting price is $0, with the first 2 million events included. The first yearly paid step is 3 million events at $75 a month. Monthly billing at that step is $94. Both figures are published prices for 3 million events. The [Mixpanel pricing](/pricing/mixpanel/) guide has the higher packs."
   - q: Does the free plan include attribution?
     a: "Mixpanel lists multi-touch attribution as not available on Free and available on Growth and Enterprise. DataFast's channel revenue is a different report. The [attribution guide](/guides/marketing-attribution-tools/) separates those meanings."
   - q: How does DataFast's price compare?
@@ -92,13 +92,13 @@ sources:
 
 DataFast vs Mixpanel compares a channel-revenue tool with an event-analytics product. Founders usually reach this page because Mixpanel feels large for "which campaign brought the last ten payments," or because DataFast cannot answer a cohort question.
 
-Figures below are as of 26 November 2026.
+DataFast figures below are as of 26 November 2026. Mixpanel figures were re-read on 20 December 2026.
 
 ## Mixpanel's published prices
 
-Mixpanel prices events, not seats. Free, Growth, and Enterprise include unlimited seats. Free covers up to 1 million events a month, 10,000 session replays, up to 10 feature flags, and up to 1,000 experiment monthly event units. Growth's published starting price is $0, with that million included.
+Mixpanel prices events, not seats. Free, Growth, and Enterprise include unlimited seats. Free covers up to 1 million events a month, 10,000 session replays, up to 10 feature flags, and up to 1,000 experiment monthly event units. Growth's published starting price is $0, with the first 2 million events included.
 
-Yearly billing at the steps founders hit first: 1.5 million events is $100 a month, 2 million is $185, 5 million is $438, and 10 million is $840. Monthly billing at 1.5 million is $140. Both figures at 1.5 million are published prices for that step. Above 20 million events, Mixpanel says to contact sales. The [pricing guide](/pricing/mixpanel/) keeps the table.
+Yearly billing at the steps founders hit first: 2 million events is $0, 3 million is $75 a month, 5 million is $225, and 10 million is $576. Monthly billing at 3 million is $94. Both figures at 3 million are published prices for that step. Above 70 million events, Mixpanel says to contact sales. The [pricing guide](/pricing/mixpanel/) keeps the table.
 
 Multi-touch attribution is not available on Free. It is available on Growth and Enterprise. Group Analytics and Data Pipelines are paid add-ons, and their prices are not publicly listed.
 
@@ -106,7 +106,7 @@ Early-stage companies founded less than 5 years ago, with up to $8 million in to
 
 ## DataFast's side of the invoice
 
-DataFast Starter is $9 a month and Growth is $19 a month. Both figures are published starting prices for 10,000 monthly events. You connect a payment provider and read revenue by source, campaign, or page. There is no cohort product, no session replay, and no feature flags. The [pricing page](/pricing/datafast/) is the ladder. The [review](/reviews/datafast/) is the product note.
+DataFast Starter is $9 a month and Growth is $19 a month. Both figures are published starting prices for 10,000 monthly events. You connect a payment provider and read revenue by source, campaign, or page. There is no cohort product and no feature flags. Growth includes session replay. The [pricing page](/pricing/datafast/) is the ladder. The [review](/reviews/datafast/) is the product note.
 
 ## The decision
 

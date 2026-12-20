@@ -6,7 +6,7 @@ description: "DataFast API guide for goals and revenue. See website keys versus 
 kicker: Guides
 lede: "Use the DataFast API when a backend should record a goal or a payment after your server confirms it. Skip it if connecting Stripe, Lemon Squeezy, Polar, or Shopify in the dashboard already answers the question. Website keys start with df_. Account tokens start with dft_. Both entry plans include the API."
 accent: "DataFast API"
-updated: 2026-11-26
+updated: 2026-12-20
 section: guides
 breadcrumb: DataFast API
 order: 35
@@ -15,7 +15,7 @@ tldr:
   - "A df_ key is for one website. A dft_ token is for the account, the CLI, and agents."
   - "Custom goals use POST /api/v1/goals. Custom payments use POST /api/v1/payments."
   - "API, CLI, and MCP are on both the $9 Starter card and the $19 Growth card at 10,000 events."
-tldrNote: "Checked against the DataFast docs on 26 November 2026. Links to DataFast are affiliate links. Do not paste a real token into a page or a chat."
+tldrNote: "Replay endpoints checked against the DataFast docs on 20 December 2026. Other API details are as of 26 November 2026. Links to DataFast are affiliate links. Do not paste a real token into a page or a chat."
 barMetric: datafast-sites
 jobs:
   - title: Send a goal or a payment from your server
@@ -78,11 +78,13 @@ sources:
     href: https://datafa.st/docs/api/website/goals
   - label: Create a payment
     href: https://datafa.st/docs/api/website/payments/create
+  - label: DataFast session replay
+    href: https://datafa.st/docs/session-replay
 ---
 
 The DataFast API is how a backend sends goal events and revenue into [datafa.st](https://datafa.st/), and how an authorized client reads analytics back out. The docs, the CLI, and MCP are three ways into the same account. This guide is the map. The field list on each official page is the contract.
 
-Paths below were checked on 26 November 2026. DataFast here is the analytics product. The [review](/reviews/datafast/) separates the other companies that share the name.
+Paths below were checked on 26 November 2026. Replay endpoints were re-read on 20 December 2026. DataFast here is the analytics product. The [review](/reviews/datafast/) separates the other companies that share the name.
 
 ## Where the docs are
 
@@ -122,4 +124,4 @@ A successful payment create returns a plain object, not the success envelope use
 
 There is no separate public API price. Sending events still consumes the monthly allowance. Pageviews, payment events, and custom goals all count. A busy server can move you up the ladder without a change in plan type. The [pricing guide](/pricing/datafast/) has the steps and the trial.
 
-The API does not turn DataFast into PostHog. There is no session-replay endpoint and no feature-flag endpoint here. If that is the integration you wanted, the comparison is [DataFast vs PostHog](/compare/datafast-vs-posthog/). If you are deciding whether to use DataFast at all, start with the [alternatives](/alternatives/datafast/).
+The API does not turn DataFast into PostHog. Growth websites can list replay facts at `GET /api/v1/replays`. Those calls do not return the recorded page. Starter requests return 404. There is no feature-flag endpoint. If flags are the integration you wanted, the comparison is [DataFast vs PostHog](/compare/datafast-vs-posthog/). If you are deciding whether to use DataFast at all, start with the [alternatives](/alternatives/datafast/).
