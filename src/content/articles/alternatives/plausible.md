@@ -105,7 +105,7 @@ Fathom is from $15 a month for up to 100,000 pageviews and 50 sites, with unlimi
 
 ## DataFast when revenue is why you would buy Business
 
-DataFast Starter is $9 a month and Growth is $19 a month. Both figures are published starting prices for 10,000 events. Connecting a documented payment provider is how you get channel revenue, on those plans, not on a higher analytics tier. You give up Plausible's default cookieless design unless you use DataFast's cookieless script, which is weaker for long journeys. The comparison is [DataFast vs Plausible](/compare/datafast-vs-plausible/). The [review](/reviews/datafast/) is the product note.
+DataFast Starter is $9 a month and Growth is $19 a month. Both figures are published starting prices for 10,000 events. Connecting a documented payment provider is how you get channel revenue, on those plans, not on a higher analytics tier. You give up Plausible's default cookieless design unless you use DataFast's cookieless script, which is weaker for long journeys. The comparison is [DataFast vs Plausible](/compare/datafast-vs-plausible/). The [review](/reviews/datafast/) is the product note. If you are leaving DataFast instead, see the [DataFast alternatives](/alternatives/datafast/).
 
 ## GA4 and PostHog
 

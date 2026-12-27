@@ -99,7 +99,7 @@ The units differ. Fathom meters pageviews. DataFast counts pageviews, payments, 
 
 ## Revenue and cookies
 
-Fathom lists revenue tracking on every plan, so you do not buy a higher tier to unlock it. DataFast treats the payment join as the product. You connect Stripe, Lemon Squeezy, Polar, Shopify, or send payments through the API.
+Fathom lists revenue tracking on every plan, so you do not buy a higher tier to unlock it. DataFast treats the payment join as the product. You connect Stripe, Lemon Squeezy, Polar, Shopify, WooCommerce, Paddle, or Dodo Payments, or send payments through the API.
 
 Fathom's script is cookieless. DataFast's default script uses cookies, which is the more reliable option when a payment happens days later. The cookieless DataFast script is the option when avoiding that cookie is the constraint, with a shorter memory.
 
@@ -107,4 +107,4 @@ If you only needed pageviews, [DataFast vs Plausible](/compare/datafast-vs-plaus
 
 ## Which one to start
 
-Start with Fathom if you manage many low-traffic sites, you want revenue on the entry plan, and a cookieless script is the requirement. Start with DataFast if you have one marketing site, you will connect a payment provider, and channel revenue is the report you will open. The [Fathom alternatives](/alternatives/fathom-analytics/) page is the wider shortlist if neither entry plan matches the traffic you already have.
+Start with Fathom if you manage many low-traffic sites, you want revenue on the entry plan, and a cookieless script is the requirement. Start with DataFast if you have one marketing site, you will connect a payment provider, and channel revenue is the report you will open. The [Fathom alternatives](/alternatives/fathom-analytics/) page is the wider shortlist if neither entry plan matches the traffic you already have. For tools beyond these two, see the [DataFast alternatives](/alternatives/datafast/).

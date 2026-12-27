@@ -784,3 +784,6 @@ table.compare { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-w
   .guide .visit-row .btn,
   .job .visit-row .btn { width: 100%; }
 }
+
+.article-graphic, .article-body.prose img { display: block; max-width: 100%; height: auto; }
+.bar-row .free-plan-label { grid-column: 3; padding: 0.15rem 0.45rem; border: 1px solid var(--navy); border-radius: 99px; }

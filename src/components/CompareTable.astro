@@ -5,9 +5,10 @@ import VisitTool from "./VisitTool.astro";
 interface Props {
   rows: CompareRow[];
   note?: string;
+  checkedLabel?: string;
   title?: string;
 }
-const { rows, note, title = "How the tools compare" } = Astro.props;
+const { rows, note, checkedLabel, title = "How the tools compare" } = Astro.props;
 ---
 <section class="band band-yellow" aria-labelledby="compare-title">
   <div class="article-wide">
@@ -20,7 +21,7 @@ const { rows, note, title = "How the tools compare" } = Astro.props;
             <th>Best for</th>
             <th>Revenue attribution</th>
             <th>Cookies</th>
-            <th>Starting price</th>
+            <th>Starting price{checkedLabel && ` (checked ${checkedLabel})`}</th>
           </tr>
         </thead>
         <tbody>

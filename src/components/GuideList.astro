@@ -6,6 +6,7 @@ import type { ToolId } from "../data/catalog";
 interface Item {
   href: string;
   title: string;
+  cta?: string;
   description: string;
   visits?: ToolId[];
 }
@@ -37,7 +38,7 @@ const listed = items.map((item) => ({
               <VisitTool id={id} placement="guide-list" note={affiliateNote && id === "datafast"} />
             ))}
             <Button href={item.href} variant="secondary" size="sm" label={`Read guide: ${item.title}`}>
-              Read guide
+              {item.cta ?? "Read guide"}
             </Button>
           </div>
         </article>

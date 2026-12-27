@@ -37,7 +37,7 @@ const { cards } = Astro.props;
             </div>
             <div class="card-actions">
               <VisitTool id={card.id} placement={card.placement ?? "article-card"} />
-              {secondaryHref && secondaryCta && (
+              {secondaryHref && secondaryCta && secondaryHref !== tool.site && (
                 <Button href={secondaryHref} variant="secondary" size="sm">{secondaryCta}</Button>
               )}
             </div>

@@ -103,7 +103,7 @@ Plausible is from $9 a month for 10,000 pageviews. Growth at that step is $14 an
 
 ## DataFast when revenue is why you are shopping
 
-DataFast is from $9 a month for 10,000 events. It is built to show which source brought a payment, once you connect a provider. Starter is one website. You give up Fathom's 50-site entry plan and its cookieless default, unless you accept DataFast's cookieless mode and its shorter memory. The comparison is [DataFast vs Fathom](/compare/datafast-vs-fathom/). The [review](/reviews/datafast/) covers the limits.
+DataFast is from $9 a month for 10,000 events. It is built to show which source brought a payment, once you connect a provider. Starter is one website. You give up Fathom's 50-site entry plan and its cookieless default, unless you accept DataFast's cookieless mode and its shorter memory. The comparison is [DataFast vs Fathom](/compare/datafast-vs-fathom/). The [review](/reviews/datafast/) covers the limits. If you are leaving DataFast instead, see the [DataFast alternatives](/alternatives/datafast/).
 
 ## GA4 and PostHog
 

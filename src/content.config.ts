@@ -1,5 +1,6 @@
 import { defineCollection, z } from "astro:content";
 import { glob } from "astro/loaders";
+import { toolIds } from "./data/catalog";
 
 const articles = defineCollection({
   loader: glob({ pattern: "**/*.{md,mdx}", base: "./src/content/articles" }),
@@ -13,6 +14,12 @@ const articles = defineCollection({
     lede: z.string(),
     accent: z.string().optional(),
     updated: z.coerce.date(),
+    checkedLabel: z.string().optional(),
+    summaryImage: z.object({ src: z.string(), alt: z.string() }).optional(),
+    itemList: z.object({
+      name: z.string(),
+      items: z.array(z.object({ name: z.string(), href: z.string() })).min(1),
+    }).optional(),
     author: z.string().default("MetricsPick editors"),
     section: z.enum(["alternatives", "pricing", "compare", "guides", "reviews"]),
     breadcrumb: z.string(),
@@ -42,15 +49,7 @@ const articles = defineCollection({
     tools: z
       .array(
         z.object({
-          id: z.enum([
-            "datafast",
-            "plausible",
-            "fathom",
-            "posthog",
-            "ga4",
-            "mixpanel",
-            "amplitude",
-          ]),
+          id: z.enum(toolIds),
           title: z.string().optional(),
           blurb: z.string(),
           cta: z.string(),

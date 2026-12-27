@@ -160,7 +160,7 @@ function reading(id: ToolId, metric: Exclude<BarMetric, "datafast-sites">): { la
   };
 }
 
-export function toolBars(ids: readonly ToolId[], metric: ChartMetric): PlanBarBox {
+export function toolBars(ids: readonly ToolId[], metric: ChartMetric, checkedLabel?: string): PlanBarBox {
   const shown = ids.slice(0, 4).filter((id) => comparable(id, metric));
   if (shown.length === 0) throw new Error("Plan bars need at least one comparable tool");
   return finish(
@@ -171,7 +171,7 @@ export function toolBars(ids: readonly ToolId[], metric: ChartMetric): PlanBarBo
         name: tools[id].name,
         label: value.label,
         value: value.value,
-        checkedDate: planMetrics[id].checkedDate,
+        checkedDate: checkedLabel ?? planMetrics[id].checkedDate,
       };
     }),
   );
@@ -218,14 +218,14 @@ function requireTwoNumeric(box: PlanBarBox, label: string): PlanBarBox {
   return box;
 }
 
-export function buildArticleBars(input: { comparison?: string; metric?: BarMetric }): PlanBarBox | null {
+export function buildArticleBars(input: { comparison?: string; metric?: BarMetric; checkedLabel?: string }): PlanBarBox | null {
   if (input.metric === "datafast-sites") return requireTwoNumeric(datafastSiteBars(), "datafast-sites");
   if (!input.comparison) return null;
   const set = comparisons[input.comparison];
   if (!set) throw new Error(`Unknown comparison for plan bars: ${input.comparison}`);
-  const ids = set.ids.slice(0, 4);
+  const ids = (set.barIds ?? set.ids).slice(0, 4);
   const metric = input.metric ?? chooseBarMetric(ids);
-  return requireTwoNumeric(toolBars(ids, metric), input.comparison);
+  return requireTwoNumeric(toolBars(ids, metric, input.checkedLabel), input.comparison);
 }
 
 export function homeEntryPriceBars(): PlanBarBox {
