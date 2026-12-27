@@ -261,7 +261,7 @@ function verifyPlanBars() {
     buildArticleBars({ comparison: "posthog-alternatives" }),
     "Free monthly events",
     ["PostHog 1M events", "Mixpanel 1M events", "Amplitude 2M events", "DataFast No free plan"],
-    "Published plan limits. PostHog, Mixpanel and Amplitude checked 30 November 2026. DataFast checked 26 November 2026.",
+    "Published plan limits. PostHog, Mixpanel and DataFast checked 20 December 2026. Amplitude checked 30 November 2026.",
   );
   expectBox(buildArticleBars({ comparison: "fathom-review" }), "Starting monthly price", [
     "Fathom $15",
@@ -302,7 +302,7 @@ function verifyPlanBars() {
   }
   const sites = requireTwoNumeric(datafastSiteBars(), "datafast-sites");
   expectBox(sites, "Websites on the 10,000-event plans", ["Starter 1 website", "Growth 30 websites"]);
-  if (sites.note !== "Published plan limits. DataFast checked 26 November 2026.") {
+  if (sites.note !== "Published plan limits. DataFast checked 20 December 2026.") {
     throw new Error(`DataFast site note drifted: ${sites.note}`);
   }
   if (sites.bars[0]?.width !== 10 || sites.bars[1]?.width !== 100) {

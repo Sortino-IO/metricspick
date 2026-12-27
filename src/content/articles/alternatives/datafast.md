@@ -4,9 +4,9 @@ seoTitle: "DataFast Alternatives: Who Should Switch & What to Pick"
 seoDescription: "Compare DataFast alternatives for traffic, open-source hosting, free plans, and revenue tracking. See who should switch, who should stay, and how to migrate."
 description: "DataFast alternatives for traffic dashboards, open-source hosting, free plans, and revenue tracking, plus a short guide to moving off DataFast."
 kicker: Alternatives
-lede: "DataFast alternatives make sense when you will not connect a payment provider, need session replay or feature flags, or need Google Ads reporting. Plausible and Fathom suit a lighter traffic dashboard. Umami suits a team that will host its own server. DataBull and Minilytics are the closest revenue-attribution substitutes. GA4 is the free option for Google Ads, and PostHog, Mixpanel, and Amplitude suit product teams. If the weekly question is which channel brought a paying customer, staying with DataFast is reasonable."
+lede: "DataFast alternatives make sense when you will not connect a payment provider, need feature flags, or need Google Ads reporting. Growth includes session replay. Plausible and Fathom suit a lighter traffic dashboard. Umami suits a team that will host its own server. DataBull and Minilytics are the closest revenue-attribution substitutes. GA4 is the free option for Google Ads, and PostHog, Mixpanel, and Amplitude suit product teams. If the weekly question is which channel brought a paying customer, staying with DataFast is reasonable."
 accent: "DataFast alternatives"
-updated: 2026-12-10
+updated: 2026-12-20
 checkedLabel: 10 December 2026
 section: alternatives
 breadcrumb: DataFast
@@ -77,14 +77,14 @@ tools:
     href: https://umami.is/
 honestyTitle: When to stay with DataFast
 honesty: |
-  Stay if you sell from a site, you can connect a payment provider DataFast documents, and the question you open is which channel or page showed up on a paying customer. Starter is $9 a month and Growth is $19 a month, both for 10,000 events. The [pricing page](/pricing/datafast/) has the rest of the ladder, and the [API guide](/guides/datafast-api/) covers custom events and revenue. Leave if you will not connect payments, if you need session replay or feature flags, if you need Google Ads reporting, or if you were looking for the Arizona IT company or the Ecuador payments company.
+  Stay if you sell from a site, you can connect a payment provider DataFast documents, and the question you open is which channel or page showed up on a paying customer. Starter is $9 a month and Growth is $19 a month, both for 10,000 events. Growth includes session replay. The [pricing page](/pricing/datafast/) has the rest of the ladder, and the [API guide](/guides/datafast-api/) covers custom events and revenue. Leave if you will not connect payments, if you need feature flags, if you need Google Ads reporting, or if you were looking for the Arizona IT company or the Ecuador payments company.
 faqs:
   - q: What is a sensible DataFast alternative?
     a: "For a cookieless traffic dashboard, read [DataFast vs Plausible](/compare/datafast-vs-plausible/) and [DataFast vs Fathom](/compare/datafast-vs-fathom/). For an open-source tool you host yourself, look at [Umami](https://umami.is/). For revenue by channel from another vendor, look at [DataBull](https://databull.app/) or [Minilytics](https://minilytics.app/). For a free ads-connected product, read [DataFast vs Google Analytics](/compare/datafast-vs-google-analytics/). For a product suite, read [DataFast vs PostHog](/compare/datafast-vs-posthog/), [DataFast vs Mixpanel](/compare/datafast-vs-mixpanel/), and [DataFast vs Amplitude](/compare/datafast-vs-amplitude/). None of them replaces both DataFast and PostHog at once."
   - q: When should I not look for an alternative?
     a: "When DataFast is already answering the revenue question and the event bill is one you understand. The [pricing page](/pricing/datafast/) is that bill."
   - q: Is there a free DataFast alternative?
-    a: "Yes, several, with different limits. Umami is free to self-host, and Umami Cloud's Hobby plan is free for up to 100,000 events a month on one website. Standard GA4 is free. Simple Analytics has a free plan for hobby sites with one user, five websites, and one month of history, and it requires a badge. PostHog and Mixpanel are free up to 1 million events a month, and Amplitude is free up to 2 million. Those three are product-analytics tools, not revenue-by-channel tools. DataFast itself offers a 14-day trial with no card, not a free tier."
+    a: "Yes, several, with different limits. Umami is free to self-host, and Umami Cloud's Hobby plan is $0 for up to 100,000 events a month on one website. Standard GA4 is free. Simple Analytics has a free plan for hobby sites with one user, five websites, and one month of history, and it requires a badge. PostHog is free up to 1 million events a month. Mixpanel Free covers up to 1 million events, and Mixpanel Growth includes the first 2 million events at $0. Amplitude is free up to 2 million. Those three are product-analytics tools, not revenue-by-channel tools. DataFast itself offers a 14-day trial with no card, not a free tier."
   - q: Is there an open-source DataFast alternative?
     a: "Yes. [Umami](https://umami.is/) is MIT-licensed and free to self-host, and Minilytics is also MIT-licensed. Matomo (GPL-3.0), Plausible Community Edition (AGPLv3), and Rybbit (AGPL-3.0) are open source too. For revenue by channel, Umami needs you to send revenue with each purchase event, and Plausible Community Edition leaves out ecommerce revenue goals. Minilytics connects payment providers by webhook."
   - q: Is there a DataFast alternative that tracks revenue?
@@ -190,7 +190,7 @@ DataFast here means the analytics product at [datafa.st](https://datafa.st/). Th
 
 ## Umami and other open-source alternatives
 
-[Umami](https://umami.is/) is open-source, cookieless analytics. The software is MIT-licensed and free to self-host. You can also use Umami Cloud: the Hobby plan is free for up to 100,000 events a month on one website with six months of history, and Pro is $20 a month for 1 million events and up to 20 websites.
+[Umami](https://umami.is/) is open-source, cookieless analytics. The software is MIT-licensed and free to self-host. You can also use Umami Cloud. As of 20 December 2026, the [pricing page](https://umami.is/pricing) shows Hobby at $0 a month for up to 100,000 events, 1 website, and 6 months of retention. Pro is $20 a month, with 1 million events included, then $0.00003 per additional event, up to 20 websites, up to 10 team members, and 2 years of retention. Business is $200 a month, with 10 million events included, then $0.00002 per additional event, unlimited websites and team members, and 5 years of retention. Enterprise is custom. Pro and Business list a 14-day trial.
 
 **Hosting effort.** Self-hosting needs a server with Node.js 20.19 or newer and a PostgreSQL database (version 12.14 or later). Umami ships a Docker Compose file that starts the app and the database together. You handle updates, backups, and uptime.
 
@@ -219,7 +219,7 @@ If you use Lemon Squeezy, Paddle, Shopify, or WooCommerce with DataFast, check y
 
 ## PostHog, Mixpanel, and Amplitude
 
-These three are alternatives only if you are leaving marketing analytics on purpose. [PostHog](/compare/datafast-vs-posthog/) includes a free allowance of 1 million analytics events, plus replay and flags. [Mixpanel](/compare/datafast-vs-mixpanel/) is free for 1 million events, then published packs. [Amplitude](/compare/datafast-vs-amplitude/) is free for 2 million events and does not publish one dollar rate after that. None of them is a $9 substitute for a channel-revenue screen, and DataFast is not a substitute for their cohorts, replay, or flags.
+These three are alternatives only if you are leaving marketing analytics on purpose. [PostHog](/compare/datafast-vs-posthog/) includes a free allowance of 1 million analytics events, plus replay and flags. [Mixpanel](/compare/datafast-vs-mixpanel/) Free covers up to 1 million events, then Growth includes the first 2 million events at $0 before published packs. [Amplitude](/compare/datafast-vs-amplitude/) is free for 2 million events and does not publish one dollar rate after that. None of them is a $9 substitute for a channel-revenue screen, and DataFast is not a substitute for their cohorts or flags. Growth includes session replay.
 
 ## Simple Analytics
 

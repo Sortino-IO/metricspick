@@ -135,7 +135,7 @@ Choose between them on site count, and on whether revenue is included on the pla
 
 PostHog gives product analytics a free first million events every month. The published rate for the next million of anonymous events is $0.00005. Five thousand session recordings and a million feature-flag requests are also inside the free allowances. PostHog says anonymous events can be up to 4× cheaper than identified events. Read [PostHog vs GA4](/compare/posthog-vs-google-analytics/) if you are choosing between those two.
 
-Mixpanel's free plan covers up to 1 million events. The first paid Growth pack is 1.5 million events: $100 a month on yearly billing, or $140 on monthly billing. Both figures are published prices for that step. Amplitude's free plan is 2 million events a month with no card. Neither free allowance makes them a blog analytics tool. Both are serious options when the subject is a user inside the product.
+Mixpanel's free plan covers up to 1 million events. Growth includes the first 2 million events at $0. The first paid yearly pack is 3 million events: $75 a month, or $94 on monthly billing. Both figures are published prices for that step. Amplitude's free plan is 2 million events a month with no card. Neither free allowance makes them a blog analytics tool. Both are serious options when the subject is a user inside the product.
 
 ## If you do switch
 

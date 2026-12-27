@@ -6,16 +6,16 @@ description: "DataFast pricing from the homepage: Starter from $9 a month and Gr
 kicker: Pricing
 lede: "DataFast pricing is a volume ladder on the homepage: Starter from $9 a month and Growth from $19 a month, for 10,000 events, then higher steps as monthly events grow. Use this page to pick a tier. Use the review if you are still deciding whether the product fits."
 accent: "DataFast pricing"
-updated: 2026-11-26
+updated: 2026-12-20
 section: pricing
 breadcrumb: DataFast
 order: 5
 tldr:
   - "Starter is $9 a month. Growth is $19. Both figures are published starting prices for 10,000 monthly events. The top step, 10 million plus, is $199 and $399."
   - "Yearly billing is ten times the monthly price. A 10,000-event Starter year is $90."
-  - "Both 10,000-event cards include API, CLI, MCP, and 100,000 AI bot requests. Social mentions and X link attribution are Growth only."
+  - "Both 10,000-event cards include API, CLI, MCP, and 100,000 AI bot requests. Session replay, social mentions, and X link attribution are Growth only."
   - "There is a 14-day trial and no card is required. The terms do not describe an ongoing free tier."
-tldrNote: "Monthly USD prices on the homepage as of 26 November 2026. Links to DataFast are affiliate links."
+tldrNote: "Monthly USD prices on the homepage as of 26 November 2026. Session replay on Growth re-read on 20 December 2026. Links to DataFast are affiliate links."
 comparison: datafast-pricing
 ladders:
   - datafast
@@ -52,7 +52,7 @@ faqs:
   - q: Is there a free DataFast plan?
     a: "The terms describe a 14-day trial, not an ongoing free plan. No card is required and $0 is due today. If you do not subscribe, the dashboard locks, tracking stops, and data is deleted 7 days after the trial ends."
   - q: What is included on Starter versus Growth?
-    a: "On the 10,000-event cards, both include the event allowance, 100,000 AI bot requests, and API, CLI, and MCP. Starter is 1 website, 1 team member, and 3 years of retention. Social mentions and X link attribution are off. Growth is 30 websites, 30 team members, and 5+ years of retention, and those two features are on. A different homepage FAQ lists unlimited team members. The cards list 1 and 30. Read the card for the tier you are about to pay for."
+    a: "On the 10,000-event cards, both include the event allowance, 100,000 AI bot requests, and API, CLI, and MCP. Starter is 1 website, 1 team member, and 3 years of retention. Session replay, social mentions, and X link attribution are off. Growth is 30 websites, 30 team members, and 5+ years of retention, and those features are on. A different homepage FAQ lists unlimited team members. The cards list 1 and 30. Read the card for the tier you are about to pay for."
   - q: What happens above the event limit?
     a: "The terms say you are emailed around 75 percent. At 100 percent the dashboard locks until you upgrade to a tier that covers that billing cycle, and events keep being tracked. You cannot choose a lower limit than the usage you already have. Yearly subscribers are still metered monthly."
 related:
@@ -111,9 +111,9 @@ The ticks below are from the 10,000-event cards. Website, team-member, and socia
 
 Both cards include the event allowance, 100,000 AI bot requests, and API, CLI, and MCP. Extra bot capacity is $9 a month per additional million requests. That meter is separate from normal analytics.
 
-Starter is 1 website, 1 team member, and 3 years of data retention. Social media mentions and X link attribution are off.
+Starter is 1 website, 1 team member, and 3 years of data retention. Session replay, social media mentions, and X link attribution are off.
 
-Growth is 30 websites, 30 team members, and 5+ years of data retention, plus social mentions and X link attribution.
+Growth is 30 websites, 30 team members, and 5+ years of data retention, plus session replay, social mentions, and X link attribution. Replay is off by default.
 
 One homepage FAQ lists unlimited team members. The cards list 1 and 30. Treat the card on the tier you are about to pay for as the limit.
 
@@ -123,4 +123,4 @@ New users get a 14-day trial. The homepage button says $0.00 due today and no ca
 
 At about 75 percent of the event limit, DataFast emails you. At 100 percent, the dashboard locks until you upgrade to a plan that covers usage in that cycle. Events continue to be tracked. You cannot select a plan with a lower limit than the usage you already have.
 
-The [review](/reviews/datafast/) covers what the product is for, and when the price is the wrong question because you need replay, flags, or Google Ads.
+The [review](/reviews/datafast/) covers what the product is for, and when the price is the wrong question because you need flags, a longer replay history, or Google Ads.

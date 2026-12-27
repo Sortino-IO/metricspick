@@ -12,7 +12,7 @@ breadcrumb: PostHog
 order: 20
 tldr:
   - "Mixpanel and Amplitude stay in product analytics. Amplitude is free to 2 million events."
-  - "DataFast fits revenue by channel and does not replace replay or flags."
+  - "DataFast fits revenue by channel. Growth includes session replay. It does not replace flags."
   - "GA4 and Plausible fit a marketing site that did not need the suite."
   - "PostHog's first million analytics events each month are free."
 tldrNote: "PostHog allowances as of 26 November 2026. Links to DataFast are affiliate links."
@@ -103,11 +103,11 @@ If the only chart anyone opens is marketing traffic, you bought a suite for a re
 
 ## DataFast for the revenue question
 
-DataFast is from $9 a month at 10,000 events. It joins payments to channels and pages. It does not include replay or flags. It is the right PostHog alternative when the bill is coming from marketing pageviews and the question is which source paid. It is the wrong one if a teammate watches recordings. The comparison is [DataFast vs PostHog](/compare/datafast-vs-posthog/). The [review](/reviews/datafast/) keeps that scope.
+DataFast is from $9 a month at 10,000 events. It joins payments to channels and pages. Growth includes session replay. It does not include flags. It is the right PostHog alternative when the bill is coming from marketing pageviews and the question is which source paid. It is the wrong one if a teammate needs PostHog's replay history or flags. The comparison is [DataFast vs PostHog](/compare/datafast-vs-posthog/). The [review](/reviews/datafast/) keeps that scope.
 
 ## Mixpanel and Amplitude if you still want events
 
-[Mixpanel](/alternatives/mixpanel/) is free for 1 million events, then sells packs. The first paid yearly step founders notice is 1.5 million events at $100 a month. [Amplitude](/pricing/amplitude/) is free for 2 million events, with Plus starting at $0 once a card is on file. A team between 1 and 2 million events may pay PostHog or Mixpanel and pay Amplitude nothing, with a different feature mix. Compare the reports you open, not the logos.
+[Mixpanel](/alternatives/mixpanel/) is free for 1 million events, then sells packs. Growth includes the first 2 million events at $0. The first paid yearly step founders notice is 3 million events at $75 a month. [Amplitude](/pricing/amplitude/) is free for 2 million events, with Plus starting at $0 once a card is on file. A team between 1 and 2 million events may pay PostHog and pay Mixpanel Growth or Amplitude nothing, with a different feature mix. Compare the reports you open, not the logos.
 
 ## A leaving checklist
 

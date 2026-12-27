@@ -109,11 +109,11 @@ Startups with fewer than 20 employees and less than $10 million raised can apply
 
 ## Mixpanel as the event-analytics alternative
 
-[Mixpanel](/alternatives/mixpanel/) prints packs. At 1.5 million events, yearly billing is $100 a month and monthly billing is $140. Both figures are published prices for that step. Choose Mixpanel when you want a pack table instead of an estimator, and you are ready to compare feature rows at that volume. The [Mixpanel pricing](/pricing/mixpanel/) guide holds the higher steps.
+[Mixpanel](/alternatives/mixpanel/) prints packs. Growth includes the first 2 million events at $0. At 3 million events, yearly billing is $75 a month and monthly billing is $94. Both figures are published prices for that step. Choose Mixpanel when you want a pack table instead of an estimator, and you are ready to compare feature rows at that volume. The [Mixpanel pricing](/pricing/mixpanel/) guide holds the higher steps.
 
 ## DataFast if you did not need Amplitude
 
-DataFast is from $9 a month for 10,000 events. It is built for which channel brought a payment. It will not give you behavioral cohorts, replay, or Amplitude's experiment tools. Choose it when the events you were about to send were marketing visits and payments. The comparison is [DataFast vs Amplitude](/compare/datafast-vs-amplitude/). The [review](/reviews/datafast/) is the product note.
+DataFast is from $9 a month for 10,000 events. It is built for which channel brought a payment. Growth includes session replay. It will not give you behavioral cohorts or Amplitude's experiment tools. Choose it when the events you were about to send were marketing visits and payments. The comparison is [DataFast vs Amplitude](/compare/datafast-vs-amplitude/). The [review](/reviews/datafast/) is the product note.
 
 ## GA4, Plausible, and Fathom for the marketing site
 

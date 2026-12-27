@@ -105,7 +105,7 @@ Mixpanel's startup rules are different: founded less than 5 years ago and up to 
 
 ## A dollar next to PostHog and Mixpanel
 
-PostHog publishes a rate after a free million events. Mixpanel publishes a pack: 1.5 million events is $100 a month on the yearly column. Amplitude stays free through 2 million events and then asks the estimator. For a team at 500,000 events, all three can be $0. For a team at 3 million events, Amplitude Free is no longer enough. The [PostHog pricing](/pricing/posthog/) and [Mixpanel pricing](/pricing/mixpanel/) pages can be compared with each other at a stated volume. Compare them with Amplitude where Amplitude is clearly free, and use the estimator everywhere else.
+PostHog publishes a rate after a free million events. Mixpanel Growth includes the first 2 million events at $0. The first paid yearly Mixpanel step is 3 million events at $75 a month. Amplitude stays free through 2 million events and then asks the estimator. For a team at 500,000 events, all three can be $0. For a team at 3 million events, Amplitude Free is no longer enough, and Mixpanel's yearly pack is $75 a month. The [PostHog pricing](/pricing/posthog/) and [Mixpanel pricing](/pricing/mixpanel/) pages can be compared with each other at a stated volume. Compare them with Amplitude where Amplitude is clearly free, and use the estimator everywhere else.
 
 ## When the Amplitude price is the wrong topic
 
